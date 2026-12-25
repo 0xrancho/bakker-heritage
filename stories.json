@@ -46,7 +46,7 @@
   "title": "From Amsterdam to Potter County",
   "paras": [
    "Marie Vree was born Maria Hendrika Vree in Amsterdam on 27 February 1902, the seventh of eight children of Hein Vree, a coal dealer, and Gerharda Louisa van den Berg. The family belonged to the Gereformeerde Kerk.",
-   "In December 1903 the family moved to Rotterdam. Hein sailed for Chicago in August 1904; the next May his wife paid a passage on the Holland America liner Noordam, and the children followed their father to Chicago's Dutch South End, Roseland, where he drove a team and worshipped at the First Christian Reformed Church.",
+   "In December 1903 the family moved to Rotterdam. Hein sailed for Chicago in August 1904; the next May his wife paid a passage on the Holland America liner Noordam, and the children followed their father to Chicago: first to the West Side Dutch quarter around 14th Street, where he drove a team and worshipped at the First Christian Reformed Church, and by 1910 south to Roseland, where the family lived at 311 West 110th Street and Hein worked as an iron worker in a car shop.",
    "By 1922 Marie was in the Dutch settlement around Leota, Minnesota, where she married John DeMots on 12 January. Her mother died nearby in 1925. In the spring of 1926 John, Marie and their three small daughters took the train to Lebanon, South Dakota, and a farm in Potter County.",
    "Marie died there in a car accident in which John was badly hurt, aged 45. The records disagree on the year, 1947 or 1948. She is buried in Gettysburg Cemetery."
   ],
@@ -122,6 +122,40 @@
    "Broek op Langedijk birth record of Hendrik Bakker, 1872",
    "Krommenie death act 22, 1825",
    "Bevolkingsregister Broek op Langedijk 1880-1890"
+  ]
+ },
+ "roseland-near-miss": {
+  "title": "Same streets, a decade apart",
+  "paras": [
+   "Henry Bakker and his father Pieter were living in Roseland, on Chicago's far South Side, by 1900. The census that June lists Pieter as a labourer in a car shop and Henry as a farm labourer, both naturalised, and Henry's son Peter Henry was born there in February 1901. Roseland was the Dutch settlement next to the Pullman car works.",
+   "Five years later the Vrees came to Chicago. Gerharda van den Berg and her eight children landed at New York on the Noordam in May 1905, bound for her husband Hein at 174 Hastings Street. That address was not in Roseland but on the West Side, in the Dutch quarter near 14th Street and Ashland Avenue. In April 1907 Hein's father, Willem Vree, an old Amsterdam skipper of seventy-two, followed them across.",
+   "By April 1910 the Vrees had moved south to Roseland, to 311 West 110th Street, where Hein worked as an iron worker in a car shop and Marie was eight. By then the Bakkers had gone the other way, over the state line to Munster and Highland in Lake County, Indiana. No record found so far puts the two families in Roseland in the same year, though both men worked in car shops and the window may have been a year or two around 1908.",
+   "So the families that would join in 1951 came within a few streets and a few years of each other in Chicago's Dutch South Side and, as far as the records show, never met. It took Henry's grandson Ronald and Hein's granddaughter Henrietta, meeting at a church in Phoenix, to bring them together."
+  ],
+  "sources": [
+   "1900 US census, Chicago Ward 34 (Roseland)",
+   "Cook County delayed birth certificate 41360 (Peter Henry Bakker)",
+   "Noordam manifest, New York, 23 May 1905",
+   "Robert P. Swierenga, 'The Groninger Hoek: Chicago's West Side Dutch'",
+   "Holland America Line passage register, Rotterdam, April 1907",
+   "1910 US census, Chicago Ward 33, ED 1433",
+   "1910 US census, Lake Co., Indiana"
+  ]
+ },
+ "bk-vree-willem": {
+  "title": "From the Amsterdam waterways to a Roseland grocery",
+  "paras": [
+   "Willem Vree was born in Amsterdam in the summer of 1834, the son of Pieter Cornelis Vree, a skipper, and Pieternella Willemina van der Star. He followed his father onto the inland waterways as a boat skipper, and on 30 January 1861 he married Klaasje Clases, a skipper's daughter from Harlingen in Friesland. Their son Hein, born in 1866, was named after her father.",
+   "By the 1880s Willem had come ashore and kept a shop in Amsterdam. On 7 October 1886 the Amsterdam district court dissolved his marriage to Klaasje at his suit, and the divorce was announced in the Algemeen Handelsblad that November. He later married again; his death record calls him the widower of Hendrika Nodwang.",
+   "His son Hein took the family to Chicago in 1904 and 1905. In late April 1907 Willem, then about seventy-two, followed, sailing from Rotterdam with his son-in-law Jan Jacob van Breemen, the husband of his daughter Gertie. In 1910 he was living with them in Chicago.",
+   "He did not retire. When he died on 23 November 1921, aged eighty-seven, at 10812 Wentworth Avenue in Roseland, the record gave his trade as grocer on his own account. He was buried in Mount Greenwood Cemetery. The old Amsterdam skipper outlived his crossing by fourteen years."
+  ],
+  "sources": [
+   "Cook County death record, 23 Nov 1921 (index)",
+   "Amsterdam marriage, 30 Jan 1861 (index)",
+   "Algemeen Handelsblad, 25 Nov 1886",
+   "Holland America Line passage register, Rotterdam, 27 Apr 1907",
+   "1910 US census, Chicago (index)"
   ]
  }
 }
