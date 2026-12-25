@@ -1,20 +1,23 @@
-/* Bakker Family Heritage brand: "the tile wall".
-   Two Dutch families, three home places, two crossings. The site is set like a wall of tin-glazed tiles:
-   cobalt drawn on a cool white glaze, one tile for each home place and each crossing, and a touch of orange
-   for the markers. All artwork is drawn for this archive by brand/make-art.py.
-   Type: Alegreya and Alegreya Sans (SIL Open Font License), loaded from Google Fonts.
+/* Bakker Family Heritage brand: "the tile wall in the bakery".
+   Two Dutch families, three home places, two crossings, and one bread baker. The site is set like the tiled wall of a
+   Dutch village bakery: cobalt drawn on tin glaze, set in oven-warm cream plaster, with terracotta for the markers and a
+   crust gold for the ornaments (wheat ears on the rules, a krakeling at the foot of each page, flour on the wall).
+   The home page lies over Blaeu's 1662 map of Holland's Noorderkwartier; the baker's band and Dirk de Geus's page show
+   Jan Steen's Leiden baker of 1658. Both are public domain (see brand/CREDITS.md). The tiles are drawn by brand/make-art.py.
+   Type: Alegreya and Alegreya Sans (SIL Open Font License), self-hosted in brand/fonts.
    Grades keep their stored words; each has one colour and never changes meaning. */
 @import url("fonts.css");
 
 html:root{color-scheme:light;
- --wall:#eef2f6;--glaze:#fbfcfa;--tile:#ffffff;--grout:#d3dce7;--edge:#c3cedd;
- --ink:#14213f;--soft:#4a5876;--blue:#1b3f8b;--blue-2:#122c66;--mid:#4a6fb5;--wash:#e1e9f5;--wash-2:#d2deef;
- --orange:#b4470f;--orange-2:#c4541a;
- --paper:var(--wall);--desk:var(--wash);--card:var(--glaze);--line:#7f8fad;--rule:var(--grout);
+ --wall:#f2e8d5;--glaze:#fcf8ef;--tile:#fffdf8;--grout:#e4d7bf;--edge:#d3c3a5;
+ --ink:#261c14;--soft:#5c4e3e;--blue:#1b3f8b;--blue-2:#122c66;--mid:#4a6fb5;--wash:#f6ecd6;--wash-2:#f1e2c1;--delft:#e1e9f5;
+ --orange:#a33e0b;--orange-2:#c4541a;--crust:#b9832f;--crust-ink:#7a5206;--oven:#2a1c12;--oven-ink:#f6ecd8;--oven-gold:#e3b560;
+ --paper:var(--wall);--desk:var(--wash);--card:var(--glaze);--line:#8e7c61;--rule:var(--grout);
  --accent:var(--blue);--on-accent:#fff;--male:#1b3f8b;--female:#8a3d74;
- --proven:#1c6a47;--likely:#1b4f9c;--trad:#6c3f86;--weak:#8a5a00;--on-chip:#fff;
+ --proven:#1c6a47;--likely:#1b4f9c;--trad:#6c3f86;--weak:#7d5200;--on-chip:#fff;
+ --shade:58,38,16;
  --serif:Alegreya,Georgia,"Times New Roman",serif;--sans:"Alegreya Sans","Gill Sans","Trebuchet MS",system-ui,sans-serif}
-html body{background:var(--wall);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55}
+html body{background:var(--wall) url(art/flour.svg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55}
 html h1,html h2,html h3{font-family:var(--serif);font-weight:700;letter-spacing:-.005em;color:var(--ink)}
 html h1 em,html h2 em{font-style:italic;font-weight:500;color:var(--blue)}
 html a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--blue) 45%,transparent)}
@@ -31,46 +34,50 @@ html .chip.Tradition{background:var(--trad)} html .chip.Weak{background:var(--we
 /* the unnamed join between the two lines */
 .knot{display:inline-block;flex:none;width:22px;height:22px;transform:rotate(45deg);background:var(--tile);border:2px solid var(--blue);box-shadow:inset 0 0 0 3px var(--tile),inset 0 0 0 4.5px var(--mid)}
 /* the wave band along the top of every page */
-html body::before{content:"";display:block;height:20px;background:var(--blue) url(tiles/frieze.svg) repeat-x 0 0/40px 20px}
+html body::before{content:"";display:block;height:20px;background:var(--blue) url(tiles/frieze.svg) repeat-x 0 0/40px 20px;border-bottom:3px solid var(--crust)}
 
 /* ---------- home: the tile wall ---------- */
-html header.band{display:block;max-width:none;margin:0;padding:0 max(4vw,16px) clamp(26px,3.4vw,44px);
- background-color:var(--glaze);
- background-image:linear-gradient(var(--grout) 1px,transparent 1px),linear-gradient(90deg,var(--grout) 1px,transparent 1px);
- background-size:150px 150px;background-position:50% 0;border-bottom:1px solid var(--edge)}
+html header.band{position:relative;isolation:isolate;overflow:hidden;display:block;max-width:none;margin:0;padding:0 max(4vw,16px) clamp(26px,3.4vw,44px);
+ background-color:var(--glaze);border-bottom:1px solid var(--edge)}
+/* Blaeu's Noorderkwartier, 1662, printed faint in cobalt on the glaze: Alkmaar and the Langedijk upper right of centre, the Zaan and Krommenie below, Amsterdam lower left. West is at the top, as Blaeu drew it. */
+html header.band::before{content:"";position:absolute;z-index:-2;top:0;right:0;width:min(100%,1680px);aspect-ratio:2200/1598;
+ background:url(art/blaeu-noorderkwartier-1662.webp) 64% 22%/114% auto no-repeat}
+html header.band::after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
+ background:linear-gradient(to bottom,rgba(252,248,239,0) 0,rgba(252,248,239,0) min(52vw,640px),var(--glaze) min(72vw,1040px)),
+  linear-gradient(90deg,rgba(252,248,239,.9) 0,rgba(252,248,239,.82) 26%,rgba(252,248,239,.34) 48%,rgba(252,248,239,0) 66%)}
 html header.band>*{max-width:1260px;margin-left:auto;margin-right:auto}
 html .sitenav,html nav.site{display:flex;flex-wrap:wrap;gap:0 28px;margin:0 auto;padding:6px 0 0;font:500 16.5px/1.3 var(--sans);letter-spacing:.02em}
 html .sitenav a,html nav.site a{color:var(--soft);text-decoration:none;padding:12px 0 9px;border-bottom:3px solid transparent}
 html .sitenav a:hover,html nav.site a:hover{color:var(--blue);border-bottom-color:var(--wash-2)}
 html .sitenav a[aria-current],html nav.site a[aria-current]{color:var(--ink);font-weight:700;border-bottom-color:var(--orange-2)}
 html .hero{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(28px,4vw,60px);align-items:start;padding-top:clamp(22px,3.4vw,46px)}
-html .hero-text{background:var(--glaze);box-shadow:0 0 0 14px var(--glaze)}
+html .hero-text{background:rgba(252,248,239,.88);box-shadow:0 0 26px 30px rgba(252,248,239,.88)}
 html header.band h1{font-size:clamp(42px,5.4vw,76px);font-weight:800;line-height:.98;margin:0 0 6px}
 html header.band h1 em{display:block;font-weight:500}
 html .lede{font:400 18.5px/1.62 var(--serif);color:var(--ink);max-width:62ch;margin:16px 0 0}
 html .lede.small{font:400 15.5px/1.5 var(--sans);color:var(--soft)}
 html .tableau{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 14px}
-html .tableau li{grid-column:span 2}
+html .tableau li{grid-column:span 2;background:rgba(252,248,239,.9);box-shadow:0 0 0 7px rgba(252,248,239,.9),0 3px 14px 6px rgba(var(--shade),.1)}
 html .tableau li.t-cross:nth-child(4):nth-last-child(2){grid-column:2/span 2}
 /* the baker's tile: not a place or a crossing, so its marker is the krakeling (the old baker's sign), not a number or letter */
 html .tilebtn .tn.tn-mark{background:var(--tile) url(tiles/krakeling.svg) 50% 50%/17px 17px no-repeat;box-shadow:inset 0 0 0 2px var(--orange-2),0 0 0 2.5px var(--glaze)}
 html .tilebtn{position:relative;display:block;width:100%;padding:0;border:0;background:none;color:var(--ink);text-align:left;text-decoration:none;cursor:pointer;font:400 14.5px/1.4 var(--sans)}
-html .tilebtn img{display:block;width:100%;height:auto;aspect-ratio:1;box-shadow:0 1px 0 #fff inset,0 2px 6px rgba(20,33,63,.16);transition:transform .2s ease,box-shadow .2s ease}
-html .tilebtn:hover img,html .tilebtn:focus-visible img{transform:translateY(-3px);box-shadow:0 8px 18px rgba(20,33,63,.22)}
+html .tilebtn img{display:block;width:100%;height:auto;aspect-ratio:1;box-shadow:0 1px 0 #fff inset,0 2px 6px rgba(var(--shade),.16);transition:transform .2s ease,box-shadow .2s ease}
+html .tilebtn:hover img,html .tilebtn:focus-visible img{transform:translateY(-3px);box-shadow:0 8px 18px rgba(var(--shade),.22)}
 html .tilebtn .tn,html .legend .tn{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--orange-2);color:#fff;font:700 14px/1 var(--sans)}
 html .tilebtn .tn{position:absolute;top:-8px;left:-8px;box-shadow:0 0 0 2.5px var(--glaze)}
 html .tilebtn b{display:block;margin-top:10px;font:700 17px/1.2 var(--serif);color:var(--ink)}
 html .tilebtn:hover b{color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-html .tilebtn>span:last-child{display:block;color:var(--soft);margin-top:2px;background:var(--glaze)}
+html .tilebtn>span:last-child{display:block;color:var(--soft);margin-top:2px}
 
 /* the two ways in, and the join between them */
 html .entries{margin-top:clamp(28px,3.6vw,48px)}
 html .entries>h2{font-size:clamp(26px,2.6vw,34px);margin:0 0 14px;display:inline-block;background:var(--glaze);box-shadow:0 0 0 8px var(--glaze)}
 html .entrygrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,210px) minmax(0,1fr);align-items:stretch}
 html .linebtn.entry{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:0;padding:22px 24px 20px;background:var(--tile);border:2px solid var(--blue);border-radius:0;
- box-shadow:inset 0 0 0 5px var(--tile),inset 0 0 0 6px var(--wash-2),0 2px 8px rgba(20,33,63,.1);font-family:var(--sans);transition:box-shadow .2s ease,transform .2s ease}
-html .linebtn.entry:hover{transform:translateY(-2px);box-shadow:inset 0 0 0 5px var(--tile),inset 0 0 0 6px var(--mid),0 10px 22px rgba(20,33,63,.18)}
-html .linebtn.entry.on{box-shadow:inset 0 0 0 5px var(--tile),inset 0 0 0 7px var(--orange-2),0 2px 8px rgba(20,33,63,.1)}
+ box-shadow:inset 0 0 0 5px var(--tile),inset 0 0 0 6px var(--wash-2),0 2px 8px rgba(var(--shade),.1);font-family:var(--sans);transition:box-shadow .2s ease,transform .2s ease}
+html .linebtn.entry:hover{transform:translateY(-2px);box-shadow:inset 0 0 0 5px var(--tile),inset 0 0 0 6px var(--mid),0 10px 22px rgba(var(--shade),.18)}
+html .linebtn.entry.on{box-shadow:inset 0 0 0 5px var(--tile),inset 0 0 0 7px var(--orange-2),0 2px 8px rgba(var(--shade),.1)}
 html .entry .eline{font:700 12.5px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange)}
 html .entry b{font:800 clamp(25px,2.4vw,32px)/1.08 var(--serif);color:var(--ink);margin-top:4px}
 html .entry .edates{font:500 italic 18px/1.3 var(--serif);color:var(--blue)}
@@ -99,7 +106,6 @@ html .howsure .keylist li{margin:0}
  html .joinnode p{margin:0}
 }
 @media (max-width:600px){
- html header.band{background-size:112px 112px}
  html .tableau{gap:16px 10px}
  html .tilebtn>span:last-child{display:none}
  html .tilebtn b{font-size:14.5px;margin-top:8px}
@@ -121,11 +127,11 @@ html .xstart button{display:flex;flex-direction:column;align-items:flex-start;ga
 html .xstart button small{font:500 12px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
 html .xstart button:hover{background:var(--wash)}
 html .xstart button[aria-pressed=true]{background:var(--blue);color:#fff}
-html .xstart button[aria-pressed=true] small{color:#d7e2f5}
+html .xstart button[aria-pressed=true] small{color:#f1e2c1}
 html .xqbox input{background:var(--tile);border:1.5px solid var(--line);border-bottom:2.5px solid var(--blue);border-radius:2px;color:var(--ink);font-family:var(--sans)}
-html .xqbox input::placeholder{color:#5d6b88}
+html .xqbox input::placeholder{color:#6a5a47}
 html .xqbox input:focus{outline:3px solid var(--orange-2);outline-offset:1px}
-html #xqres{background:var(--tile);border:1px solid var(--line);border-radius:2px;box-shadow:0 14px 34px rgba(20,33,63,.22)}
+html #xqres{background:var(--tile);border:1px solid var(--line);border-radius:2px;box-shadow:0 14px 34px rgba(var(--shade),.22)}
 html #xqres li{border-radius:0}
 html #xqres li[aria-selected=true],html #xqres li:hover{background:var(--wash)}
 html #xqres li b{font:700 18px/1.15 var(--serif);color:var(--ink)}
@@ -133,15 +139,15 @@ html .xjump .jlab{margin-left:10px}
 html .xjump button{background:var(--tile);border:1px solid var(--edge);border-radius:2px;color:var(--ink);font:500 15px/1.2 var(--sans)}
 html .xjump button:hover{border-color:var(--blue)}
 html .xjump button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-html .xchart{background-color:var(--wash);background-image:linear-gradient(#fff 1.5px,transparent 1.5px),linear-gradient(90deg,#fff 1.5px,transparent 1.5px);background-size:75px 75px;
- border:1px solid var(--edge);border-radius:2px;font-family:var(--sans);--background-color:var(--wash)}
-html #FamilyChart div.card-inner{background:var(--tile)!important;color:var(--ink)!important;border:1px solid #9fb0cc;border-top:5px solid var(--line);border-radius:0;box-shadow:0 2px 5px rgba(20,33,63,.14)}
+html .xchart{background-color:var(--delft);background-image:linear-gradient(#fff 1.5px,transparent 1.5px),linear-gradient(90deg,#fff 1.5px,transparent 1.5px);background-size:75px 75px;
+ border:1px solid var(--edge);border-radius:2px;font-family:var(--sans);--background-color:var(--delft)}
+html #FamilyChart div.card-inner{background:var(--tile)!important;color:var(--ink)!important;border:1px solid #c9bda6;border-top:5px solid var(--line);border-radius:0;box-shadow:0 2px 5px rgba(var(--shade),.14)}
 html #FamilyChart div.card-male div.card-inner{border-top-color:var(--male)}
 html #FamilyChart div.card-female div.card-inner{border-top-color:var(--female)}
 html #FamilyChart .card-label>div:first-child{font:700 16.5px/1.14 var(--serif);color:var(--ink)}
 html #FamilyChart .card-label>div{font-size:13px;line-height:1.25}
 html #FamilyChart .card-label>div:nth-child(3){color:var(--soft);font-size:12.5px}
-html #FamilyChart .card-main div.card-inner{background:var(--blue)!important;color:#fff!important;border-color:var(--blue-2);border-top-color:var(--orange-2);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--blue),0 6px 14px rgba(20,33,63,.25)}
+html #FamilyChart .card-main div.card-inner{background:var(--blue)!important;color:#fff!important;border-color:var(--blue-2);border-top-color:var(--orange-2);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--blue),0 6px 14px rgba(var(--shade),.25)}
 html #FamilyChart .card-main .card-label>div:first-child{color:#fff}
 html #FamilyChart .card-main .card-label>div:nth-child(3){color:#d7e2f5}
 html #FamilyChart div.card-inner.f3-path-to-main{outline:3px solid var(--orange-2);outline-offset:1px}
@@ -205,7 +211,7 @@ html .story .fn.g-Weak .g{color:var(--weak)} html .story .fn.g-Tradition .g{colo
 html .srcs{border-top:1px solid var(--edge)}
 html .srcs h3{font:700 12px/1.3 var(--sans);letter-spacing:.14em;color:var(--soft)}
 html .srcs ol,html .srcs p{font-size:15px}
-html .evscrim{background:rgba(12,22,50,.55)}
+html .evscrim{background:rgba(38,26,16,.55)}
 html footer.band{border-top:1px solid var(--edge);margin-top:28px;padding-top:22px!important;max-width:none;color:var(--soft)}
 html footer.band .lede{font:400 15.5px/1.5 var(--sans)!important;max-width:86ch}
 
@@ -213,7 +219,7 @@ html footer.band .lede{font:400 15.5px/1.5 var(--sans)!important;max-width:86ch}
 html .mapplate{max-width:1260px;margin:clamp(30px,4vw,56px) auto 0;padding:0 max(4vw,16px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:8px clamp(24px,3.4vw,48px);align-items:start}
 html .mapplate>h2{grid-column:1/-1;font-size:clamp(30px,3vw,40px);margin:0 0 10px}
 html .mapplate figure{margin:0}
-html .mapplate svg{display:block;width:100%;height:auto;box-shadow:0 2px 10px rgba(20,33,63,.14)}
+html .mapplate svg{display:block;width:100%;height:auto;box-shadow:0 2px 10px rgba(var(--shade),.14)}
 html .mapplate figcaption{font:italic 400 15px/1.5 var(--serif);color:var(--soft);margin-top:10px}
 html .legend{list-style:none;margin:0;padding:0;font:400 16.5px/1.5 var(--serif)}
 html .legend li{position:relative;padding:12px 0 12px 40px;border-top:1px solid var(--grout)}
@@ -225,8 +231,8 @@ html .legend li.cross .tn{background:var(--tile);color:var(--orange);box-shadow:
 @media (max-width:900px){ html .mapplate{grid-template-columns:1fr} html .legend{margin-top:12px} }
 
 /* ---------- generated pages: stories, people, timeline, name index ---------- */
-html body.ar-page{background-color:var(--wall);background-image:linear-gradient(var(--grout) 1px,transparent 1px),linear-gradient(90deg,var(--grout) 1px,transparent 1px);background-size:150px 150px;background-position:50% 20px}
-html body.ar-page .wrap{position:relative;max-width:940px;margin:0 auto 40px;background:var(--glaze);padding:10px clamp(20px,5vw,64px) 36px;border:1px solid var(--edge);border-top:0;box-shadow:0 2px 14px rgba(20,33,63,.08)}
+html body.ar-page{background-color:var(--wall);background-image:url(art/flour.svg),linear-gradient(var(--grout) 1px,transparent 1px),linear-gradient(90deg,var(--grout) 1px,transparent 1px);background-size:300px 300px,150px 150px,150px 150px;background-position:0 0,50% 23px,50% 23px}
+html body.ar-page .wrap{position:relative;max-width:940px;margin:0 auto 40px;background:var(--glaze);padding:10px clamp(20px,5vw,64px) 36px;border:1px solid var(--edge);border-top:0;box-shadow:0 2px 14px rgba(var(--shade),.08)}
 html body.ar-page nav.site{border-bottom:1px solid var(--edge);margin-bottom:clamp(24px,4vw,46px)}
 html body.ar-page nav.site a{margin-bottom:-1px}
 html body.ar-page h1{font-size:clamp(38px,5.4vw,60px);font-weight:800;line-height:1.02;text-wrap:balance;margin-bottom:.22em}
@@ -301,7 +307,7 @@ html .ann .anref .g{font-size:10px;letter-spacing:.1em;text-transform:uppercase}
 html .ann.g-Proven .g{color:var(--proven)} html .ann.g-Likely .g{color:var(--likely)}
 html .ann.g-Weak .g{color:var(--weak)} html .ann.g-Tradition .g{color:var(--trad)}
 html .evside{position:fixed;top:0;right:0;height:100dvh;width:var(--side-w);z-index:60;display:flex;flex-direction:column;
- background:var(--glaze);border-left:2px solid var(--blue);border-top:20px solid var(--blue);box-shadow:-16px 0 40px rgba(20,33,63,.2);
+ background:var(--glaze);border-left:2px solid var(--blue);border-top:20px solid var(--blue);box-shadow:-16px 0 40px rgba(var(--shade),.2);
  transform:translateX(102%);visibility:hidden;transition:transform .32s ease,visibility 0s .32s}
 html .evside.open{transform:none;visibility:visible;transition:transform .32s ease}
 html .evside-head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:16px 24px 12px;border-bottom:1px solid var(--edge)}
@@ -315,11 +321,11 @@ html .evside .evx:hover{background:var(--blue);color:#fff}
 html .evside-body{flex:1;overflow:auto;overflow-anchor:none;overscroll-behavior:contain;padding:0 24px 48px;position:relative;scrollbar-color:var(--edge) transparent}
 html .evside .ev{border-bottom:1px solid var(--edge);padding:20px 14px;margin:0 -14px;border-left:4px solid transparent;transition:background .3s,border-color .3s}
 html .evside .ev.hit{background:var(--wash);border-left-color:var(--orange-2)}
-html body.ar-page .evscrim{position:fixed;inset:0;z-index:59;background:rgba(12,22,50,.5);opacity:0;transition:opacity .3s}
+html body.ar-page .evscrim{position:fixed;inset:0;z-index:59;background:rgba(38,26,16,.5);opacity:0;transition:opacity .3s}
 html body.ar-page .evscrim.on{opacity:1}
 @media (min-width:1180px){ html body.ar-page.ev-open .wrap{margin-right:calc(var(--side-w) + 24px);margin-left:max(24px,calc(50vw - var(--side-w) - 470px))} }
 @media (max-width:760px){
- html .evside{top:auto;bottom:0;width:100%;height:86dvh;border-left:0;border-top:6px solid var(--blue);border-radius:10px 10px 0 0;transform:translateY(102%);box-shadow:0 -16px 40px rgba(12,22,50,.4)}
+ html .evside{top:auto;bottom:0;width:100%;height:86dvh;border-left:0;border-top:6px solid var(--blue);border-radius:10px 10px 0 0;transform:translateY(102%);box-shadow:0 -16px 40px rgba(38,26,16,.4)}
  html .evside-head{padding:20px 18px 10px;position:relative}
  html .evside-head::before{content:"";position:absolute;top:7px;left:50%;width:44px;height:4px;margin-left:-22px;border-radius:4px;background:var(--edge)}
  html body.ar-page .evside-head h2{font-size:26px}
@@ -372,7 +378,7 @@ html .srcs li,html ol.src li,html .facts li{overflow-wrap:anywhere}
 /* ---------- a person page that carries a tile in its header (site.json "person_tile") ---------- */
 html .phead.has-tile{display:grid;grid-template-columns:minmax(0,1fr) clamp(170px,22vw,220px);gap:clamp(20px,3vw,40px);align-items:start}
 html .phead .ptile{margin:6px 0 0}
-html .phead .ptile img{display:block;width:100%;height:auto;aspect-ratio:1;box-shadow:0 1px 0 #fff inset,0 2px 6px rgba(20,33,63,.16)}
+html .phead .ptile img{display:block;width:100%;height:auto;aspect-ratio:1;box-shadow:0 1px 0 #fff inset,0 2px 6px rgba(var(--shade),.16)}
 html .phead .ptile figcaption{margin-top:9px;font:400 13.5px/1.4 var(--sans);color:var(--soft)}
 html .phead .ptile figcaption b{display:block;font:700 15.5px/1.25 var(--serif);color:var(--ink)}
 @media (max-width:640px){
@@ -380,3 +386,68 @@ html .phead .ptile figcaption b{display:block;font:700 15.5px/1.25 var(--serif);
  html .phead .ptile{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:center;margin:0 0 6px}
  html .phead .ptile figcaption{margin:0}
 }
+
+/* ---------- the bakery: warm ornaments shared by every page ---------- */
+/* a wheat ear starts each section rule on the generated pages */
+html body.ar-page .wrap h2:not(.evside-head h2){position:relative}
+html body.ar-page .wrap h2:not(.evside-head h2)::before{content:"";position:absolute;top:-9px;left:0;width:76px;height:17px;background:var(--glaze) url(art/wheat.svg) 0 50%/64px 16px no-repeat}
+html body.ar-page .annstory>h2:first-child::before{display:none}
+/* a krakeling closes each page, hung on the footer rule */
+html body.ar-page footer,html footer.band{position:relative}
+html body.ar-page footer::before,html footer.band::before{content:"";position:absolute;top:-17px;left:50%;width:58px;height:34px;margin-left:-29px;background:url(art/krakeling-crust.svg) 50% 50%/30px 30px no-repeat}
+html body.ar-page footer::before{background-color:var(--glaze)}
+html footer.band::before{background-color:var(--wall);background-image:url(art/krakeling-crust.svg),url(art/flour.svg);background-size:30px 30px,300px 300px;background-position:50% 50%,0 0;background-repeat:no-repeat,repeat}
+html footer.band .credits{font-size:14px;line-height:1.6;max-width:96ch;margin-top:12px}
+/* crust gold on the small ornaments that were plain rules */
+html .entry .echain{border-top-color:var(--crust)}
+html .howsure{border-top:1px solid var(--edge)}
+html .xinfo .qh li{border-top-color:var(--grout)}
+html .tl li::before{border-color:var(--crust);background:var(--glaze)}
+html .card{border-left-color:var(--blue)}
+html .morefacts .mf-cue{color:var(--orange)}
+html body.ar-page h1+p.soft{color:var(--blue)}
+
+/* ---------- home: the map under the header, on narrow screens ---------- */
+@media (max-width:1020px){
+ html header.band::before{width:100%;min-height:440px;background-size:cover;background-position:62% 0}
+ html header.band::after{background:linear-gradient(to bottom,rgba(252,248,239,.72) 0,rgba(252,248,239,.8) 300px,var(--glaze) 440px)}
+}
+@media (max-width:700px){
+ html header.band::before{background-image:url(art/blaeu-noorderkwartier-1662-s.webp);min-height:380px}
+ html header.band::after{background:linear-gradient(to bottom,rgba(252,248,239,.72) 0,rgba(252,248,239,.8) 250px,var(--glaze) 380px)}
+ html .hero-text{background:none;box-shadow:none}
+ html header.band h1{text-shadow:0 0 12px var(--glaze),0 0 4px var(--glaze)}
+ html .hero-text .intro{background:rgba(252,248,239,.82);box-shadow:0 0 0 10px rgba(252,248,239,.82)}
+}
+
+/* ---------- home: the baker's band, the warm room behind the tile wall ---------- */
+html .bakerband{position:relative;isolation:isolate;overflow:hidden;margin:clamp(34px,4.4vw,64px) 0 0;background:var(--oven);color:var(--oven-ink);border-top:3px solid var(--crust);border-bottom:3px solid var(--crust)}
+html .bakerband .bb-in{max-width:1260px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:stretch}
+html .bakerband figure{margin:0;position:relative;min-height:340px}
+html .bakerband figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 40%}
+html .bakerband figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,28,18,.0) 62%,var(--oven) 100%),linear-gradient(to top,rgba(42,28,18,.82) 0,rgba(42,28,18,0) 34%)}
+html .bakerband figcaption{position:absolute;z-index:1;left:16px;right:18%;bottom:10px;font:italic 400 14px/1.45 var(--serif);color:var(--oven-ink)}
+html .bakerband .bb-text{padding:clamp(26px,3.6vw,50px) max(4vw,18px) clamp(26px,3.6vw,48px) clamp(22px,3.4vw,52px)}
+html .bakerband .kicker{color:var(--oven-gold)}
+html .bakerband h2{font-size:clamp(30px,3.2vw,44px);line-height:1.04;color:var(--oven-ink);margin:0 0 12px}
+html .bakerband h2 em{color:var(--oven-gold)}
+html .bakerband p{font:400 18px/1.62 var(--serif);color:var(--oven-ink);max-width:58ch;margin:0 0 12px}
+html .bakerband .bb-links{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:20px}
+html .bakerband .bb-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px 9px;border-radius:2px;font:700 15.5px/1.2 var(--sans);text-decoration:none;color:var(--oven);background:var(--oven-gold);border:1.5px solid var(--oven-gold)}
+html .bakerband .bb-links a+a{background:none;color:var(--oven-ink);border-color:var(--oven-gold)}
+html .bakerband .bb-links a:hover{background:var(--oven-ink);border-color:var(--oven-ink);color:var(--oven)}
+html .bakerband :focus-visible{outline-color:var(--oven-gold)}
+@media (max-width:820px){
+ html .bakerband .bb-in{grid-template-columns:1fr}
+ html .bakerband figure{min-height:0;aspect-ratio:6/4}
+ html .bakerband figure::after{background:linear-gradient(to top,var(--oven) 0,rgba(42,28,18,.7) 26%,rgba(42,28,18,0) 56%)}
+ html .bakerband figcaption{right:16px}
+}
+@media (min-width:1100px){ html body.drawer-open .bakerband .bb-in{grid-template-columns:1fr} html body.drawer-open .bakerband figure{aspect-ratio:6/4} }
+
+/* ---------- a painted plate inside a person's story (site.json "person_extra") ---------- */
+html .plate{margin:30px 0 28px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:end;padding:14px;background:var(--wash);border:1px solid var(--edge);border-left:4px solid var(--crust)}
+html .plate img{display:block;width:100%;height:auto;box-shadow:0 2px 8px rgba(var(--shade),.3)}
+html .plate figcaption{font:400 14.5px/1.5 var(--sans);color:var(--soft)}
+html .plate figcaption b{display:block;font:700 17px/1.25 var(--serif);color:var(--ink);margin-bottom:4px}
+@media (max-width:640px){ html .plate{grid-template-columns:1fr} }
