@@ -2251,6 +2251,18 @@
    "image": "",
    "transcript": "",
    "confidence": "Likely"
+  },
+  {
+   "claim": "History of the Mennonite congregation of Koe- en Langedijk / Broek op Langedijk: 26 members in 1783, 22 in 1790, 21 in 1806; near-bankruptcy after 1810; list of preachers (no de Geus).",
+   "title": "J. Zeeman, 'Ruim drie eeuwen Doopsgezinde gemeente te Langedijk', West-Frieslands Oud en Nieuw 46 (1979), pp. 37-44",
+   "date": "1979",
+   "repository": "Internet Archive",
+   "citation": "west-frieslands-oud-en-nieuw-46-1979",
+   "url": "https://archive.org/details/west-frieslands-oud-en-nieuw-46-1979",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
   }
  ],
  "bk-jan-degeus-1791": [
@@ -3231,6 +3243,18 @@
    "image": "",
    "transcript": "",
    "confidence": "Weak"
+  },
+  {
+   "claim": "Family memoir of the 1848 crossing on the Schandica (Scandia), 35 days, from a Drenthe village to Zeeland, Michigan, written by Johannes's sister Grietje (Mrs. J. H. Boone).",
+   "title": "De Grondwet, 27 Feb 1912, p. 11",
+   "date": "1912-02-27",
+   "repository": "Koninklijke Bibliotheek, Delpher",
+   "citation": "urn ddd:110621134:mpeg21:a0149",
+   "url": "https://resolver.kb.nl/resolve?urn=ddd:110621134:mpeg21:a0149",
+   "access": "open, no login",
+   "image": "evidence/1912-grondwet-reis-en-aankomst-tamme-vandenbosch-memoir.jpg",
+   "transcript": "",
+   "confidence": "Likely"
   }
  ],
  "bk-lyda-kropschot": [
@@ -3319,6 +3343,102 @@
    "image": "",
    "transcript": "",
    "confidence": "Likely"
+  },
+  {
+   "claim": "'Wegens vertrek naar N. America': auction on Tuesday 4 Apr 1848 at 10 a.m. at the house of Tamme van den Bosch at Witten of 3 horses, 20 head of horned cattle, 80 sheep, 2 fat pigs, 3 iron-shod wagons, farm implements, potatoes and household goods. Notary H. H. van Lier.",
+   "title": "Drentsche Courant (Assen), 31 Mar 1848, p. 4, advertisement",
+   "date": "1848-03-31",
+   "repository": "Koninklijke Bibliotheek, Delpher",
+   "citation": "urn ddd:010786673:mpeg21:a0003",
+   "url": "https://resolver.kb.nl/resolve?urn=ddd:010786673:mpeg21:a0003",
+   "access": "open, no login",
+   "image": "evidence/1848-drentsche-courant-boelgoed-tamme-vandenbosch-witten.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Notarial repertory 1848: Tamme van den Bosch, living at Witten, principal party; notary mr. H. H. van Lier, Assen, act 47 (the auction record; deed not read).",
+   "title": "Notarisakten Assen 0114.07, 1848, no. 47",
+   "date": "1848",
+   "repository": "Drents Archief, via Open Archives",
+   "citation": "dar 69764d59-bcb1-441b-b012-7a504c679166",
+   "url": "https://www.drentsarchief.nl/onderzoeken/genealogie/zoeken/deeds/69764d59-bcb1-441b-b012-7a504c679166",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Emigrant register: Tamme van den Bosch, former residence Assen, Drenthe, 1848.",
+   "title": "Emigranten vanuit Nederland 1848-1877",
+   "date": "1848",
+   "repository": "Nationaal Archief 2.04.23.02, inv. 26VI, folio 8",
+   "citation": "index NT00254",
+   "url": "https://www.nationaalarchief.nl/onderzoeken/index/nt00254/8fbff108-c442-102d-a078-0050569c51dd",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Letter of A. Van den Bosch, Noordeloos, 9 Feb 1887: Tamme Van den Bosch and Grietje Bont left the gemeente Assen in 1848 with 6 children and 8 grandchildren (16 souls); son K. Van den Bosch, minister of the Christian Reformed Church of the Netherlands, followed in '1855' with 7 souls; mother died 1865, father 1874, leaving 9 children and 72 grandchildren; one sister died 57 years and 2 months before 1 Feb 1887; now 6 brothers and 3 sisters, 252 souls.",
+   "title": "De Grondwet, 15 Feb 1887, p. 4, 'Eene Uitgebreide Familie'",
+   "date": "1887-02-15",
+   "repository": "Koninklijke Bibliotheek, Delpher",
+   "citation": "urn ddd:110620109:mpeg21:a0086",
+   "url": "https://resolver.kb.nl/resolve?urn=ddd:110620109:mpeg21:a0086",
+   "access": "open, no login",
+   "image": "evidence/1887-grondwet-eene-uitgebreide-familie.jpg",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage 7 Mar 1821: Tamme Molles van den Bosch, 23, born De Knijpe, son of Molle Tammes van den Bosch and Grietje Hanzes; Grietje Koenen Bont, 21, born Wapserveen, daughter of Koene Pieters Bont and Annigjen Koenderts.",
+   "title": "Weststellingwerf marriage register 1821, act 8",
+   "date": "1821-03-07",
+   "repository": "Tresoar (AlleFriezen), via Open Archives",
+   "citation": "frl 1014b74a-91ae-b0b4-3ae3-ee4c777e7075",
+   "url": "http://allefriezen.nl/zoeken/deeds/1014b74a-91ae-b0b4-3ae3-ee4c777e7075",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Confession of faith 11 Nov 1821: Tamme Molles van den Bosch, of Nijensleek, and Grietje Koenen Bonte.",
+   "title": "Lidmatenregister Hervormde gemeente Peperga en Blesdijke",
+   "date": "1821-11-11",
+   "repository": "Tresoar, DTB 774, via Open Archives",
+   "citation": "frl 9d927e46-cafa-4f23-b7c5-e9c1b14affda",
+   "url": "http://allefriezen.nl/zoeken/deeds/9d927e46-cafa-4f23-b7c5-e9c1b14affda",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "1848 settlers of Zeeland named on the 1887 monument include Tamme Van den Bosch, Tamme A. Huizinga, Hendrik Pijl and Evert Evers.",
+   "title": "De Grondwet, 2 Sep 1913, p. 11, 'Eerste nederzetters van Zeeland'",
+   "date": "1913-09-02",
+   "repository": "Koninklijke Bibliotheek, Delpher",
+   "citation": "urn ddd:110621411:mpeg21:a0154",
+   "url": "https://resolver.kb.nl/resolve?urn=ddd:110621411:mpeg21:a0154",
+   "access": "open, no login",
+   "image": "evidence/1913-grondwet-eerste-nederzetters-zeeland-p11.jpg",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Public sale 8 May 1885 at the house of Jacob Glerum, one mile east of the Noordeloos church, 'on the former farm of Tamme Van den Bosch'.",
+   "title": "De Grondwet, 5 May 1885, p. 4, advertisement",
+   "date": "1885-05-05",
+   "repository": "Koninklijke Bibliotheek, Delpher",
+   "citation": "urn ddd:110619241:mpeg21:a0021",
+   "url": "https://resolver.kb.nl/resolve?urn=ddd:110619241:mpeg21:a0021",
+   "access": "open, no login",
+   "image": "evidence/1885-grondwet-verkooping-boerderij-tamme-vandenbosch-p4.jpg",
+   "transcript": "",
+   "confidence": "Likely"
   }
  ],
  "bk-grietje-bont": [
@@ -3356,6 +3476,168 @@
    "citation": "nha 9EF442EC-1174-433C-B040-0D440244A097",
    "url": "https://www.openarchieven.nl/nha:9EF442EC-1174-433C-B040-0D440244A097/en",
    "access": "open",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-koene-vandenbosch-1818": [
+  {
+   "claim": "Ds. K. Van den Bosch died Friday 12 Nov 1897 at 3.15 p.m., aged 79 years, 8 months and 24 days, after years of bronchitis; nearly 40 years in the ministry. Signed M. Van den Bosch for wife, children and children-in-law, Grand Haven, 15 Nov 1897.",
+   "title": "De Grondwet (Holland, Mich.), 16 Nov 1897, p. 8, death notice",
+   "date": "1897-11-16",
+   "repository": "Koninklijke Bibliotheek, Delpher (Roosevelt Study Center copy)",
+   "citation": "urn ddd:110620615:mpeg21:a0085",
+   "url": "https://resolver.kb.nl/resolve?urn=ddd:110620615:mpeg21:a0085",
+   "access": "open, no login",
+   "image": "evidence/1897-grondwet-death-notice-ds-k-vandenbosch.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Koene's own life sketch, written for the CRC Jaarboekje (the paper says 'for 1897'; he gives his age as 73), reprinted after his death with notes: married 26 Dec 1840 to Maria Rook (printed 'Raak'), 7 children, 3 died; she died 11 May 1887; remarried 1 Oct 1888 Trijntje Decker; served Noordeloos, Grand Haven and Chicago. Sketch: born Friesland 19 Feb 1818; converted at 21; De Cock's sermon on true faith; studied while rocking the cradle and knitting; student boarders; examined 1846; Elburg, 't Loo, Noordeloos; gift of f1000 for travel; left late March 1856 via Havre, 48 days to New York; installed in the woods, wagon pulpit; withdrew from the Reformed Church, kept 16 members; served Graafschap, Zeeland, Vriesland, Grand Rapids, Polkton, Milwaukee for eight years; axe and spade on the wagon; salary $300 then $400.",
+   "title": "De Grondwet, 30 Nov 1897, p. 5, 'Ds. K. Van den Bosch'",
+   "date": "1897-11-30",
+   "repository": "Koninklijke Bibliotheek, Delpher",
+   "citation": "urn ddd:110620617:mpeg21:a0096; full OCR in sources/w9/delpher-ocr-w9.txt",
+   "url": "https://resolver.kb.nl/resolve?urn=ddd:110620617:mpeg21:a0096",
+   "access": "open, no login",
+   "image": "evidence/1897-grondwet-ds-k-vandenbosch-autobiography.jpg",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Letter of 14 Mar 1857 from K. van den Bosch, minister at Noordeloos, to the consistory at Zeeland, renouncing fellowship because he could not hold those joined to the Dutch Reformed Church to be the true church of Jesus Christ; read at Classis Holland, Zeeland, 8 Apr 1857, with the secessions of Graafschap, Polkton and Rev. H. G. Klyn.",
+   "title": "G. Stob (ed.), 'Pages from the Past: The Secession of 1857', The Reformed Journal 7/3 (March 1957), pp. 13-17, printing Minutes of Classis Holland 1848-1858, pp. 240-243; Dutch text in H. E. Dosker, Levensschets van Rev. A. C. van Raalte (1893), pp. 262-263",
+   "date": "1857-03-14",
+   "repository": "Internet Archive",
+   "citation": "reformed-journal-1951_1957-03_7_3; levensschetsvan00doskgoog",
+   "url": "https://archive.org/details/reformed-journal-1951_1957-03_7_3",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Biographical sketch by his great-nephew Prof. J. G. Vanden Bosch (Calvin College): born Wolvega 19 Feb 1818; family moved near Meppel; married Maria Rook at 22; peat digger and seller; family joined the Secession; studied with F. A. and W. A. Kok; examined by the northern delegates overnight outside Zwolle, refusing examiners who would not subscribe the Three Forms of Unity; ordained Elburg March 1847; Het Loo; Noordeloos; 1857 secession; sole minister for almost seven years; Noordeloos 1856-69, First Grand Haven 1869-78, First Chicago 1878-81; president of General Assembly 1873; hot temper and touchiness; opposed to fire insurance; died Grand Haven November 1897.",
+   "title": "J. G. Vanden Bosch, 'Koene Vanden Bosch', The Reformed Journal 4/8 (September 1954), pp. 13-15",
+   "date": "1954-09",
+   "repository": "Internet Archive",
+   "citation": "reformed-journal-1951_1954-09_4_8",
+   "url": "https://archive.org/details/reformed-journal-1951_1954-09_4_8",
+   "access": "open, no login",
+   "image": "evidence/1954-reformed-journal-koene-vandenbosch-p13.jpg",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Koene van den Bosch, third minister of the Seceder congregation of Noordeloos (Zuid-Holland), installed 26 Feb 1854, coming from Apeldoorn; earlier at Elburg 1847-1848; farewell sermon 13 Mar 1856 on accepting a call to the new congregation of Noordeloos, Michigan, a daughter of Zeeland in Classis Holland; members of the Dutch congregation went with him.",
+   "title": "C. Smits, De Afscheiding van 1834, deel 2 (De classis Dordrecht c.a.), ch. 27 'Noordeloos', pp. 362-363",
+   "date": "1854-1856",
+   "repository": "DBNL",
+   "citation": "smit303afsc02_01_0029",
+   "url": "https://www.dbnl.org/tekst/smit303afsc02_01/smit303afsc02_01_0029.php",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Beets: up to 1863 the Rev. K. Vanden Bosch was the only pastor of the 1857 churches; 'a man of strong convictions' with a violent temper; travelled with a yoke of oxen through the Michigan forests; organised a church at Milwaukee and worked in Illinois, Iowa and New Jersey; clerk of the first classis with Klyn as president; Klyn and Vanden Bosch letter to the Dutch Seceder synod (Appendix I).",
+   "title": "Henry Beets, The Christian Reformed Church in North America (1923), pp. 48-49, 62-63, 146-147, 247-249",
+   "date": "1923",
+   "repository": "Internet Archive",
+   "citation": "christianreforme00beet",
+   "url": "https://archive.org/details/christianreforme00beet",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Gedenkboek: April 8, 1857 the birthday of the CRC; Van den Bosch scriba of the first classis; at Classis of 8 June 1859 he declared he could no longer go on and walked out, reconciled at the October 1859 classis through Rev. R. Smit; character sketch: big, rough, quick-tempered but God-fearing; a poor circuit rider; buried at Grand Haven.",
+   "title": "Gedenkboek van het vijftigjarig jubileum der Christelijke Gereformeerde Kerk, 1857-1907 (1907), pp. 24-26, 38-39, 246-247",
+   "date": "1907",
+   "repository": "Internet Archive",
+   "citation": "gedenkboekvanhet00chri",
+   "url": "https://archive.org/details/gedenkboekvanhet00chri",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage 23 Dec 1840: Koene Tammes van den Bosch, 22, born Wolvega, labourer, living Havelte, son of Tamme Molles van den Bosch, labourer, and Grietjen Koenen Bont; to Marrigjen Hendriks Rook, 23, born Vollenhove, daughter of Hendrik Alberts Rook, farmer, and Geesjen Harms Timmerman.",
+   "title": "Ruinerwold marriage register 1840, act 17",
+   "date": "1840-12-23",
+   "repository": "Drents Archief 1101.24, via Open Archives",
+   "citation": "dar 9780e319-ef5f-48e4-b269-3ef0d7e91fce",
+   "url": "https://www.openarchieven.nl/dar:9780e319-ef5f-48e4-b269-3ef0d7e91fce",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Emigrant register: Koene van den Bosch, former residence Noordeloos, Zuid-Holland, 1856.",
+   "title": "Emigranten vanuit Nederland 1848-1877",
+   "date": "1856",
+   "repository": "Nationaal Archief 2.04.23.02, inv. 26III, folio 47",
+   "citation": "index NT00254",
+   "url": "https://www.nationaalarchief.nl/onderzoeken/index/nt00254/8fbfc3f4-c442-102d-a078-0050569c51dd",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Noord-Apeldoorn population register 1849-1860: Koene van den Bosch b. 1818 Blesse, with Tamme (Ruinerwold), Hendrik (Ruinerwold), Marinus (Apeldoorn 1849) and Gradus (Apeldoorn 1851).",
+   "title": "Bevolkingsregister Apeldoorn, Noord-Apeldoorn 1849-1860, deel 247, no. 32",
+   "date": "1849-1860",
+   "repository": "CODA Apeldoorn, via Open Archives",
+   "citation": "cod aa7c9cc1-18bf-77e2-68b9-4c92bd98b5f6",
+   "url": "https://archieven.coda-apeldoorn.nl/detail.php?id=5542497",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-marrigje-rook-1817": [
+  {
+   "claim": "Marriage 23 Dec 1840 at Ruinerwold of Koene Tammes van den Bosch and Marrigjen Hendriks Rook, 23, born Vollenhove.",
+   "title": "Ruinerwold marriage register 1840, act 17",
+   "date": "1840-12-23",
+   "repository": "Drents Archief 1101.24, via Open Archives",
+   "citation": "dar 9780e319-ef5f-48e4-b269-3ef0d7e91fce",
+   "url": "https://www.openarchieven.nl/dar:9780e319-ef5f-48e4-b269-3ef0d7e91fce",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-grietje-vandenbosch-1838": [
+  {
+   "claim": "'Reis en aankomst van T. Van den Bosch', by Mrs. J. H. Boone, born Van den Bosch, Zeeland, Mich., 1910: talk of America 'after the persecutions'; three sons wanted to go; mother hesitated because Ds. K. Van den Bosch, the eldest of nine children, could not come; ready in March 1848; left 1 May 1848 with the families Hillebrand, Kamps, Evers, Diekema, Schepers, Ten Hake, Vredeveld, Pijl, Poes, Edingen and widow Essing; 'the only household in the village that belonged to the Seceders'; ship Schandica, 35 days, a storm, three children died aboard; Jan Steketee gave them shelter at Zeeland; father a butcher, then land in section 13; fever in the second autumn; Rev. Van der Meulen 'our doctor, dominie and father'.",
+   "title": "De Grondwet, 27 Feb 1912, p. 11, series no. LXI",
+   "date": "1912-02-27 (written 1910)",
+   "repository": "Koninklijke Bibliotheek, Delpher",
+   "citation": "urn ddd:110621134:mpeg21:a0149",
+   "url": "https://resolver.kb.nl/resolve?urn=ddd:110621134:mpeg21:a0149",
+   "access": "open, no login",
+   "image": "evidence/1912-grondwet-reis-en-aankomst-tamme-vandenbosch-memoir.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Birth 28 Aug 1838 at Havelte of Grietje, daughter of Tamme van den Bosch, farmer, 41, and Grietje Koenen Bond, 40.",
+   "title": "Havelte birth register 1838, act 52",
+   "date": "1838-08-28",
+   "repository": "Drents Archief 1100.13, via Open Archives",
+   "citation": "dar 74891c68-b6c3-4e1d-a38b-babcd90394f2",
+   "url": "https://www.openarchieven.nl/dar:74891c68-b6c3-4e1d-a38b-babcd90394f2",
+   "access": "free",
    "image": "",
    "transcript": "",
    "confidence": "Likely"
