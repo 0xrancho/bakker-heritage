@@ -1155,6 +1155,30 @@
    "image": "",
    "transcript": "",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Birth at Huinen, Putten: Elisabeth, daughter of Gerrit Doppenberg, 34, bouwman, and Geertje Hendriksen, 34 (index date 8 Jun 1832; her 1872 death record says 8 Jan 1832).",
+   "title": "Putten birth register 1832, act 34",
+   "date": "1832",
+   "repository": "Gelders Archief 0207 (inv. 3349.01), via Open Archives",
+   "citation": "gld AACED540-680E-42C8-9EFD-2271E777028B",
+   "url": "https://www.openarchieven.nl/gld:AACED540-680E-42C8-9EFD-2271E777028B/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Not the same woman: Geertje van Reems, born Barneveld 1 May 1797, daughter of Hendrik van Reems and Grietje van Hierden, wife of Geurt van Lagen, died at Houtdorp, Ermelo, 20 May 1882. Elisabeth's 1872 death record calls her mother 'Geertje van Reems', but Geertje Hendriks was dead by Oct 1840.",
+   "title": "Ermelo death register 1882, act 37",
+   "date": "20 May 1882",
+   "repository": "Gelders Archief 0207 (inv. 4872.03), via Open Archives",
+   "citation": "gld F4986C0A-9B87-45E3-93C4-D41DCBE696EF",
+   "url": "https://www.openarchieven.nl/gld:F4986C0A-9B87-45E3-93C4-D41DCBE696EF/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
   }
  ],
  "bk-janet-demots": [
@@ -1660,6 +1684,30 @@
    "access": "free account",
    "image": "",
    "transcript": "Johannes Vandenbosch 38 | Lyda 35 | Grietje 17 | Tamme 15 | Leendert 13 | Hendrik 11 | Dina 9 | Anna 7 | Hendrika 5 | Johanna 3 | Pieter 1",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Birth act no. 47, Havelte, registered 23 Jul 1841: Tamme van den Bosch, 44, landbouwer at Havelte, declares that his wife Grietje Koenen Bond, 43, gave birth on the 22nd at his house no. 43 to a son, Johannes. Witnesses Lucas Geerts Huiskes and Jannes Hendriks Mulder. Signed T. T. v. d. Bosch.",
+   "title": "Havelte birth register 1841, act 47",
+   "date": "22 Jul 1841",
+   "repository": "Drents Archief 1100.13, via Open Archives",
+   "citation": "dar b29dd0e2-9f20-49b3-a2f9-a3d456c54e53",
+   "url": "https://www.openarchieven.nl/dar:b29dd0e2-9f20-49b3-a2f9-a3d456c54e53/en",
+   "access": "free",
+   "image": "evidence/1841-havelte-birth-johannes-vandenbosch-thumb.jpg",
+   "transcript": "No. 47 | Op heden, den drie en twintigsten julij achttien honderd een en veertig, verscheen voor mij ... Burgemeester ... der gemeente Havelte ... Tamme van den Bosch, oud [vier en veertig, age hard to read at thumbnail size; index 44] jaar, landbouwer ... woonachtig te Havelte ... dat zijne echtgenoote Grietje Koenen Bond oud drie en veertig jaar den twee en twintigsten dezer ... ten huize van hem comparant No 43 bevallen is van een kind van het mannelijk geslacht ... Johannes | getuigen Lucas Geerts Huiskes ... Jannes Hendriks Mulder | signed T. T. v.d. Bosch",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Her maiden name in her sons' records: Leindert Van Den Bosch's Iowa marriage names his parents Johannes Van Den Bosch and Lyda Kropschat; Henry Van Den Bosch's Minnesota death record names his mother Lyda Cropshot.",
+   "title": "Iowa, County Marriages, 1838-1934; Minnesota, Deaths, 1887-2001",
+   "date": "",
+   "repository": "FamilySearch",
+   "citation": "Iowa index XJCG-Q5F",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XJCG-Q5F",
+   "access": "free account",
+   "image": "",
+   "transcript": "",
    "confidence": "Likely"
   }
  ],
@@ -2217,6 +2265,950 @@
    "repository": "Dignity Memorial",
    "citation": "Olinger Chapel Hill, Centennial CO",
    "url": "https://www.dignitymemorial.com/obituaries/centennial-co/henrietta-bakker-7233358",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vree-willem": [
+  {
+   "claim": "Marriage at Amsterdam, 30 Jan 1861: Willem Vree, 26, schipper, born Amsterdam, son of Pieter Cornelis Vree, schipper, and Pieternella Willemina van der Star[hz]; to Klaasje Clases, 21, born Harlingen, daughter of Hein Clases and Gerardina van Leeuwen, schipperse. Margin: divorce by judgment of the Amsterdam court, 7 Oct 1886.",
+   "title": "Amsterdam marriage register 1861, reg. 1 fol. 60v",
+   "date": "30 Jan 1861",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha B8B66EE0-5D42-47E7-BFD0-DAA512384483; scan behind proxy.archieven.nl (blocks scripts: not reachable)",
+   "url": "https://www.openarchieven.nl/nha:B8B66EE0-5D42-47E7-BFD0-DAA512384483/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Death at Dordrecht, 3 Jun 1872: Aart Vree, 7 months, son of Willem Vree and Klaasje Clases (the family were inland skippers moving between ports).",
+   "title": "Dordrecht death register 1872, act 460",
+   "date": "3 Jun 1872",
+   "repository": "Regionaal Archief Dordrecht, via Open Archives",
+   "citation": "rad 0084B2BF-CA3E-4DB5-9262-14D2458E8673",
+   "url": "https://www.openarchieven.nl/rad:0084B2BF-CA3E-4DB5-9262-14D2458E8673/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-clases-klaasje": [
+  {
+   "claim": "Marriage at Amsterdam, 30 Jan 1861: Willem Vree, 26, schipper, born Amsterdam, son of Pieter Cornelis Vree, schipper, and Pieternella Willemina van der Star[hz]; to Klaasje Clases, 21, born Harlingen, daughter of Hein Clases and Gerardina van Leeuwen, schipperse. Margin: divorce by judgment of the Amsterdam court, 7 Oct 1886.",
+   "title": "Amsterdam marriage register 1861, reg. 1 fol. 60v",
+   "date": "30 Jan 1861",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha B8B66EE0-5D42-47E7-BFD0-DAA512384483; scan behind proxy.archieven.nl (blocks scripts: not reachable)",
+   "url": "https://www.openarchieven.nl/nha:B8B66EE0-5D42-47E7-BFD0-DAA512384483/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Birth at Harlingen, 29 Mar 1839: Klaasje, daughter of Hein Clases and Gerardina van Leeuwen. Thumbnail of the act read: the father's name 'Hein Clases' opens the act and he signs 'H. Clases'; the rest is too small to read.",
+   "title": "Harlingen birth register 1839 (Tresoar, BS Harlingen deel 1016)",
+   "date": "29 Mar 1839",
+   "repository": "Tresoar / AlleFriezen, via Open Archives",
+   "citation": "frl ad7c7b50-64b7-48d5-67e3-65ab3b604372",
+   "url": "https://www.openarchieven.nl/frl:ad7c7b50-64b7-48d5-67e3-65ab3b604372/en",
+   "access": "free",
+   "image": "evidence/1839-harlingen-birth-klaasje-clases-thumb.jpg",
+   "transcript": "(thumbnail only) ...Hein Clases ... | signature: H. Clases",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vree-pieter-cornelis": [
+  {
+   "claim": "Marriage at Amsterdam, 27 Dec 1820: Pieter Cornelis Vree, 19, schipper, born Amsterdam, son of Leendert Vree, schipper, and Neeltje Oudshoorn; to Pieternella Willemina van der Star[hz], 24, born Amsterdam, daughter of Arie van der Star[hz] and Willemijntje van der Pluijm.",
+   "title": "Amsterdam marriage register 1820, reg. 5 fol. 48v",
+   "date": "27 Dec 1820",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 4F29B014-0435-42D5-BD6A-E241F2EE829C",
+   "url": "https://www.openarchieven.nl/nha:4F29B014-0435-42D5-BD6A-E241F2EE829C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Amsterdam, 30 Jan 1861: Willem Vree, 26, schipper, born Amsterdam, son of Pieter Cornelis Vree, schipper, and Pieternella Willemina van der Star[hz]; to Klaasje Clases, 21, born Harlingen, daughter of Hein Clases and Gerardina van Leeuwen, schipperse. Margin: divorce by judgment of the Amsterdam court, 7 Oct 1886.",
+   "title": "Amsterdam marriage register 1861, reg. 1 fol. 60v",
+   "date": "30 Jan 1861",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha B8B66EE0-5D42-47E7-BFD0-DAA512384483; scan behind proxy.archieven.nl (blocks scripts: not reachable)",
+   "url": "https://www.openarchieven.nl/nha:B8B66EE0-5D42-47E7-BFD0-DAA512384483/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vanderstar-pieternella": [
+  {
+   "claim": "Marriage at Amsterdam, 27 Dec 1820: Pieter Cornelis Vree, 19, schipper, born Amsterdam, son of Leendert Vree, schipper, and Neeltje Oudshoorn; to Pieternella Willemina van der Star[hz], 24, born Amsterdam, daughter of Arie van der Star[hz] and Willemijntje van der Pluijm.",
+   "title": "Amsterdam marriage register 1820, reg. 5 fol. 48v",
+   "date": "27 Dec 1820",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 4F29B014-0435-42D5-BD6A-E241F2EE829C",
+   "url": "https://www.openarchieven.nl/nha:4F29B014-0435-42D5-BD6A-E241F2EE829C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vree-leendert": [
+  {
+   "claim": "Marriage at Amsterdam, 27 Dec 1820: Pieter Cornelis Vree, 19, schipper, born Amsterdam, son of Leendert Vree, schipper, and Neeltje Oudshoorn; to Pieternella Willemina van der Star[hz], 24, born Amsterdam, daughter of Arie van der Star[hz] and Willemijntje van der Pluijm.",
+   "title": "Amsterdam marriage register 1820, reg. 5 fol. 48v",
+   "date": "27 Dec 1820",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 4F29B014-0435-42D5-BD6A-E241F2EE829C",
+   "url": "https://www.openarchieven.nl/nha:4F29B014-0435-42D5-BD6A-E241F2EE829C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-oudshoorn-neeltje": [
+  {
+   "claim": "Marriage at Amsterdam, 27 Dec 1820: Pieter Cornelis Vree, 19, schipper, born Amsterdam, son of Leendert Vree, schipper, and Neeltje Oudshoorn; to Pieternella Willemina van der Star[hz], 24, born Amsterdam, daughter of Arie van der Star[hz] and Willemijntje van der Pluijm.",
+   "title": "Amsterdam marriage register 1820, reg. 5 fol. 48v",
+   "date": "27 Dec 1820",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 4F29B014-0435-42D5-BD6A-E241F2EE829C",
+   "url": "https://www.openarchieven.nl/nha:4F29B014-0435-42D5-BD6A-E241F2EE829C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vanderstar-arie": [
+  {
+   "claim": "Ondertrouw (marriage banns), Amsterdam, 5 Oct 1786: Arie van der Star and Willemijntje van der Pluijm (church register).",
+   "title": "Amsterdam ondertrouwregister DTB 631 (1785-1786)",
+   "date": "5 Oct 1786",
+   "repository": "Stadsarchief Amsterdam 5001, via Open Archives",
+   "citation": "saa 8c1c2228-2ef1-49cd-8e2c-3526e492bbc1",
+   "url": "https://www.openarchieven.nl/saa:8c1c2228-2ef1-49cd-8e2c-3526e492bbc1/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Amsterdam, 27 Dec 1820: Pieter Cornelis Vree, 19, schipper, born Amsterdam, son of Leendert Vree, schipper, and Neeltje Oudshoorn; to Pieternella Willemina van der Star[hz], 24, born Amsterdam, daughter of Arie van der Star[hz] and Willemijntje van der Pluijm.",
+   "title": "Amsterdam marriage register 1820, reg. 5 fol. 48v",
+   "date": "27 Dec 1820",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 4F29B014-0435-42D5-BD6A-E241F2EE829C",
+   "url": "https://www.openarchieven.nl/nha:4F29B014-0435-42D5-BD6A-E241F2EE829C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vanderpluijm-willemijntje": [
+  {
+   "claim": "Ondertrouw (marriage banns), Amsterdam, 5 Oct 1786: Arie van der Star and Willemijntje van der Pluijm (church register).",
+   "title": "Amsterdam ondertrouwregister DTB 631 (1785-1786)",
+   "date": "5 Oct 1786",
+   "repository": "Stadsarchief Amsterdam 5001, via Open Archives",
+   "citation": "saa 8c1c2228-2ef1-49cd-8e2c-3526e492bbc1",
+   "url": "https://www.openarchieven.nl/saa:8c1c2228-2ef1-49cd-8e2c-3526e492bbc1/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-clases-hein": [
+  {
+   "claim": "Birth at Harlingen, 29 Mar 1839: Klaasje, daughter of Hein Clases and Gerardina van Leeuwen. Thumbnail of the act read: the father's name 'Hein Clases' opens the act and he signs 'H. Clases'; the rest is too small to read.",
+   "title": "Harlingen birth register 1839 (Tresoar, BS Harlingen deel 1016)",
+   "date": "29 Mar 1839",
+   "repository": "Tresoar / AlleFriezen, via Open Archives",
+   "citation": "frl ad7c7b50-64b7-48d5-67e3-65ab3b604372",
+   "url": "https://www.openarchieven.nl/frl:ad7c7b50-64b7-48d5-67e3-65ab3b604372/en",
+   "access": "free",
+   "image": "evidence/1839-harlingen-birth-klaasje-clases-thumb.jpg",
+   "transcript": "(thumbnail only) ...Hein Clases ... | signature: H. Clases",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Amsterdam, 30 Jan 1861: Willem Vree, 26, schipper, born Amsterdam, son of Pieter Cornelis Vree, schipper, and Pieternella Willemina van der Star[hz]; to Klaasje Clases, 21, born Harlingen, daughter of Hein Clases and Gerardina van Leeuwen, schipperse. Margin: divorce by judgment of the Amsterdam court, 7 Oct 1886.",
+   "title": "Amsterdam marriage register 1861, reg. 1 fol. 60v",
+   "date": "30 Jan 1861",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha B8B66EE0-5D42-47E7-BFD0-DAA512384483; scan behind proxy.archieven.nl (blocks scripts: not reachable)",
+   "url": "https://www.openarchieven.nl/nha:B8B66EE0-5D42-47E7-BFD0-DAA512384483/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Birth at Enkhuizen, 24 Jan 1830: Gerritje, daughter of Hein J. Clases and Gerdina van Leeuwen; she married at Amsterdam 1858 aged 28, born Enkhuizen, same parents.",
+   "title": "Enkhuizen birth register 1830",
+   "date": "24 Jan 1830",
+   "repository": "Westfries Archief, via Open Archives",
+   "citation": "wfa 0425DF92-F58F-4471-87DC-0BACD9EA505E; nha 973C7069-A776-4DAC-80FD-4E5BFC6D0734",
+   "url": "https://www.openarchieven.nl/wfa:0425DF92-F58F-4471-87DC-0BACD9EA505E/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vanleeuwen-gerardina": [
+  {
+   "claim": "Birth at Harlingen, 29 Mar 1839: Klaasje, daughter of Hein Clases and Gerardina van Leeuwen. Thumbnail of the act read: the father's name 'Hein Clases' opens the act and he signs 'H. Clases'; the rest is too small to read.",
+   "title": "Harlingen birth register 1839 (Tresoar, BS Harlingen deel 1016)",
+   "date": "29 Mar 1839",
+   "repository": "Tresoar / AlleFriezen, via Open Archives",
+   "citation": "frl ad7c7b50-64b7-48d5-67e3-65ab3b604372",
+   "url": "https://www.openarchieven.nl/frl:ad7c7b50-64b7-48d5-67e3-65ab3b604372/en",
+   "access": "free",
+   "image": "evidence/1839-harlingen-birth-klaasje-clases-thumb.jpg",
+   "transcript": "(thumbnail only) ...Hein Clases ... | signature: H. Clases",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Amsterdam, 30 Jan 1861: Willem Vree, 26, schipper, born Amsterdam, son of Pieter Cornelis Vree, schipper, and Pieternella Willemina van der Star[hz]; to Klaasje Clases, 21, born Harlingen, daughter of Hein Clases and Gerardina van Leeuwen, schipperse. Margin: divorce by judgment of the Amsterdam court, 7 Oct 1886.",
+   "title": "Amsterdam marriage register 1861, reg. 1 fol. 60v",
+   "date": "30 Jan 1861",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha B8B66EE0-5D42-47E7-BFD0-DAA512384483; scan behind proxy.archieven.nl (blocks scripts: not reachable)",
+   "url": "https://www.openarchieven.nl/nha:B8B66EE0-5D42-47E7-BFD0-DAA512384483/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vandenberg-evert": [
+  {
+   "claim": "Marriage at Amsterdam, 2 May 1855: Evert van den Berg, 23, metselaar, born Amsterdam, son of Isaac van den Berg and Jentie Geertruij Soetevend (who carried on a bricklaying business); to Gerharda Louiza van der Rijst, 28, servant, born Amsterdam, daughter of Louis van der Rijst and Hendrika Maria Delfgou, washerwoman.",
+   "title": "Amsterdam marriage register 1855, reg. 3 fol. 40v",
+   "date": "2 May 1855",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 584F3FDA-FB0F-4F6D-A0AB-F75E83B14DDE",
+   "url": "https://www.openarchieven.nl/nha:584F3FDA-FB0F-4F6D-A0AB-F75E83B14DDE/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vanderrijst-gerharda": [
+  {
+   "claim": "Marriage at Amsterdam, 2 May 1855: Evert van den Berg, 23, metselaar, born Amsterdam, son of Isaac van den Berg and Jentie Geertruij Soetevend (who carried on a bricklaying business); to Gerharda Louiza van der Rijst, 28, servant, born Amsterdam, daughter of Louis van der Rijst and Hendrika Maria Delfgou, washerwoman.",
+   "title": "Amsterdam marriage register 1855, reg. 3 fol. 40v",
+   "date": "2 May 1855",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 584F3FDA-FB0F-4F6D-A0AB-F75E83B14DDE",
+   "url": "https://www.openarchieven.nl/nha:584F3FDA-FB0F-4F6D-A0AB-F75E83B14DDE/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vandenberg-izaak": [
+  {
+   "claim": "Marriage at Amsterdam, 12 May 1830: Izaak van den Berg, 21, bricklayer's journeyman, born Amsterdam, son of Jacob van den Berg, metselaar, and Jannetje Burman; to Jentie Geertruij Soetevend, 21, born Amsterdam, daughter of Lubertus Soetevend and Anna ten Broeke. Note: groom baptised 10 Jul 1808, bride 8 Feb 1809.",
+   "title": "Amsterdam marriage register 1830, reg. 2 fol. 141v",
+   "date": "12 May 1830",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha FBBF37C9-44AF-4518-8555-F75C97E9673B",
+   "url": "https://www.openarchieven.nl/nha:FBBF37C9-44AF-4518-8555-F75C97E9673B/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Amsterdam, 2 May 1855: Evert van den Berg, 23, metselaar, born Amsterdam, son of Isaac van den Berg and Jentie Geertruij Soetevend (who carried on a bricklaying business); to Gerharda Louiza van der Rijst, 28, servant, born Amsterdam, daughter of Louis van der Rijst and Hendrika Maria Delfgou, washerwoman.",
+   "title": "Amsterdam marriage register 1855, reg. 3 fol. 40v",
+   "date": "2 May 1855",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 584F3FDA-FB0F-4F6D-A0AB-F75E83B14DDE",
+   "url": "https://www.openarchieven.nl/nha:584F3FDA-FB0F-4F6D-A0AB-F75E83B14DDE/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-soetevend-jentie": [
+  {
+   "claim": "Marriage at Amsterdam, 12 May 1830: Izaak van den Berg, 21, bricklayer's journeyman, born Amsterdam, son of Jacob van den Berg, metselaar, and Jannetje Burman; to Jentie Geertruij Soetevend, 21, born Amsterdam, daughter of Lubertus Soetevend and Anna ten Broeke. Note: groom baptised 10 Jul 1808, bride 8 Feb 1809.",
+   "title": "Amsterdam marriage register 1830, reg. 2 fol. 141v",
+   "date": "12 May 1830",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha FBBF37C9-44AF-4518-8555-F75C97E9673B",
+   "url": "https://www.openarchieven.nl/nha:FBBF37C9-44AF-4518-8555-F75C97E9673B/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Baptism, Noorderkerk (Dutch Reformed), Amsterdam: Jentie Geertruij, born 27 Jan 1809, daughter of Lubertus Soetevend and Anna ten Broek.",
+   "title": "Amsterdam DTB Dopen 86 (1803-1811)",
+   "date": "Feb 1809",
+   "repository": "Stadsarchief Amsterdam 5001, via Open Archives",
+   "citation": "saa 431eb958-82d8-4f5d-8e1d-8d44c387d6b3",
+   "url": "https://www.openarchieven.nl/saa:431eb958-82d8-4f5d-8e1d-8d44c387d6b3/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Amsterdam, 2 May 1855: Evert van den Berg, 23, metselaar, born Amsterdam, son of Isaac van den Berg and Jentie Geertruij Soetevend (who carried on a bricklaying business); to Gerharda Louiza van der Rijst, 28, servant, born Amsterdam, daughter of Louis van der Rijst and Hendrika Maria Delfgou, washerwoman.",
+   "title": "Amsterdam marriage register 1855, reg. 3 fol. 40v",
+   "date": "2 May 1855",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 584F3FDA-FB0F-4F6D-A0AB-F75E83B14DDE",
+   "url": "https://www.openarchieven.nl/nha:584F3FDA-FB0F-4F6D-A0AB-F75E83B14DDE/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vandenberg-jacob": [
+  {
+   "claim": "Marriage at Amsterdam, 12 May 1830: Izaak van den Berg, 21, bricklayer's journeyman, born Amsterdam, son of Jacob van den Berg, metselaar, and Jannetje Burman; to Jentie Geertruij Soetevend, 21, born Amsterdam, daughter of Lubertus Soetevend and Anna ten Broeke. Note: groom baptised 10 Jul 1808, bride 8 Feb 1809.",
+   "title": "Amsterdam marriage register 1830, reg. 2 fol. 141v",
+   "date": "12 May 1830",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha FBBF37C9-44AF-4518-8555-F75C97E9673B",
+   "url": "https://www.openarchieven.nl/nha:FBBF37C9-44AF-4518-8555-F75C97E9673B/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-burman-jannetje": [
+  {
+   "claim": "Marriage at Amsterdam, 12 May 1830: Izaak van den Berg, 21, bricklayer's journeyman, born Amsterdam, son of Jacob van den Berg, metselaar, and Jannetje Burman; to Jentie Geertruij Soetevend, 21, born Amsterdam, daughter of Lubertus Soetevend and Anna ten Broeke. Note: groom baptised 10 Jul 1808, bride 8 Feb 1809.",
+   "title": "Amsterdam marriage register 1830, reg. 2 fol. 141v",
+   "date": "12 May 1830",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha FBBF37C9-44AF-4518-8555-F75C97E9673B",
+   "url": "https://www.openarchieven.nl/nha:FBBF37C9-44AF-4518-8555-F75C97E9673B/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-soetevend-lubertus": [
+  {
+   "claim": "Baptism, Noorderkerk (Dutch Reformed), Amsterdam: Jentie Geertruij, born 27 Jan 1809, daughter of Lubertus Soetevend and Anna ten Broek.",
+   "title": "Amsterdam DTB Dopen 86 (1803-1811)",
+   "date": "Feb 1809",
+   "repository": "Stadsarchief Amsterdam 5001, via Open Archives",
+   "citation": "saa 431eb958-82d8-4f5d-8e1d-8d44c387d6b3",
+   "url": "https://www.openarchieven.nl/saa:431eb958-82d8-4f5d-8e1d-8d44c387d6b3/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Amsterdam, 12 May 1830: Izaak van den Berg, 21, bricklayer's journeyman, born Amsterdam, son of Jacob van den Berg, metselaar, and Jannetje Burman; to Jentie Geertruij Soetevend, 21, born Amsterdam, daughter of Lubertus Soetevend and Anna ten Broeke. Note: groom baptised 10 Jul 1808, bride 8 Feb 1809.",
+   "title": "Amsterdam marriage register 1830, reg. 2 fol. 141v",
+   "date": "12 May 1830",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha FBBF37C9-44AF-4518-8555-F75C97E9673B",
+   "url": "https://www.openarchieven.nl/nha:FBBF37C9-44AF-4518-8555-F75C97E9673B/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-tenbroek-anna": [
+  {
+   "claim": "Baptism, Noorderkerk (Dutch Reformed), Amsterdam: Jentie Geertruij, born 27 Jan 1809, daughter of Lubertus Soetevend and Anna ten Broek.",
+   "title": "Amsterdam DTB Dopen 86 (1803-1811)",
+   "date": "Feb 1809",
+   "repository": "Stadsarchief Amsterdam 5001, via Open Archives",
+   "citation": "saa 431eb958-82d8-4f5d-8e1d-8d44c387d6b3",
+   "url": "https://www.openarchieven.nl/saa:431eb958-82d8-4f5d-8e1d-8d44c387d6b3/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vanderrijst-lodewijk": [
+  {
+   "claim": "Marriage at Amsterdam, 10 Apr 1822: Louwies van der Rijst, 34, militair, born Utrecht, son of Pieter van der Rijst, kleermaker, and Johanna Ouwerkerk, widower of Christina Norgreen; to Hendrika Maria Delfgou, 21, born Doesburg, daughter of Hendrik Delfgou and Gerarda Kerkhof.",
+   "title": "Amsterdam marriage register 1822, reg. 1 fol. 110v",
+   "date": "10 Apr 1822",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 633C02B7-C3B8-4392-84DA-7AE2D6346A9F",
+   "url": "https://www.openarchieven.nl/nha:633C02B7-C3B8-4392-84DA-7AE2D6346A9F/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Death recorded 21 Mar 1840 (Loon op Zand): Lodewijk van der Rijst, 52, son of Pieter van der Rijst and Johanna Ouwerkerk, husband of Hendrika Maria Delfgou.",
+   "title": "Death record, Lodewijk van der Rijst, 1840 (Het Utrechts Archief transcript, act 1606)",
+   "date": "21 Mar 1840",
+   "repository": "Het Utrechts Archief, via Open Archives",
+   "citation": "hua ED02B573-DEC1-4BD9-A977-C1A59185A025",
+   "url": "https://www.openarchieven.nl/hua:ED02B573-DEC1-4BD9-A977-C1A59185A025/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Koninklijke Marechaussee personnel file: Lodewijk van der Rijst, born Utrecht 17 Jan 1788; service ended by death 21 Mar 1840.",
+   "title": "Dataset personeel Koninklijke Marechaussee (Nationaal Archief 2.13.09 inv. 616)",
+   "date": "1840",
+   "repository": "Nederlands Instituut voor Militaire Historie, via Open Archives",
+   "citation": "nim 545A3667-1ED3-8DF2-E063-02C91F0A55B3",
+   "url": "https://www.openarchieven.nl/nim:545A3667-1ED3-8DF2-E063-02C91F0A55B3/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-delfgou-hendrika": [
+  {
+   "claim": "Marriage at Amsterdam, 10 Apr 1822: Louwies van der Rijst, 34, militair, born Utrecht, son of Pieter van der Rijst, kleermaker, and Johanna Ouwerkerk, widower of Christina Norgreen; to Hendrika Maria Delfgou, 21, born Doesburg, daughter of Hendrik Delfgou and Gerarda Kerkhof.",
+   "title": "Amsterdam marriage register 1822, reg. 1 fol. 110v",
+   "date": "10 Apr 1822",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 633C02B7-C3B8-4392-84DA-7AE2D6346A9F",
+   "url": "https://www.openarchieven.nl/nha:633C02B7-C3B8-4392-84DA-7AE2D6346A9F/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Amsterdam, 2 May 1855: Evert van den Berg, 23, metselaar, born Amsterdam, son of Isaac van den Berg and Jentie Geertruij Soetevend (who carried on a bricklaying business); to Gerharda Louiza van der Rijst, 28, servant, born Amsterdam, daughter of Louis van der Rijst and Hendrika Maria Delfgou, washerwoman.",
+   "title": "Amsterdam marriage register 1855, reg. 3 fol. 40v",
+   "date": "2 May 1855",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 584F3FDA-FB0F-4F6D-A0AB-F75E83B14DDE",
+   "url": "https://www.openarchieven.nl/nha:584F3FDA-FB0F-4F6D-A0AB-F75E83B14DDE/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-vanderrijst-pieter": [
+  {
+   "claim": "Marriage at Amsterdam, 10 Apr 1822: Louwies van der Rijst, 34, militair, born Utrecht, son of Pieter van der Rijst, kleermaker, and Johanna Ouwerkerk, widower of Christina Norgreen; to Hendrika Maria Delfgou, 21, born Doesburg, daughter of Hendrik Delfgou and Gerarda Kerkhof.",
+   "title": "Amsterdam marriage register 1822, reg. 1 fol. 110v",
+   "date": "10 Apr 1822",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 633C02B7-C3B8-4392-84DA-7AE2D6346A9F",
+   "url": "https://www.openarchieven.nl/nha:633C02B7-C3B8-4392-84DA-7AE2D6346A9F/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Death recorded 21 Mar 1840 (Loon op Zand): Lodewijk van der Rijst, 52, son of Pieter van der Rijst and Johanna Ouwerkerk, husband of Hendrika Maria Delfgou.",
+   "title": "Death record, Lodewijk van der Rijst, 1840 (Het Utrechts Archief transcript, act 1606)",
+   "date": "21 Mar 1840",
+   "repository": "Het Utrechts Archief, via Open Archives",
+   "citation": "hua ED02B573-DEC1-4BD9-A977-C1A59185A025",
+   "url": "https://www.openarchieven.nl/hua:ED02B573-DEC1-4BD9-A977-C1A59185A025/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-ouwerkerk-johanna": [
+  {
+   "claim": "Marriage at Amsterdam, 10 Apr 1822: Louwies van der Rijst, 34, militair, born Utrecht, son of Pieter van der Rijst, kleermaker, and Johanna Ouwerkerk, widower of Christina Norgreen; to Hendrika Maria Delfgou, 21, born Doesburg, daughter of Hendrik Delfgou and Gerarda Kerkhof.",
+   "title": "Amsterdam marriage register 1822, reg. 1 fol. 110v",
+   "date": "10 Apr 1822",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 633C02B7-C3B8-4392-84DA-7AE2D6346A9F",
+   "url": "https://www.openarchieven.nl/nha:633C02B7-C3B8-4392-84DA-7AE2D6346A9F/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-delfgou-hendrik": [
+  {
+   "claim": "Marriage at Amsterdam, 10 Apr 1822: Louwies van der Rijst, 34, militair, born Utrecht, son of Pieter van der Rijst, kleermaker, and Johanna Ouwerkerk, widower of Christina Norgreen; to Hendrika Maria Delfgou, 21, born Doesburg, daughter of Hendrik Delfgou and Gerarda Kerkhof.",
+   "title": "Amsterdam marriage register 1822, reg. 1 fol. 110v",
+   "date": "10 Apr 1822",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 633C02B7-C3B8-4392-84DA-7AE2D6346A9F",
+   "url": "https://www.openarchieven.nl/nha:633C02B7-C3B8-4392-84DA-7AE2D6346A9F/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-kerkhof-gerarda": [
+  {
+   "claim": "Marriage at Amsterdam, 10 Apr 1822: Louwies van der Rijst, 34, militair, born Utrecht, son of Pieter van der Rijst, kleermaker, and Johanna Ouwerkerk, widower of Christina Norgreen; to Hendrika Maria Delfgou, 21, born Doesburg, daughter of Hendrik Delfgou and Gerarda Kerkhof.",
+   "title": "Amsterdam marriage register 1822, reg. 1 fol. 110v",
+   "date": "10 Apr 1822",
+   "repository": "Noord-Hollands Archief 358.6, via Open Archives",
+   "citation": "nha 633C02B7-C3B8-4392-84DA-7AE2D6346A9F",
+   "url": "https://www.openarchieven.nl/nha:633C02B7-C3B8-4392-84DA-7AE2D6346A9F/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-gerrit-doppenberg": [
+  {
+   "claim": "Marriage at Putten, 23 Mar 1822: Gerrit Doppenberg, 23, dekker (thatcher), born Apeldoorn, son of Jannes Doppenberg, bouwman, and Elisabeth Abramsen; to Geertje Hendriks, 23, born Garderen (Barneveld), daughter of Hendrik Hendriks, labourer, and Zwaantje Rijers.",
+   "title": "Putten marriage register 1822, act 5",
+   "date": "23 Mar 1822",
+   "repository": "Gelders Archief 0207 (inv. 3341.12), via Open Archives",
+   "citation": "gld 6346A5F1-9170-4CFB-9996-DEC543BBEF0C",
+   "url": "https://www.openarchieven.nl/gld:6346A5F1-9170-4CFB-9996-DEC543BBEF0C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Putten, 24 Oct 1840: Gerrit Doppenberg, 41, landbouwer, born Apeldoorn, son of Jannes Tiemensen and Elisabeth Abrahams, 'widower of Geertje Hendriks', to Breunesje Mosterd, 27.",
+   "title": "Putten marriage register 1840, act 15",
+   "date": "24 Oct 1840",
+   "repository": "Gelders Archief 0207 (inv. 3340.13), via Open Archives",
+   "citation": "gld 7A64B7F5-90C1-49E8-BB07-29BC0F41374F",
+   "url": "https://www.openarchieven.nl/gld:7A64B7F5-90C1-49E8-BB07-29BC0F41374F/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Death at Putten, 19 Jun 1869: Gerrit Doppenberg, 72, landbouwer, born Apeldoorn, husband of Breunisjen Mosterd (parents not stated).",
+   "title": "Putten death register 1869, act 59",
+   "date": "19 Jun 1869",
+   "repository": "Gelders Archief 0207 (inv. 3304.07), via Open Archives",
+   "citation": "gld 9747EE1B-2670-4A20-81E2-F454E9604632",
+   "url": "https://www.openarchieven.nl/gld:9747EE1B-2670-4A20-81E2-F454E9604632/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Siblings of Elisabeth, all children of Gerrit Doppenberg and Geertje Hendriks(en) at Putten/Huinen: Hendrik 30 Aug 1822 (act 52), Jannes 27 Jul 1825 (act 40), Gerrit 6 Feb 1829 (act 12; died 1854), Reijer 8 Feb 1835 (act 17), Jannetje 6 Dec 1837 (act 99). The names follow the Dutch naming pattern for both sets of grandparents (Jannes, Elisabeth; Hendrik, Rijers/Reijer).",
+   "title": "Putten birth registers 1822-1837",
+   "date": "1822-1837",
+   "repository": "Gelders Archief 0207, via Open Archives",
+   "citation": "gld E59A348C-0D34-46A0-AA50-B198940FAD72; B4A91230-C2AD-44B2-A805-C1F0ACDB9DFA; B85EA5C1-E119-434B-B0B8-11812B7B8BD1; F8F932C9-06F0-457B-AF80-2AA809789DF8; C736C6C3-BEBF-4EF5-914C-1F2610B65676",
+   "url": "https://www.openarchieven.nl/gld:E59A348C-0D34-46A0-AA50-B198940FAD72/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-geertje-hendriks": [
+  {
+   "claim": "Marriage at Putten, 23 Mar 1822: Gerrit Doppenberg, 23, dekker (thatcher), born Apeldoorn, son of Jannes Doppenberg, bouwman, and Elisabeth Abramsen; to Geertje Hendriks, 23, born Garderen (Barneveld), daughter of Hendrik Hendriks, labourer, and Zwaantje Rijers.",
+   "title": "Putten marriage register 1822, act 5",
+   "date": "23 Mar 1822",
+   "repository": "Gelders Archief 0207 (inv. 3341.12), via Open Archives",
+   "citation": "gld 6346A5F1-9170-4CFB-9996-DEC543BBEF0C",
+   "url": "https://www.openarchieven.nl/gld:6346A5F1-9170-4CFB-9996-DEC543BBEF0C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Birth at Huinen, Putten: Elisabeth, daughter of Gerrit Doppenberg, 34, bouwman, and Geertje Hendriksen, 34 (index date 8 Jun 1832; her 1872 death record says 8 Jan 1832).",
+   "title": "Putten birth register 1832, act 34",
+   "date": "1832",
+   "repository": "Gelders Archief 0207 (inv. 3349.01), via Open Archives",
+   "citation": "gld AACED540-680E-42C8-9EFD-2271E777028B",
+   "url": "https://www.openarchieven.nl/gld:AACED540-680E-42C8-9EFD-2271E777028B/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Putten, 24 Oct 1840: Gerrit Doppenberg, 41, landbouwer, born Apeldoorn, son of Jannes Tiemensen and Elisabeth Abrahams, 'widower of Geertje Hendriks', to Breunesje Mosterd, 27.",
+   "title": "Putten marriage register 1840, act 15",
+   "date": "24 Oct 1840",
+   "repository": "Gelders Archief 0207 (inv. 3340.13), via Open Archives",
+   "citation": "gld 7A64B7F5-90C1-49E8-BB07-29BC0F41374F",
+   "url": "https://www.openarchieven.nl/gld:7A64B7F5-90C1-49E8-BB07-29BC0F41374F/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Not the same woman: Geertje van Reems, born Barneveld 1 May 1797, daughter of Hendrik van Reems and Grietje van Hierden, wife of Geurt van Lagen, died at Houtdorp, Ermelo, 20 May 1882. Elisabeth's 1872 death record calls her mother 'Geertje van Reems', but Geertje Hendriks was dead by Oct 1840.",
+   "title": "Ermelo death register 1882, act 37",
+   "date": "20 May 1882",
+   "repository": "Gelders Archief 0207 (inv. 4872.03), via Open Archives",
+   "citation": "gld F4986C0A-9B87-45E3-93C4-D41DCBE696EF",
+   "url": "https://www.openarchieven.nl/gld:F4986C0A-9B87-45E3-93C4-D41DCBE696EF/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-jannes-doppenberg": [
+  {
+   "claim": "Marriage at Putten, 23 Mar 1822: Gerrit Doppenberg, 23, dekker (thatcher), born Apeldoorn, son of Jannes Doppenberg, bouwman, and Elisabeth Abramsen; to Geertje Hendriks, 23, born Garderen (Barneveld), daughter of Hendrik Hendriks, labourer, and Zwaantje Rijers.",
+   "title": "Putten marriage register 1822, act 5",
+   "date": "23 Mar 1822",
+   "repository": "Gelders Archief 0207 (inv. 3341.12), via Open Archives",
+   "citation": "gld 6346A5F1-9170-4CFB-9996-DEC543BBEF0C",
+   "url": "https://www.openarchieven.nl/gld:6346A5F1-9170-4CFB-9996-DEC543BBEF0C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage at Putten, 24 Oct 1840: Gerrit Doppenberg, 41, landbouwer, born Apeldoorn, son of Jannes Tiemensen and Elisabeth Abrahams, 'widower of Geertje Hendriks', to Breunesje Mosterd, 27.",
+   "title": "Putten marriage register 1840, act 15",
+   "date": "24 Oct 1840",
+   "repository": "Gelders Archief 0207 (inv. 3340.13), via Open Archives",
+   "citation": "gld 7A64B7F5-90C1-49E8-BB07-29BC0F41374F",
+   "url": "https://www.openarchieven.nl/gld:7A64B7F5-90C1-49E8-BB07-29BC0F41374F/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-elisabeth-abrahams": [
+  {
+   "claim": "Marriage at Putten, 23 Mar 1822: Gerrit Doppenberg, 23, dekker (thatcher), born Apeldoorn, son of Jannes Doppenberg, bouwman, and Elisabeth Abramsen; to Geertje Hendriks, 23, born Garderen (Barneveld), daughter of Hendrik Hendriks, labourer, and Zwaantje Rijers.",
+   "title": "Putten marriage register 1822, act 5",
+   "date": "23 Mar 1822",
+   "repository": "Gelders Archief 0207 (inv. 3341.12), via Open Archives",
+   "citation": "gld 6346A5F1-9170-4CFB-9996-DEC543BBEF0C",
+   "url": "https://www.openarchieven.nl/gld:6346A5F1-9170-4CFB-9996-DEC543BBEF0C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-hendrik-hendriks-garderen": [
+  {
+   "claim": "Marriage at Putten, 23 Mar 1822: Gerrit Doppenberg, 23, dekker (thatcher), born Apeldoorn, son of Jannes Doppenberg, bouwman, and Elisabeth Abramsen; to Geertje Hendriks, 23, born Garderen (Barneveld), daughter of Hendrik Hendriks, labourer, and Zwaantje Rijers.",
+   "title": "Putten marriage register 1822, act 5",
+   "date": "23 Mar 1822",
+   "repository": "Gelders Archief 0207 (inv. 3341.12), via Open Archives",
+   "citation": "gld 6346A5F1-9170-4CFB-9996-DEC543BBEF0C",
+   "url": "https://www.openarchieven.nl/gld:6346A5F1-9170-4CFB-9996-DEC543BBEF0C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-zwaantje-rijers": [
+  {
+   "claim": "Marriage at Putten, 23 Mar 1822: Gerrit Doppenberg, 23, dekker (thatcher), born Apeldoorn, son of Jannes Doppenberg, bouwman, and Elisabeth Abramsen; to Geertje Hendriks, 23, born Garderen (Barneveld), daughter of Hendrik Hendriks, labourer, and Zwaantje Rijers.",
+   "title": "Putten marriage register 1822, act 5",
+   "date": "23 Mar 1822",
+   "repository": "Gelders Archief 0207 (inv. 3341.12), via Open Archives",
+   "citation": "gld 6346A5F1-9170-4CFB-9996-DEC543BBEF0C",
+   "url": "https://www.openarchieven.nl/gld:6346A5F1-9170-4CFB-9996-DEC543BBEF0C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-hendrik-demots-elder": [
+  {
+   "claim": "Death at Bijsteren, Putten, 11 Apr 1840: Hendrik de Mots, 67, landbouwer, born Ermelo, son of Gijsbert ('Gierbert') de Mots and Maartje Koopman, husband of Jannetje van Willigenburg.",
+   "title": "Putten death register 1840, act 21",
+   "date": "11 Apr 1840",
+   "repository": "Gelders Archief 0207 (inv. 3306.04), via Open Archives",
+   "citation": "gld 92792A79-1E4E-424D-8469-5385C1BE5205",
+   "url": "https://www.openarchieven.nl/gld:92792A79-1E4E-424D-8469-5385C1BE5205/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Children of Hendrik de Mots and Jannetje van Wilgenburg: Gerritje b. Ermelo 2 Oct 1821 (father 48, mother 23); Gijsbertje b. Ermelo 9 Nov 1823 (father 52 [sic], mother 25); Gijsbert m. Putten 1850; Evert b. Bijsteren 10 Aug 1839 (father 66, mother 41). The 1821 act puts Hendrik's birth about 1773, matching his death age.",
+   "title": "Ermelo and Putten birth registers 1821-1839",
+   "date": "1821-1839",
+   "repository": "Gelders Archief 0207, via Open Archives",
+   "citation": "gld 43D14436-1B3E-4C88-B33F-AC2D18AE9A91; 7DE53F90-0970-4F39-8F0C-18D19224B8DC; 42AD49AC-128D-48B1-A936-C3492C40B976; 519DE8C9-73FC-4C50-9812-CC6471E2DB4A",
+   "url": "https://www.openarchieven.nl/gld:43D14436-1B3E-4C88-B33F-AC2D18AE9A91/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Local history: on the Veldwijk estate at Ermelo, a second farmhouse north-east of the main house was 'inhabited by the De Mots family'; after 1884 the farm 'De Mots' became the office of the Veldwijk asylum. This is where Jan de Mots was born in 1865 (birth act: Veldwijk).",
+   "title": "Landgoed Veldwijk (Natuur- en MilieuPlatform Ermelo)",
+   "date": "",
+   "repository": "nmpermelo.nl",
+   "citation": "web page EF/02",
+   "url": "https://www.nmpermelo.nl/EF/02.htm",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "bk-jannetje-vanwilgenburg": [
+  {
+   "claim": "Death at Bijsteren, Putten, 19 Jun 1843: Jannetje van Wilgenburg, 44, landbouwster, born Putten, daughter of Hendrik Hendriksen and Gerritje Aalberts, widow of Hendrik de Mots.",
+   "title": "Putten death register 1843, act 44",
+   "date": "19 Jun 1843",
+   "repository": "Gelders Archief 0207 (inv. 3306.07), via Open Archives",
+   "citation": "gld E35FF246-F039-4E32-8211-7B43AADC6A1C",
+   "url": "https://www.openarchieven.nl/gld:E35FF246-F039-4E32-8211-7B43AADC6A1C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Children of Hendrik de Mots and Jannetje van Wilgenburg: Gerritje b. Ermelo 2 Oct 1821 (father 48, mother 23); Gijsbertje b. Ermelo 9 Nov 1823 (father 52 [sic], mother 25); Gijsbert m. Putten 1850; Evert b. Bijsteren 10 Aug 1839 (father 66, mother 41). The 1821 act puts Hendrik's birth about 1773, matching his death age.",
+   "title": "Ermelo and Putten birth registers 1821-1839",
+   "date": "1821-1839",
+   "repository": "Gelders Archief 0207, via Open Archives",
+   "citation": "gld 43D14436-1B3E-4C88-B33F-AC2D18AE9A91; 7DE53F90-0970-4F39-8F0C-18D19224B8DC; 42AD49AC-128D-48B1-A936-C3492C40B976; 519DE8C9-73FC-4C50-9812-CC6471E2DB4A",
+   "url": "https://www.openarchieven.nl/gld:43D14436-1B3E-4C88-B33F-AC2D18AE9A91/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-gijsbert-demots": [
+  {
+   "claim": "Death at Bijsteren, Putten, 11 Apr 1840: Hendrik de Mots, 67, landbouwer, born Ermelo, son of Gijsbert ('Gierbert') de Mots and Maartje Koopman, husband of Jannetje van Willigenburg.",
+   "title": "Putten death register 1840, act 21",
+   "date": "11 Apr 1840",
+   "repository": "Gelders Archief 0207 (inv. 3306.04), via Open Archives",
+   "citation": "gld 92792A79-1E4E-424D-8469-5385C1BE5205",
+   "url": "https://www.openarchieven.nl/gld:92792A79-1E4E-424D-8469-5385C1BE5205/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-maartje-koopman": [
+  {
+   "claim": "Death at Bijsteren, Putten, 11 Apr 1840: Hendrik de Mots, 67, landbouwer, born Ermelo, son of Gijsbert ('Gierbert') de Mots and Maartje Koopman, husband of Jannetje van Willigenburg.",
+   "title": "Putten death register 1840, act 21",
+   "date": "11 Apr 1840",
+   "repository": "Gelders Archief 0207 (inv. 3306.04), via Open Archives",
+   "citation": "gld 92792A79-1E4E-424D-8469-5385C1BE5205",
+   "url": "https://www.openarchieven.nl/gld:92792A79-1E4E-424D-8469-5385C1BE5205/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-hendrik-hendriksen-putten": [
+  {
+   "claim": "Death at Bijsteren, Putten, 19 Jun 1843: Jannetje van Wilgenburg, 44, landbouwster, born Putten, daughter of Hendrik Hendriksen and Gerritje Aalberts, widow of Hendrik de Mots.",
+   "title": "Putten death register 1843, act 44",
+   "date": "19 Jun 1843",
+   "repository": "Gelders Archief 0207 (inv. 3306.07), via Open Archives",
+   "citation": "gld E35FF246-F039-4E32-8211-7B43AADC6A1C",
+   "url": "https://www.openarchieven.nl/gld:E35FF246-F039-4E32-8211-7B43AADC6A1C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-gerritje-aalberts": [
+  {
+   "claim": "Death at Bijsteren, Putten, 19 Jun 1843: Jannetje van Wilgenburg, 44, landbouwster, born Putten, daughter of Hendrik Hendriksen and Gerritje Aalberts, widow of Hendrik de Mots.",
+   "title": "Putten death register 1843, act 44",
+   "date": "19 Jun 1843",
+   "repository": "Gelders Archief 0207 (inv. 3306.07), via Open Archives",
+   "citation": "gld E35FF246-F039-4E32-8211-7B43AADC6A1C",
+   "url": "https://www.openarchieven.nl/gld:E35FF246-F039-4E32-8211-7B43AADC6A1C/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-johannes-vandenbosch-1841": [
+  {
+   "claim": "Birth act no. 47, Havelte, registered 23 Jul 1841: Tamme van den Bosch, 44, landbouwer at Havelte, declares that his wife Grietje Koenen Bond, 43, gave birth on the 22nd at his house no. 43 to a son, Johannes. Witnesses Lucas Geerts Huiskes and Jannes Hendriks Mulder. Signed T. T. v. d. Bosch.",
+   "title": "Havelte birth register 1841, act 47",
+   "date": "22 Jul 1841",
+   "repository": "Drents Archief 1100.13, via Open Archives",
+   "citation": "dar b29dd0e2-9f20-49b3-a2f9-a3d456c54e53",
+   "url": "https://www.openarchieven.nl/dar:b29dd0e2-9f20-49b3-a2f9-a3d456c54e53/en",
+   "access": "free",
+   "image": "evidence/1841-havelte-birth-johannes-vandenbosch-thumb.jpg",
+   "transcript": "No. 47 | Op heden, den drie en twintigsten julij achttien honderd een en veertig, verscheen voor mij ... Burgemeester ... der gemeente Havelte ... Tamme van den Bosch, oud [vier en veertig, age hard to read at thumbnail size; index 44] jaar, landbouwer ... woonachtig te Havelte ... dat zijne echtgenoote Grietje Koenen Bond oud drie en veertig jaar den twee en twintigsten dezer ... ten huize van hem comparant No 43 bevallen is van een kind van het mannelijk geslacht ... Johannes | getuigen Lucas Geerts Huiskes ... Jannes Hendriks Mulder | signed T. T. v.d. Bosch",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Marriage at Ruinerwold, 1840: Koene Tammes van den Bosch, 22, born Wolvega, living Havelte, son of Tamme Molles van den Bosch, labourer, and Grietjen Koenen Bont; to Marrigjen Hendriks Rook. Koene is Johannes's elder brother, the Seceder minister Koene Vanden Bosch (b. Wolvega 19 Feb 1818), who led the Noordeloos, Michigan congregation out of the Reformed Church in 1857, a founding act of the Christian Reformed Church.",
+   "title": "Ruinerwold marriage register 1840, act 17",
+   "date": "1840",
+   "repository": "Drents Archief 1101.24, via Open Archives; Calvin University archives finding aid",
+   "citation": "dar 9780e319-ef5f-48e4-b269-3ef0d7e91fce",
+   "url": "https://www.openarchieven.nl/dar:9780e319-ef5f-48e4-b269-3ef0d7e91fce/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Find a Grave: Johannes Tammes Van Den Bosch, b. 22 Jul 1841 Havelte, d. 5 Jun 1905 Wright [Co.], Iowa, buried Wright Christian Reformed Church Cemetery; parents Tamme Melles Van Den Bosch (1797-1874) and Grietje Koenes Bont (1799-1865); wives Lyda Kropschot (m. 1862) and Cornelia VanderHeide (m. 1881). Lyda: b. 20 Dec 1845 Kalle, Grafschaft Bentheim, d. 3 May 1881, buried Zeeland Cemetery; father Leendert Wieghmink Kropschot (1792-1847).",
+   "title": "Find a Grave memorials 106470370 and 69341050",
+   "date": "",
+   "repository": "Find a Grave (volunteer compiled)",
+   "citation": "106470370; 69341050",
+   "url": "https://www.findagrave.com/memorial/106470370",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "bk-lyda-kropschot": [
+  {
+   "claim": "Michigan deaths: Lyda Vanden Bosch died 3 May 1881, Zeeland, Ottawa Co., born 1845, Netherlands.",
+   "title": "Michigan, Deaths, 1867-1897",
+   "date": "3 May 1881",
+   "repository": "FamilySearch",
+   "citation": "index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:N3J4-K3J",
+   "access": "free account",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Her maiden name in her sons' records: Leindert Van Den Bosch's Iowa marriage names his parents Johannes Van Den Bosch and Lyda Kropschat; Henry Van Den Bosch's Minnesota death record names his mother Lyda Cropshot.",
+   "title": "Iowa, County Marriages, 1838-1934; Minnesota, Deaths, 1887-2001",
+   "date": "",
+   "repository": "FamilySearch",
+   "citation": "Iowa index XJCG-Q5F",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XJCG-Q5F",
+   "access": "free account",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Find a Grave: Johannes Tammes Van Den Bosch, b. 22 Jul 1841 Havelte, d. 5 Jun 1905 Wright [Co.], Iowa, buried Wright Christian Reformed Church Cemetery; parents Tamme Melles Van Den Bosch (1797-1874) and Grietje Koenes Bont (1799-1865); wives Lyda Kropschot (m. 1862) and Cornelia VanderHeide (m. 1881). Lyda: b. 20 Dec 1845 Kalle, Grafschaft Bentheim, d. 3 May 1881, buried Zeeland Cemetery; father Leendert Wieghmink Kropschot (1792-1847).",
+   "title": "Find a Grave memorials 106470370 and 69341050",
+   "date": "",
+   "repository": "Find a Grave (volunteer compiled)",
+   "citation": "106470370; 69341050",
+   "url": "https://www.findagrave.com/memorial/106470370",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "bk-tamme-vandenbosch-1797": [
+  {
+   "claim": "Birth act no. 47, Havelte, registered 23 Jul 1841: Tamme van den Bosch, 44, landbouwer at Havelte, declares that his wife Grietje Koenen Bond, 43, gave birth on the 22nd at his house no. 43 to a son, Johannes. Witnesses Lucas Geerts Huiskes and Jannes Hendriks Mulder. Signed T. T. v. d. Bosch.",
+   "title": "Havelte birth register 1841, act 47",
+   "date": "22 Jul 1841",
+   "repository": "Drents Archief 1100.13, via Open Archives",
+   "citation": "dar b29dd0e2-9f20-49b3-a2f9-a3d456c54e53",
+   "url": "https://www.openarchieven.nl/dar:b29dd0e2-9f20-49b3-a2f9-a3d456c54e53/en",
+   "access": "free",
+   "image": "evidence/1841-havelte-birth-johannes-vandenbosch-thumb.jpg",
+   "transcript": "No. 47 | Op heden, den drie en twintigsten julij achttien honderd een en veertig, verscheen voor mij ... Burgemeester ... der gemeente Havelte ... Tamme van den Bosch, oud [vier en veertig, age hard to read at thumbnail size; index 44] jaar, landbouwer ... woonachtig te Havelte ... dat zijne echtgenoote Grietje Koenen Bond oud drie en veertig jaar den twee en twintigsten dezer ... ten huize van hem comparant No 43 bevallen is van een kind van het mannelijk geslacht ... Johannes | getuigen Lucas Geerts Huiskes ... Jannes Hendriks Mulder | signed T. T. v.d. Bosch",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Marriage at Ruinerwold, 1840: Koene Tammes van den Bosch, 22, born Wolvega, living Havelte, son of Tamme Molles van den Bosch, labourer, and Grietjen Koenen Bont; to Marrigjen Hendriks Rook. Koene is Johannes's elder brother, the Seceder minister Koene Vanden Bosch (b. Wolvega 19 Feb 1818), who led the Noordeloos, Michigan congregation out of the Reformed Church in 1857, a founding act of the Christian Reformed Church.",
+   "title": "Ruinerwold marriage register 1840, act 17",
+   "date": "1840",
+   "repository": "Drents Archief 1101.24, via Open Archives; Calvin University archives finding aid",
+   "citation": "dar 9780e319-ef5f-48e4-b269-3ef0d7e91fce",
+   "url": "https://www.openarchieven.nl/dar:9780e319-ef5f-48e4-b269-3ef0d7e91fce/en",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Tamme Van Den Bosch entered Michigan land in the federal tract books on 11 May and 4 Jul 1848; WikiTree says the family landed at New York from Amsterdam on the Scandia, 29 May 1848 (not checked against the manifest). Tamme Melles Van Den Bosch, b. 1 Jul 1797, d. 17 Dec 1874, buried Old Van Den Bosch Family Farm Cemetery, Zeeland (Find a Grave 60780586).",
+   "title": "US Bureau of Land Management Tract Books (index); WikiTree Van_de_Bos-5; Find a Grave 60780586",
+   "date": "1848",
+   "repository": "FamilySearch; WikiTree; Find a Grave",
+   "citation": "BLM index entries 11 May 1848, 4 Jul 1848",
+   "url": "https://www.wikitree.com/wiki/Van_de_Bos-5",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "bk-grietje-bont": [
+  {
+   "claim": "Birth act no. 47, Havelte, registered 23 Jul 1841: Tamme van den Bosch, 44, landbouwer at Havelte, declares that his wife Grietje Koenen Bond, 43, gave birth on the 22nd at his house no. 43 to a son, Johannes. Witnesses Lucas Geerts Huiskes and Jannes Hendriks Mulder. Signed T. T. v. d. Bosch.",
+   "title": "Havelte birth register 1841, act 47",
+   "date": "22 Jul 1841",
+   "repository": "Drents Archief 1100.13, via Open Archives",
+   "citation": "dar b29dd0e2-9f20-49b3-a2f9-a3d456c54e53",
+   "url": "https://www.openarchieven.nl/dar:b29dd0e2-9f20-49b3-a2f9-a3d456c54e53/en",
+   "access": "free",
+   "image": "evidence/1841-havelte-birth-johannes-vandenbosch-thumb.jpg",
+   "transcript": "No. 47 | Op heden, den drie en twintigsten julij achttien honderd een en veertig, verscheen voor mij ... Burgemeester ... der gemeente Havelte ... Tamme van den Bosch, oud [vier en veertig, age hard to read at thumbnail size; index 44] jaar, landbouwer ... woonachtig te Havelte ... dat zijne echtgenoote Grietje Koenen Bond oud drie en veertig jaar den twee en twintigsten dezer ... ten huize van hem comparant No 43 bevallen is van een kind van het mannelijk geslacht ... Johannes | getuigen Lucas Geerts Huiskes ... Jannes Hendriks Mulder | signed T. T. v.d. Bosch",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Marriage at Ruinerwold, 1840: Koene Tammes van den Bosch, 22, born Wolvega, living Havelte, son of Tamme Molles van den Bosch, labourer, and Grietjen Koenen Bont; to Marrigjen Hendriks Rook. Koene is Johannes's elder brother, the Seceder minister Koene Vanden Bosch (b. Wolvega 19 Feb 1818), who led the Noordeloos, Michigan congregation out of the Reformed Church in 1857, a founding act of the Christian Reformed Church.",
+   "title": "Ruinerwold marriage register 1840, act 17",
+   "date": "1840",
+   "repository": "Drents Archief 1101.24, via Open Archives; Calvin University archives finding aid",
+   "citation": "dar 9780e319-ef5f-48e4-b269-3ef0d7e91fce",
+   "url": "https://www.openarchieven.nl/dar:9780e319-ef5f-48e4-b269-3ef0d7e91fce/en",
    "access": "free",
    "image": "",
    "transcript": "",
