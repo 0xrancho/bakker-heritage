@@ -668,11 +668,11 @@
   },
   {
    "claim": "Obituary: born 3 Nov 1927, Lebanon, SD, daughter of John and Marie (Vree) DeMots; Gettysburg High School; Shwayder Brothers, Denver; bookkeeper at Korric's, Phoenix; died 1 Jan 2017, Centennial, CO.",
-   "title": "Obituary of Henrietta Louise (DeMots), Olinger Chapel Hill Mortuary, Centennial, Colorado",
+   "title": "Obituary of Henrietta Louise Bakker, Olinger Chapel Hill Mortuary, Centennial, Colorado",
    "date": "2017",
    "repository": "Dignity Memorial",
-   "citation": "Dignity Memorial obituary, Olinger Chapel Hill, Centennial CO, 2017 (link held privately: it carries the family's later surname)",
-   "url": "",
+   "citation": "Olinger Chapel Hill, Centennial CO, 2017",
+   "url": "https://www.dignitymemorial.com/obituaries/centennial-co/henrietta-bakker-7233358",
    "access": "free",
    "image": "",
    "transcript": "",
@@ -2180,6 +2180,44 @@
    "citation": "358.27 Broek op Langedijk",
    "url": "https://www.openarchieven.nl/nha:9279FEF9-C2C7-4F28-B17C-291C7C7B1D45",
    "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "bk-ronald-bakker-1931": [
+  {
+   "claim": "Ronald P., son, 18, never married, born Indiana; presser at a laundry, 45 hours; in the household of Peter H. Bakker, 49, and Christene, 47",
+   "title": "1950 US Census, Phoenix, Maricopa Co., Arizona, ED 15-108, sheet 19, line 4",
+   "date": "1950-05-03",
+   "repository": "National Archives",
+   "citation": "1950 Census of Population, ED 15-108, sheet 19, line 4, dwelling 224, N. 24th Place",
+   "url": "https://1950census.archives.gov/search/?county=Phoenix%2C%20Maricopa&ed=15-108&name=Bakker&page=1&size=25&state=AZ",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Father's death notice names among the survivors his son, Ronald",
+   "title": "Find a Grave memorial 225965880, with transcribed death notice from the Arizona Republic, 27 Jun 1992",
+   "date": "1992-06-27",
+   "repository": "Find a Grave",
+   "citation": "Memorial 225965880; newspaper image not read",
+   "url": "https://www.findagrave.com/memorial/225965880/peter_henry-bakker",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Henrietta's obituary names her husband Ronald, who survived her",
+   "title": "Obituary of Henrietta Louise Bakker, Olinger Chapel Hill Mortuary, Centennial, Colorado",
+   "date": "2017",
+   "repository": "Dignity Memorial",
+   "citation": "Olinger Chapel Hill, Centennial CO",
+   "url": "https://www.dignitymemorial.com/obituaries/centennial-co/henrietta-bakker-7233358",
+   "access": "free",
    "image": "",
    "transcript": "",
    "confidence": "Likely"
