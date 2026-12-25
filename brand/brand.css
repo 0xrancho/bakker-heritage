@@ -1,7 +1,15 @@
-/* Bakker Family Heritage brand: "the tile wall in the bakery".
-   Two Dutch families, three home places, two crossings, and one bread baker. The site is set like the tiled wall of a
-   Dutch village bakery: cobalt drawn on tin glaze, set in oven-warm cream plaster, with terracotta for the markers and a
-   crust gold for the ornaments (wheat ears on the rules, a krakeling at the foot of each page, flour on the wall).
+/* Bakker Family Heritage brand: "a page from the atlas, kept in the bakery".
+   ONE SYSTEM, used on every page:
+   - Paper. Everything is printed on one warm cream paper (--glaze). Raised things (cards, panels, tiles) are a shade lighter
+     (--tile); inset things (the tree's canvas, a quoted record, a hover) are a shade warmer (--wash). The sand wall (--wall)
+     shows only as the margin around the sheet on the inner pages.
+   - Ink. Cobalt (--blue) is the drawing and link ink: Blaeu's map, the tiles, the chart, links, italic headings, the main
+     button. It is a line colour. The only blue fill is water on a map, and the person in focus in the tree.
+   - Marks. Terracotta (--orange) is the one accent: eyebrows, the dot on a home place, a crossing's dashes, the trail in the
+     tree, the page you are on.
+   - Warmth. Sepia rules and tree lines, crust gold (--crust) for ornaments (wheat ear, krakeling, the left rule of an aside),
+     and Jan Steen's baker in the one dark band. On that band the paper colour does the work of the buttons.
+   - No codes. Places are named, crossings are dated; nothing is numbered or lettered.
    The home page lies over Blaeu's 1662 map of Holland's Noorderkwartier; the baker's band and Dirk de Geus's page show
    Jan Steen's Leiden baker of 1658. Both are public domain (see brand/CREDITS.md). The tiles are drawn by brand/make-art.py.
    Type: Alegreya and Alegreya Sans (SIL Open Font License), self-hosted in brand/fonts.
@@ -12,12 +20,12 @@ html:root{color-scheme:light;
  --wall:#f2e8d5;--glaze:#fcf8ef;--tile:#fffdf8;--grout:#e4d7bf;--edge:#d3c3a5;
  --ink:#261c14;--soft:#5c4e3e;--blue:#1b3f8b;--blue-2:#122c66;--mid:#4a6fb5;--wash:#f6ecd6;--wash-2:#f1e2c1;--delft:#e1e9f5;
  --orange:#a33e0b;--orange-2:#c4541a;--crust:#b9832f;--crust-ink:#7a5206;--oven:#2a1c12;--oven-ink:#f6ecd8;--oven-gold:#e3b560;
- --paper:var(--wall);--desk:var(--wash);--card:var(--glaze);--line:#8e7c61;--rule:var(--grout);
- --accent:var(--blue);--on-accent:#fff;--male:#1b3f8b;--female:#8a3d74;
+ --paper:var(--glaze);--desk:var(--wash);--card:var(--glaze);--line:#8e7c61;--sepia:#9a8567;--rule:var(--grout);
+ --accent:var(--blue);--on-accent:#fff;--male:#1b3f8b;--female:#1b3f8b;
  --proven:#1c6a47;--likely:#1b4f9c;--trad:#6c3f86;--weak:#7d5200;--on-chip:#fff;
- --shade:58,38,16;
+ --shade:58,38,16;--gut:max(4vw,16px);--measure:1260px;
  --serif:Alegreya,Georgia,"Times New Roman",serif;--sans:"Alegreya Sans","Gill Sans","Trebuchet MS",system-ui,sans-serif}
-html body{background:var(--wall) url(art/flour.svg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55}
+html body{background:var(--glaze) url(art/flour.svg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55}
 html h1,html h2,html h3{font-family:var(--serif);font-weight:700;letter-spacing:-.005em;color:var(--ink)}
 html h1 em,html h2 em{font-style:italic;font-weight:500;color:var(--blue)}
 html a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--blue) 45%,transparent)}
@@ -59,20 +67,18 @@ html .lede.small{font:400 15.5px/1.5 var(--sans);color:var(--soft)}
 html .tableau{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 14px}
 html .tableau li{grid-column:span 2;background:rgba(252,248,239,.9);box-shadow:0 0 0 7px rgba(252,248,239,.9),0 3px 14px 6px rgba(var(--shade),.1)}
 html .tableau li.t-cross:nth-child(4):nth-last-child(2){grid-column:2/span 2}
-/* the baker's tile: not a place or a crossing, so its marker is the krakeling (the old baker's sign), not a number or letter */
-html .tilebtn .tn.tn-mark{background:var(--tile) url(tiles/krakeling.svg) 50% 50%/17px 17px no-repeat;box-shadow:inset 0 0 0 2px var(--orange-2),0 0 0 2.5px var(--glaze)}
+/* each tile says in a word what it is: a home place, a crossing, the family trade. Nothing is numbered. */
 html .tilebtn{position:relative;display:block;width:100%;padding:0;border:0;background:none;color:var(--ink);text-align:left;text-decoration:none;cursor:pointer;font:400 14.5px/1.4 var(--sans)}
 html .tilebtn img{display:block;width:100%;height:auto;aspect-ratio:1;box-shadow:0 1px 0 #fff inset,0 2px 6px rgba(var(--shade),.16);transition:transform .2s ease,box-shadow .2s ease}
 html .tilebtn:hover img,html .tilebtn:focus-visible img{transform:translateY(-3px);box-shadow:0 8px 18px rgba(var(--shade),.22)}
-html .tilebtn .tn,html .legend .tn{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--orange-2);color:#fff;font:700 14px/1 var(--sans)}
-html .tilebtn .tn{position:absolute;top:-8px;left:-8px;box-shadow:0 0 0 2.5px var(--glaze)}
-html .tilebtn b{display:block;margin-top:10px;font:700 17px/1.2 var(--serif);color:var(--ink)}
+html .tilebtn .tk{display:block;margin-top:11px}
+html .tilebtn b{display:block;margin-top:1px;font:700 17px/1.2 var(--serif);color:var(--ink)}
 html .tilebtn:hover b{color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 html .tilebtn>span:last-child{display:block;color:var(--soft);margin-top:2px}
 
 /* the two ways in, and the join between them */
 html .entries{margin-top:clamp(28px,3.6vw,48px)}
-html .entries>h2{font-size:clamp(26px,2.6vw,34px);margin:0 0 14px;display:inline-block;background:var(--glaze);box-shadow:0 0 0 8px var(--glaze)}
+html .entries>h2{font-size:clamp(28px,3vw,40px);margin:0 0 14px;display:inline-block;background:var(--glaze);box-shadow:0 0 0 8px var(--glaze)}
 html .entrygrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,210px) minmax(0,1fr);align-items:stretch}
 html .linebtn.entry{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:0;padding:22px 24px 20px;background:var(--tile);border:2px solid var(--blue);border-radius:0;
  box-shadow:inset 0 0 0 5px var(--tile),inset 0 0 0 6px var(--wash-2),0 2px 8px rgba(var(--shade),.1);font-family:var(--sans);transition:box-shadow .2s ease,transform .2s ease}
@@ -108,52 +114,69 @@ html .howsure .keylist li{margin:0}
 @media (max-width:600px){
  html .tableau{gap:16px 10px}
  html .tilebtn>span:last-child{display:none}
- html .tilebtn b{font-size:14.5px;margin-top:8px}
- html .tilebtn .tn{width:22px;height:22px;font-size:13px;top:-6px;left:-6px}
+ html .tilebtn b{font-size:14.5px}
+ html .tilebtn .tk{margin-top:8px;font-size:11px;letter-spacing:.1em}
  html .linebtn.entry{padding:18px 18px 16px}
  html .lede{font-size:17.5px}
 }
 
-/* ---------- home: the tree ---------- */
-html #explore{padding-top:clamp(26px,3.4vw,44px)!important}
-html #explore>h2{font-size:clamp(30px,3vw,40px);margin-bottom:6px}
+/* ---------- home: the tree ----------
+   One bar of controls (two starts and a search), then the tree on an inset of warmer paper with sepia lines.
+   Cards are paper slips large enough to read: a name and the dates. The person in focus is the one blue card. */
+html #explore{max-width:calc(var(--measure) + 2*var(--gut))!important;margin:0 auto;padding:clamp(30px,3.8vw,52px) var(--gut) clamp(24px,3vw,40px)!important}
+html #explore>h2{font-size:clamp(28px,3vw,40px);margin-bottom:6px}
 html #explore>.lede{font:400 17px/1.5 var(--sans);color:var(--soft)}
 html .caption{color:var(--soft);font-size:15px}
-html .caption.joinline{display:flex;align-items:center;gap:14px;margin-top:14px;padding:12px 16px 12px 18px;background:var(--glaze);border:1px solid var(--edge);border-left:4px solid var(--orange-2);font:italic 400 16px/1.45 var(--serif);color:var(--ink);max-width:78ch}
+html .caption.joinline{display:flex;align-items:center;gap:14px;margin-top:14px;padding:12px 16px 12px 18px;background:var(--tile);border:1px solid var(--edge);border-left:4px solid var(--crust);font:italic 400 16px/1.45 var(--serif);color:var(--ink);max-width:78ch}
 html .caption.joinline .knot{width:16px;height:16px;border-width:1.5px;box-shadow:inset 0 0 0 2px var(--tile),inset 0 0 0 3px var(--mid)}
-html .xstart{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 14px}
-html .xstart .jlab,html .xjump .jlab,html .xsearch label{font:700 12.5px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
-html .xstart button{display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-height:48px;padding:7px 16px 6px;background:var(--tile);border:1.5px solid var(--blue);border-radius:2px;color:var(--ink);font:700 16px/1.2 var(--serif);cursor:pointer}
-html .xstart button small{font:500 12px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+html .xbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin:18px 0 12px}
+html .xstart{display:flex;flex-wrap:wrap;align-items:center;gap:8px 0;margin:0}
+html .xstart .jlab{margin-right:12px}
+html .xstart button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:52px;padding:7px 18px 6px;background:var(--tile);border:1.5px solid var(--blue);border-radius:0;color:var(--ink);font:700 17px/1.2 var(--serif);cursor:pointer}
+html .xstart button+button{margin-left:-1.5px}
+html .xstart{align-items:stretch}
+html .xstart .jlab{align-self:center}
+html .xstart button{text-align:left}
+html .xstart button small{font:700 11.5px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
 html .xstart button:hover{background:var(--wash)}
 html .xstart button[aria-pressed=true]{background:var(--blue);color:#fff}
 html .xstart button[aria-pressed=true] small{color:#f1e2c1}
-html .xqbox input{background:var(--tile);border:1.5px solid var(--line);border-bottom:2.5px solid var(--blue);border-radius:2px;color:var(--ink);font-family:var(--sans)}
+html .xsearch{flex:1 1 320px;flex-wrap:nowrap;margin:0;gap:12px}
+html .xsearch label{flex:none}
+html .xqbox{flex:1 1 auto;max-width:440px}
+html .xqbox input{min-height:52px;background:var(--tile);border:1.5px solid var(--sepia);border-radius:0;color:var(--ink);font-family:var(--sans)}
 html .xqbox input::placeholder{color:#6a5a47}
 html .xqbox input:focus{outline:3px solid var(--orange-2);outline-offset:1px}
-html #xqres{background:var(--tile);border:1px solid var(--line);border-radius:2px;box-shadow:0 14px 34px rgba(var(--shade),.22)}
+html #xqres{background:var(--tile);border:1px solid var(--line);border-radius:0;box-shadow:0 14px 34px rgba(var(--shade),.22);padding:6px}
 html #xqres li{border-radius:0}
 html #xqres li[aria-selected=true],html #xqres li:hover{background:var(--wash)}
 html #xqres li b{font:700 18px/1.15 var(--serif);color:var(--ink)}
-html .xjump .jlab{margin-left:10px}
-html .xjump button{background:var(--tile);border:1px solid var(--edge);border-radius:2px;color:var(--ink);font:500 15px/1.2 var(--sans)}
-html .xjump button:hover{border-color:var(--blue)}
-html .xjump button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-html .xchart{background-color:var(--delft);background-image:linear-gradient(#fff 1.5px,transparent 1.5px),linear-gradient(90deg,#fff 1.5px,transparent 1.5px);background-size:75px 75px;
- border:1px solid var(--edge);border-radius:2px;font-family:var(--sans);--background-color:var(--delft)}
-html #FamilyChart div.card-inner{background:var(--tile)!important;color:var(--ink)!important;border:1px solid #c9bda6;border-top:5px solid var(--line);border-radius:0;box-shadow:0 2px 5px rgba(var(--shade),.14)}
-html #FamilyChart div.card-male div.card-inner{border-top-color:var(--male)}
-html #FamilyChart div.card-female div.card-inner{border-top-color:var(--female)}
-html #FamilyChart .card-label>div:first-child{font:700 16.5px/1.14 var(--serif);color:var(--ink)}
-html #FamilyChart .card-label>div{font-size:13px;line-height:1.25}
-html #FamilyChart .card-label>div:nth-child(3){color:var(--soft);font-size:12.5px}
-html #FamilyChart .card-main div.card-inner{background:var(--blue)!important;color:#fff!important;border-color:var(--blue-2);border-top-color:var(--orange-2);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--blue),0 6px 14px rgba(var(--shade),.25)}
+html #xqres li.grp{cursor:default;padding:10px 10px 4px;background:none}
+html #xqres li.grp+li{border-top:1px solid var(--grout)}
+html .xwrap{grid-template-columns:minmax(0,1fr) 340px;gap:16px}
+html .xchart{height:clamp(520px,68vh,720px);background:var(--wash) url(art/flour.svg);border:1px solid var(--edge);border-radius:0;font-family:var(--sans);
+ --background-color:var(--wash);--male-color:var(--sepia);--female-color:var(--sepia);--genderless-color:var(--sepia)}
+html .xinfo{max-height:clamp(520px,68vh,720px)}
+html #FamilyChart .card{background:none;border:0}
+html #FamilyChart div.card-image-rect{width:214px}
+html #FamilyChart div.card-inner{height:104px;background:var(--tile)!important;color:var(--ink)!important;border:1px solid #cbbd9f;border-top:4px solid var(--blue);border-radius:0;box-shadow:0 2px 5px rgba(var(--shade),.13)}
+html #FamilyChart .card-label{padding:9px 13px 8px!important}
+html #FamilyChart .card-label>div:first-child{font:700 19px/1.12 var(--serif);color:var(--ink);margin-bottom:4px}
+html #FamilyChart .card-label>div{font-size:14.5px;line-height:1.24;color:var(--soft)}
+html #FamilyChart .card:hover div.card-inner{border-color:var(--blue);border-top-color:var(--blue)}
+html #FamilyChart .card-main div.card-inner{background:var(--blue)!important;color:#fff!important;border-color:var(--blue-2);border-top-color:var(--orange-2);box-shadow:0 0 0 3px var(--tile),0 0 0 5px var(--blue),0 6px 14px rgba(var(--shade),.25)}
 html #FamilyChart .card-main .card-label>div:first-child{color:#fff}
-html #FamilyChart .card-main .card-label>div:nth-child(3){color:#d7e2f5}
+html #FamilyChart .card-main .card-label>div{color:#e6ecf8}
 html #FamilyChart div.card-inner.f3-path-to-main{outline:3px solid var(--orange-2);outline-offset:1px}
 html #FamilyChart .card:focus-visible div.card-inner{outline:3px solid var(--ink);outline-offset:3px}
-html #FamilyChart path.link{stroke:#6f83a8!important;stroke-width:1.5}
+html #FamilyChart path.link{stroke:var(--sepia)!important;stroke-width:1.6}
 html #FamilyChart path.link.f3-path-to-main{stroke:var(--orange-2)!important;stroke-width:3.2}
+@media (max-width:860px){ html .xwrap{grid-template-columns:minmax(0,1fr)} html .xchart{height:64vh;min-height:440px} html .xinfo{max-height:none} }
+@media (max-width:600px){
+ html .xbar{gap:12px}
+ html .xstart{width:100%} html .xstart .jlab{width:100%;margin:0 0 2px} html .xstart button{flex:1 1 0;padding:7px 12px 6px;font-size:16px}
+ html .xsearch{flex-wrap:wrap;gap:6px 12px} html .xqbox{max-width:none;flex-basis:100%}
+}
 
 /* the baker's mark on a tree card and in the panel */
 html #FamilyChart .card.is-baker div.card-inner{position:relative}
@@ -164,10 +187,10 @@ html .xinfo .trade .krk{flex:none;width:26px;height:26px;border-radius:50%;backg
 /* the person panel: one large tile */
 html .xinfo{background:var(--tile);border:2px solid var(--blue);border-radius:0;padding:22px 22px 18px;box-shadow:inset 0 0 0 5px var(--tile),inset 0 0 0 6px var(--wash-2);font-size:16px;line-height:1.5}
 html .xinfo h3{font-size:30px;font-weight:800;line-height:1.05;margin-bottom:4px}
-html .xinfo .rel{color:var(--orange);font:700 12px/1.45 var(--sans);letter-spacing:.1em}
+html .xinfo .rel{margin:0 0 6px}
 html .xinfo .d{font:500 italic 17px/1.35 var(--serif);color:var(--blue)}
 html .xinfo p{margin:8px 0}
-html .tag{background:var(--wash);border:0;color:var(--blue);border-radius:2px;font:700 11.5px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:3px 8px 2px}
+html .tag{background:none;border:0;border-radius:0;padding:0;margin:0 0 6px}
 html .pbtn{border:1.5px solid var(--blue);border-radius:2px;background:var(--tile);color:var(--blue);font:700 15.5px/1.2 var(--sans)}
 html .pbtn:hover{background:var(--blue);color:#fff}
 html .btnrow .pbtn:first-child{background:var(--blue);border-color:var(--blue);color:#fff}
@@ -181,10 +204,9 @@ html .xinfo .qh a.chip::after{content:"";position:absolute;inset:-12px -8px}
 html .xinfo .qh a.chip:hover,html .xinfo .qh a.chip:focus-visible{text-decoration:none;box-shadow:0 0 0 2px var(--tile),0 0 0 4px currentColor;filter:brightness(1.12)}
 
 /* story and evidence drawer */
-html .evdrawer{background:var(--glaze);border-left:2px solid var(--blue)}
+html .evdrawer{background:var(--glaze);border-left:2px solid var(--blue);border-top:20px solid var(--blue)}
 html .evhead{border-bottom:1px solid var(--edge);background:var(--glaze);padding-top:16px}
-html .evwho{color:var(--orange);font:700 12px/1.45 var(--sans);letter-spacing:.1em}
-html .evwho b{color:var(--orange)}
+html .evwho b{color:inherit}
 html .evhead h2{font-size:clamp(26px,2.6vw,33px);font-weight:800;line-height:1.06}
 html .evdates{font:italic 500 16px/1.4 var(--serif);color:var(--blue)}
 html .evlinks{font-size:15px}
@@ -194,14 +216,15 @@ html .evtabs button{font:700 13.5px/1.2 var(--sans);letter-spacing:.12em;text-tr
 html .evtabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--orange-2)}
 html .evbody{padding-left:26px;padding-right:26px}
 html .ev{border-bottom:1px solid var(--edge)}
-html .ev h3{font:700 20px/1.2 var(--serif)}
+html .ev h3{font:700 21px/1.2 var(--serif)}
+html .ev .claim{font:400 18px/1.5 var(--serif);color:var(--ink)}
 html .ev .meta,html .evsub{color:var(--soft);font-size:15px}
 html .ev p{font-size:16px}
 html .ev blockquote{background:var(--wash);border-left:3px solid var(--blue);color:var(--ink);font:italic 400 16.5px/1.5 var(--serif);padding:8px 14px;margin:10px 0}
 html .cite{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--soft)}
 html .ev .acc{font-weight:400;font-size:14.5px;color:var(--soft)}
 html .lock{font:700 10.5px/1.5 var(--sans);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--soft);color:var(--soft);border-radius:2px;padding:1px 5px 0;margin-right:6px}
-html .ev img{background:var(--wash);border:1px solid var(--edge);border-radius:0}
+html .ev img{width:100%;height:340px;max-height:none;object-fit:contain;margin-top:12px;background:var(--wash);border:1px solid var(--edge);border-radius:0}
 html .story p{font:400 18.5px/1.68 var(--serif);color:var(--ink)}
 html .evbody .story p:first-child::first-letter,html body.ar-page .story p:first-child::first-letter{float:left;font:800 3.5em/.82 var(--serif);color:var(--blue);margin:5px 8px 0 0}
 html .story .fn{color:var(--orange);font-family:var(--sans);font-size:12.5px;padding:14px 4px;margin:-14px 0}
@@ -212,26 +235,27 @@ html .srcs{border-top:1px solid var(--edge)}
 html .srcs h3{font:700 12px/1.3 var(--sans);letter-spacing:.14em;color:var(--soft)}
 html .srcs ol,html .srcs p{font-size:15px}
 html .evscrim{background:rgba(38,26,16,.55)}
-html footer.band{border-top:1px solid var(--edge);margin-top:28px;padding-top:22px!important;max-width:none;color:var(--soft)}
+html footer.band{border-top:1px solid var(--edge);margin-top:clamp(34px,4.4vw,64px);padding:22px max(var(--gut),calc(50% - var(--measure)/2)) 40px!important;max-width:none;color:var(--soft)}
 html footer.band .lede{font:400 15.5px/1.5 var(--sans)!important;max-width:86ch}
 
 /* ---------- the chart of the home places (home page, after the tree) ---------- */
-html .mapplate{max-width:1260px;margin:clamp(30px,4vw,56px) auto 0;padding:0 max(4vw,16px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:8px clamp(24px,3.4vw,48px);align-items:start}
-html .mapplate>h2{grid-column:1/-1;font-size:clamp(30px,3vw,40px);margin:0 0 10px}
+html .mapplate{max-width:calc(var(--measure) + 2*var(--gut));margin:clamp(34px,4.4vw,64px) auto 0;padding:0 var(--gut);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:8px clamp(24px,3.4vw,48px);align-items:start}
+html .mapplate>h2{grid-column:1/-1;font-size:clamp(28px,3vw,40px);margin:0 0 14px}
 html .mapplate figure{margin:0}
 html .mapplate svg{display:block;width:100%;height:auto;box-shadow:0 2px 10px rgba(var(--shade),.14)}
-html .mapplate figcaption{font:italic 400 15px/1.5 var(--serif);color:var(--soft);margin-top:10px}
-html .legend{list-style:none;margin:0;padding:0;font:400 16.5px/1.5 var(--serif)}
-html .legend li{position:relative;padding:12px 0 12px 40px;border-top:1px solid var(--grout)}
-html .legend li:first-child{border-top:0;padding-top:2px}
-html .legend li.cross{border-top-style:dashed;border-top-color:var(--orange-2)}
-html .legend .tn{position:absolute;left:0;top:12px;width:26px;height:26px}
-html .legend li:first-child .tn{top:2px}
-html .legend li.cross .tn{background:var(--tile);color:var(--orange);box-shadow:inset 0 0 0 2px var(--orange-2)}
+html .mapplate figcaption{margin-top:10px}
+/* the key beside the chart: two plain groups, each headed by the mark the chart uses for it */
+html .legend{font:400 16.5px/1.5 var(--serif)}
+html .legend h3{display:flex;align-items:center;gap:10px;margin:0;padding-bottom:8px;border-bottom:1px solid var(--crust)}
+html .legend h3 .mk{flex:none;width:44px;height:20px;box-shadow:none}
+html .legend ul{list-style:none;margin:0 0 26px;padding:0}
+html .legend ul:last-child{margin-bottom:0}
+html .legend li{padding:11px 0;border-top:1px solid var(--grout)}
+html .legend li:first-child{border-top:0}
 @media (max-width:900px){ html .mapplate{grid-template-columns:1fr} html .legend{margin-top:12px} }
 
 /* ---------- generated pages: stories, people, timeline, name index ---------- */
-html body.ar-page{background-color:var(--wall);background-image:url(art/flour.svg),linear-gradient(var(--grout) 1px,transparent 1px),linear-gradient(90deg,var(--grout) 1px,transparent 1px);background-size:300px 300px,150px 150px,150px 150px;background-position:0 0,50% 23px,50% 23px}
+html body.ar-page{background:var(--wall) url(art/flour.svg)}
 html body.ar-page .wrap{position:relative;max-width:940px;margin:0 auto 40px;background:var(--glaze);padding:10px clamp(20px,5vw,64px) 36px;border:1px solid var(--edge);border-top:0;box-shadow:0 2px 14px rgba(var(--shade),.08)}
 html body.ar-page nav.site{border-bottom:1px solid var(--edge);margin-bottom:clamp(24px,4vw,46px)}
 html body.ar-page nav.site a{margin-bottom:-1px}
@@ -246,7 +270,7 @@ html .soft{color:var(--soft)}
 html body.ar-page .tag{color:var(--soft);background:none;border:0;padding:0;margin:0;font:400 15px/1.4 var(--sans);letter-spacing:0;text-transform:none}
 html body.ar-page .story{margin-top:24px}
 html body.ar-page .story p{max-width:64ch;font-size:clamp(18.5px,1.5vw,20px);line-height:1.68;margin:0 0 1em}
-html .card{background:var(--tile);border:1px solid var(--edge);border-left:4px solid var(--blue);border-radius:0}
+html .card{background:var(--tile);border:1px solid var(--edge);border-left:4px solid var(--crust);border-radius:0}
 html li.card>a b{font:700 21px/1.2 var(--serif)}
 html li.card>a{text-decoration:none}
 html ul.plain li{margin:0;padding:2px 0;border-top:1px solid var(--grout);line-height:1.45}
@@ -311,7 +335,7 @@ html .evside{position:fixed;top:0;right:0;height:100dvh;width:var(--side-w);z-in
  transform:translateX(102%);visibility:hidden;transition:transform .32s ease,visibility 0s .32s}
 html .evside.open{transform:none;visibility:visible;transition:transform .32s ease}
 html .evside-head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:16px 24px 12px;border-bottom:1px solid var(--edge)}
-html .evside-who{margin:0;font:700 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+html .evside-who{margin:0}
 html body.ar-page .evside-head h2{margin:4px 0 4px;font:800 30px/1.1 var(--serif);color:var(--ink);border:0;padding:0}
 html .evside-head h2:focus{outline:none}
 html .evside-sel{margin:4px 0 0;font-size:15px;color:var(--soft);line-height:1.45}
@@ -379,8 +403,7 @@ html .srcs li,html ol.src li,html .facts li{overflow-wrap:anywhere}
 html .phead.has-tile{display:grid;grid-template-columns:minmax(0,1fr) clamp(170px,22vw,220px);gap:clamp(20px,3vw,40px);align-items:start}
 html .phead .ptile{margin:6px 0 0}
 html .phead .ptile img{display:block;width:100%;height:auto;aspect-ratio:1;box-shadow:0 1px 0 #fff inset,0 2px 6px rgba(var(--shade),.16)}
-html .phead .ptile figcaption{margin-top:9px;font:400 13.5px/1.4 var(--sans);color:var(--soft)}
-html .phead .ptile figcaption b{display:block;font:700 15.5px/1.25 var(--serif);color:var(--ink)}
+html .phead .ptile figcaption{margin-top:9px}
 @media (max-width:640px){
  html .phead.has-tile{grid-template-columns:1fr;gap:14px}
  html .phead .ptile{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:center;margin:0 0 6px}
@@ -396,14 +419,13 @@ html body.ar-page .annstory>h2:first-child::before{display:none}
 html body.ar-page footer,html footer.band{position:relative}
 html body.ar-page footer::before,html footer.band::before{content:"";position:absolute;top:-17px;left:50%;width:58px;height:34px;margin-left:-29px;background:url(art/krakeling-crust.svg) 50% 50%/30px 30px no-repeat}
 html body.ar-page footer::before{background-color:var(--glaze)}
-html footer.band::before{background-color:var(--wall);background-image:url(art/krakeling-crust.svg),url(art/flour.svg);background-size:30px 30px,300px 300px;background-position:50% 50%,0 0;background-repeat:no-repeat,repeat}
+html footer.band::before{background-color:var(--glaze);background-image:url(art/krakeling-crust.svg),url(art/flour.svg);background-size:30px 30px,300px 300px;background-position:50% 50%,0 0;background-repeat:no-repeat,repeat}
 html footer.band .credits{font-size:14px;line-height:1.6;max-width:96ch;margin-top:12px}
 /* crust gold on the small ornaments that were plain rules */
 html .entry .echain{border-top-color:var(--crust)}
 html .howsure{border-top:1px solid var(--edge)}
 html .xinfo .qh li{border-top-color:var(--grout)}
 html .tl li::before{border-color:var(--crust);background:var(--glaze)}
-html .card{border-left-color:var(--blue)}
 html .morefacts .mf-cue{color:var(--orange)}
 html body.ar-page h1+p.soft{color:var(--blue)}
 
@@ -422,23 +444,24 @@ html body.ar-page h1+p.soft{color:var(--blue)}
 
 /* ---------- home: the baker's band, the warm room behind the tile wall ---------- */
 html .bakerband{position:relative;isolation:isolate;overflow:hidden;margin:clamp(34px,4.4vw,64px) 0 0;background:var(--oven);color:var(--oven-ink);border-top:3px solid var(--crust);border-bottom:3px solid var(--crust)}
-html .bakerband .bb-in{max-width:1260px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:stretch}
+html .bakerband .bb-in{max-width:calc(var(--measure) + 2*var(--gut));padding:0 var(--gut);margin:0 auto;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:stretch}
 html .bakerband figure{margin:0;position:relative;min-height:340px}
 html .bakerband figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 40%}
 html .bakerband figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,28,18,.0) 62%,var(--oven) 100%),linear-gradient(to top,rgba(42,28,18,.82) 0,rgba(42,28,18,0) 34%)}
-html .bakerband figcaption{position:absolute;z-index:1;left:16px;right:18%;bottom:10px;font:italic 400 14px/1.45 var(--serif);color:var(--oven-ink)}
-html .bakerband .bb-text{padding:clamp(26px,3.6vw,50px) max(4vw,18px) clamp(26px,3.6vw,48px) clamp(22px,3.4vw,52px)}
+html .bakerband figcaption{position:absolute;z-index:1;left:16px;right:18%;bottom:10px}
+html .bakerband .bb-text{padding:clamp(26px,3.6vw,50px) 0 clamp(26px,3.6vw,48px) clamp(22px,3.4vw,52px)}
 html .bakerband .kicker{color:var(--oven-gold)}
 html .bakerband h2{font-size:clamp(30px,3.2vw,44px);line-height:1.04;color:var(--oven-ink);margin:0 0 12px}
 html .bakerband h2 em{color:var(--oven-gold)}
 html .bakerband p{font:400 18px/1.62 var(--serif);color:var(--oven-ink);max-width:58ch;margin:0 0 12px}
 html .bakerband .bb-links{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:20px}
-html .bakerband .bb-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px 9px;border-radius:2px;font:700 15.5px/1.2 var(--sans);text-decoration:none;color:var(--oven);background:var(--oven-gold);border:1.5px solid var(--oven-gold)}
-html .bakerband .bb-links a+a{background:none;color:var(--oven-ink);border-color:var(--oven-gold)}
-html .bakerband .bb-links a:hover{background:var(--oven-ink);border-color:var(--oven-ink);color:var(--oven)}
+html .bakerband .bb-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px 9px;border-radius:2px;font:700 15.5px/1.2 var(--sans);text-decoration:none;color:var(--oven);background:var(--oven-ink);border:1.5px solid var(--oven-ink)}
+html .bakerband .bb-links a+a{background:none;color:var(--oven-ink);border-color:var(--oven-ink)}
+html .bakerband .bb-links a:hover{background:var(--oven-gold);border-color:var(--oven-gold);color:var(--oven)}
 html .bakerband :focus-visible{outline-color:var(--oven-gold)}
 @media (max-width:820px){
- html .bakerband .bb-in{grid-template-columns:1fr}
+ html .bakerband .bb-in{grid-template-columns:1fr;padding:0}
+ html .bakerband .bb-text{padding-left:var(--gut);padding-right:var(--gut)}
  html .bakerband figure{min-height:0;aspect-ratio:6/4}
  html .bakerband figure::after{background:linear-gradient(to top,var(--oven) 0,rgba(42,28,18,.7) 26%,rgba(42,28,18,0) 56%)}
  html .bakerband figcaption{right:16px}
@@ -446,8 +469,27 @@ html .bakerband :focus-visible{outline-color:var(--oven-gold)}
 @media (min-width:1100px){ html body.drawer-open .bakerband .bb-in{grid-template-columns:1fr} html body.drawer-open .bakerband figure{aspect-ratio:6/4} }
 
 /* ---------- a painted plate inside a person's story (site.json "person_extra") ---------- */
-html .plate{margin:30px 0 28px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:end;padding:14px;background:var(--wash);border:1px solid var(--edge);border-left:4px solid var(--crust)}
+html .plate{margin:30px 0 28px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:end;padding:14px;background:var(--tile);border:1px solid var(--edge);border-left:4px solid var(--crust)}
 html .plate img{display:block;width:100%;height:auto;box-shadow:0 2px 8px rgba(var(--shade),.3)}
-html .plate figcaption{font:400 14.5px/1.5 var(--sans);color:var(--soft)}
-html .plate figcaption b{display:block;font:700 17px/1.25 var(--serif);color:var(--ink);margin-bottom:4px}
 @media (max-width:640px){ html .plate{grid-template-columns:1fr} }
+
+/* ---------- one voice for the small parts, on every page ---------- */
+/* eyebrow: the small capital line over a name or a section. Terracotta when it names the thing, sepia when it labels a control or a list. */
+html .kicker,html .tilebtn .tk,html .entry .eline,html .xinfo .tag,html .xinfo .trade,html .evwho,html .evside-who,html .legend h3,
+html .xinfo .rel,html .xstart .jlab,html .xsearch label,html #xqres li.grp,html .howsure h2,html .xinfo .qh h4,html .srcs h3,html .prec .evn,html .evside .evn,html .evtabs button,html .morefacts summary,
+html .crumb,html body.ar-page .backrow{font:700 12.5px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+html .kicker,html .tilebtn .tk,html .entry .eline,html .xinfo .tag,html .xinfo .trade,html .evwho,html .evside-who,html .legend h3{color:var(--orange)}
+html .xinfo .rel,html .xstart .jlab,html .xsearch label,html #xqres li.grp,html .howsure h2,html .xinfo .qh h4,html .srcs h3,html .prec .evn,html .evside .evn,html .crumb{color:var(--soft)}
+html .xinfo .tag{display:block}
+/* captions under a picture: italic serif, with an upright bold title where there is one */
+html .mapplate figcaption,html .plate figcaption,html .phead .ptile figcaption,html .bakerband figcaption{font:italic 400 15px/1.5 var(--serif);color:var(--soft)}
+html .plate figcaption b,html .phead .ptile figcaption b{display:block;font:700 16.5px/1.25 var(--serif);font-style:normal;color:var(--ink);margin-bottom:3px}
+html .bakerband figcaption{color:var(--oven-ink)}
+/* the dates line under a name: italic serif in the ink blue, everywhere a person is named */
+html .entry .edates,html .xinfo .d,html .evdates,html body.ar-page h1+p.soft{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--blue)}
+/* buttons: the main one is solid ink blue, the second is its outline on paper; both square-cornered, 44px or taller */
+html .pbtn,html .filters button,html .entry .ego,html .bakerband .bb-links a{border-radius:0;font:700 15.5px/1.2 var(--sans);min-height:44px}
+html .filters button{font-weight:500}
+html .filters button.fline{font-weight:700}
+/* the how-to-read line under a title is the same sans note on a person page and a story page */
+html body.ar-page h1+p.annintro{font:400 15.5px/1.5 var(--sans);color:var(--soft);max-width:64ch}
