@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bakker Family Heritage</title>
+<meta name="description" content="The Bakker family of Broek op Langedijk and the DeMots and Vree families of the Veluwe and Amsterdam: two Dutch families in America, told from the records, with every fact rated by the record behind it.">
+<meta name="claude:search" content="A family history archive with an interactive family tree. Click a person to see their dates, the records behind each fact with a confidence rating, and their story. It looks like a wall of blue-and-white Dutch tiles with a clickable tree. Also called a genealogy site or ancestry tree.">
+
+<link rel="icon" type="image/svg+xml" href="brand/tiles/icon.svg">
+<link rel="stylesheet" href="family-chart.css">
+<style>
+/* VOICE: careful archivist: calm, exact, every link labelled by how sure we are.
+   IDEA: a wall of tin-glazed tiles: cobalt drawn on white, one tile for each home place and each crossing.
+   The look itself lives in brand/brand.css; this block is the plain layout it sits on.
+   TYPE: Alegreya for headings, names and story text; Alegreya Sans for labels and controls. */
+:root{color-scheme:light;
+ --paper:#f3f6f8;--desk:#e9eef4;--card:#fbfcfa;
+ --ink:#14213f;--soft:#4c5a78;--line:#7f8fad;
+ --rule:color-mix(in srgb,var(--ink) 16%,transparent);
+ --accent:#1b3f8b;--on-accent:#ffffff;
+ --male:#1b3f8b;--female:#7a3f73;
+ --proven:#1c6a47;--likely:#1b4f9c;--weak:#8a5a00;--trad:#6c3f86;--on-chip:#ffffff;
+ --drawer-w:min(560px,100vw)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+#page{transition:margin-right .32s ease}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.05}h2{font-size:24px;margin-bottom:6px}h3{font-size:20px;margin-bottom:8px}
+a{color:var(--accent)}
+.lede{max-width:70ch;color:var(--ink);font-size:17px;line-height:1.6;margin:14px 0 0}
+.caption{color:var(--soft);font-size:14px;margin:8px 0 0}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.linebtn{display:block;width:100%;text-align:left;background:none;border:0;color:var(--ink);padding:8px 0;cursor:pointer;min-height:44px}
+.keylist{list-style:none;margin:0;padding:0;font-size:14px}
+.keylist li{margin:6px 0;border:0}
+.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;color:var(--on-chip);margin-right:6px;line-height:1.4}
+.chip.Proven{background:var(--proven)}.chip.Likely{background:var(--likely)}.chip.Weak{background:var(--weak)}.chip.Tradition{background:var(--trad)}
+</style>
+<link rel="stylesheet" href="brand/brand.css">
+</head>
+<body>
+<div id="page">
+<header class="band">
+<nav class="sitenav" aria-label="Site"><a href="./" aria-current="page">Family tree</a><a href="stories/">Stories</a><a href="timeline.html">Timeline</a><a href="people/">Name index</a></nav>
+<div class="hero">
+<div class="hero-text">
+<h1><span class="kicker">Three home places · two crossings</span>Bakker <em>Family Heritage</em></h1>
+<div class="intro">
+<p class="lede">This archive follows two Dutch families to America. The Bakkers were market gardeners at Broek op Langedijk in Noord-Holland, a village whose fields were islands reached only by boat. On 14 September 1888 the village clerk closed the family's entry in the population register with one word: Amerika. Pieter Bakker left with his second wife, Maartje Kruijver, and his sons Hendrik, Gerrit and Pieter. By 1900 the family was in Roseland, on the south side of Chicago, and by 1910 just over the state line at Munster and Highland, Indiana. Hendrik's great-great-grandfather through his mother, Maartje Glas, was Dirk de Geus, a bread baker at Broek op Langedijk in 1811.</p>
+<p class="lede">The second line starts in two places. Jan de Mots was born in 1865 at Veldwijk, a farming hamlet at Ermelo on the Veluwe in Gelderland. He lost both parents by the age of twelve, came to America in 1882 or 1883, and farmed in Iowa and Minnesota. Hein Vree was an Amsterdam coal dealer who moved to Rotterdam and sailed for Chicago in 1904. His wife, Gerharda van den Berg, followed on the Holland America liner Noordam and landed at New York on 23 May 1905 with eight children. One of them, three-year-old Marie, married Jan's son John DeMots in 1922. Their daughter Henrietta grew up on the family farm in Potter County, South Dakota.</p>
+<p class="lede small">Only people who have died are shown. Every fact carries a rating that says how sure the records make it.</p>
+</div>
+</div>
+<ol class="tableau" aria-label="The three home places, the two crossings and the family's baker">
+ <li class="t-home"><button class="tilebtn" type="button" data-go="bk-henry-1872"><img src="brand/tiles/langedijk.svg" width="240" height="240" alt="A blue tile: island market gardens, a flat boat loaded with cabbages, a church and a windmill"><span class="tn">1</span><b>Broek op Langedijk</b><span>Noord-Holland. The Bakkers, market gardeners among the islands.</span></button></li>
+ <li class="t-home"><button class="tilebtn" type="button" data-go="bk-jan-demots-1865"><img src="brand/tiles/veluwe.svg" width="240" height="240" alt="A blue tile: a thatched farmhouse on the heath, with pines and sheep"><span class="tn">2</span><b>Veldwijk, Ermelo</b><span>The Veluwe, Gelderland. The de Mots family, farmers.</span></button></li>
+ <li class="t-home"><button class="tilebtn" type="button" data-go="bk-vree-hein"><img src="brand/tiles/amsterdam.svg" width="240" height="240" alt="A blue tile: a row of canal houses with stepped and bell gables, a quay and a bridge"><span class="tn">3</span><b>Amsterdam, then Rotterdam</b><span>The Vrees, coal dealers, who moved to Rotterdam in 1903.</span></button></li>
+ <li class="t-cross"><a class="tilebtn" href="stories/bakker-departure-1888.html"><img src="brand/tiles/register.svg" width="240" height="240" alt="A blue tile: an open village register with a quill, and the note 14 Sept. 1888, Amerika"><span class="tn">A</span><b>14 September 1888</b><span>The Bakkers leave Broek op Langedijk for America.</span></a></li>
+ <li class="t-cross"><button class="tilebtn" type="button" data-go="bk-vandenberg-gerharda"><img src="brand/tiles/crossing.svg" width="240" height="240" alt="A blue tile: a steamship with one funnel and two masts at sea"><span class="tn">B</span><b>23 May 1905</b><span>The Vrees land at New York on the Noordam.</span></button></li>
+ <li class="t-trade"><a class="tilebtn" href="people/bk-dirk-degeus-1749.html"><img src="brand/tiles/bakery.svg" width="240" height="240" alt="A blue tile: a Dutch village bakery of about 1800, with loaves on the window shelf, a krakeling sign and a baker blowing his horn"><span class="tn tn-mark" aria-hidden="true"></span><b>The baker, 1811</b><span>Dirk de Geus, bread baker at Broek op Langedijk. A village bakery of his day, not his own.</span></a></li>
+</ol>
+</div>
+<section class="entries" aria-labelledby="enth">
+ <h2 id="enth">Two families, <em>two ways in</em></h2>
+ <div class="entrygrid">
+  <button class="linebtn entry" type="button" data-go="bk-peter-henry-1901">
+   <span class="eline">The Bakker line</span>
+   <b>Peter Henry Bakker</b><span class="edates">1901–1992</span>
+   <span class="eblurb">Born in Roseland, Chicago, to Dutch parents. Back through his father Henry (Hendrik), who left Broek op Langedijk at sixteen, to Pieter Bakker of Koedijk and Hendrik Bakker, a day labourer born at Krommenie about 1817.</span>
+   <span class="echain" aria-hidden="true">Peter Henry <i>←</i> Henry (Hendrik) <i>←</i> Pieter <i>←</i> Hendrik</span>
+   <span class="ego">Start with Peter Henry →</span>
+  </button>
+  <div class="joinnode" role="note"><span class="knot" aria-hidden="true"></span><p>The two families joined by marriage. Those relatives are living and are not shown.</p></div>
+  <button class="linebtn entry" type="button" data-go="bk-henrietta-demots">
+   <span class="eline">The DeMots–Vree line</span>
+   <b>Henrietta Louise DeMots</b><span class="edates">1927–2017</span>
+   <span class="eblurb">A farm daughter of Potter County, South Dakota. Through her parents, John DeMots and Marie Vree, back to Jan de Mots, an orphan from Veldwijk, and Hein Vree, a coal dealer of Amsterdam.</span>
+   <span class="echain" aria-hidden="true">Henrietta <i>←</i> John DeMots and Marie Vree <i>←</i> Jan de Mots · Hein Vree</span>
+   <span class="ego">Start with Henrietta →</span>
+  </button>
+ </div>
+</section>
+<div class="howsure">
+ <h2>How sure we are</h2>
+ <ul class="keylist">
+  <li><span class="chip Proven">Proven</span> an original record that was read says it</li>
+  <li><span class="chip Likely">Likely</span> the records point that way, or an index says it</li>
+  <li><span class="chip Tradition">Tradition</span> a family story, not confirmed by a record</li>
+  <li><span class="chip Weak">Weak</span> only a compiled tree or a guess</li>
+ </ul>
+</div>
+</header>
+
+<main>
+<section class="band" id="explore" style="max-width:none;padding-top:8px">
+<h2>Explore the <em>tree</em></h2>
+<p class="lede" style="margin-bottom:12px">Click a person to centre the tree on them. Their dates and records appear in the panel, and their story and every source open from there.</p>
+<div class="xstart" role="group" aria-label="Start from">
+ <span class="jlab">Start from</span>
+ <button type="button" data-entry="0" aria-pressed="true">Peter Henry Bakker <small>Bakker line</small></button>
+ <button type="button" data-entry="1" aria-pressed="false">Henrietta Louise DeMots <small>DeMots–Vree line</small></button>
+</div>
+<div class="xsearch" role="search">
+ <label for="xq">Find a person</label>
+ <div class="xqbox"><input id="xq" type="search" placeholder="Type a name, a town or a year" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="xqres">
+ <ul id="xqres" role="listbox" aria-label="Matching people" hidden></ul></div>
+</div>
+<nav class="xjump" id="xjump" aria-label="Jump to a person"></nav>
+<div class="xwrap">
+  <div id="FamilyChart" class="f3 xchart"></div>
+  <aside class="xinfo" id="xinfo" aria-live="polite"></aside>
+</div>
+<p class="caption"><span class="hov">Hover a card to light the line back to the person in focus. Ctrl + scroll to zoom; once zoomed in, drag to look around.</span><span class="tch">Tap a person to centre the tree on them. Pinch to zoom; once zoomed in, drag to look around.</span></p>
+<p class="caption joinline"><span class="knot" aria-hidden="true"></span>The Bakker line and the DeMots–Vree line are two separate trees. The two families joined by marriage. Those relatives are living and are not shown.</p>
+</section>
+</main>
+
+<section class="mapplate" id="home-places" aria-labelledby="hph">
+<h2 id="hph">Three home places, <em>two crossings</em></h2>
+<figure>
+<!--HOME-PLACES-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-labelledby="hp-t hp-d" class="homeplaces">
+<title id="hp-t">The three home places and the two crossings</title>
+<desc id="hp-d">A sketch chart of the Netherlands and the North Sea as the coast lay around 1900, with the Zuiderzee still open. Three numbered places are marked: 1, Broek op Langedijk in Noord-Holland; 2, Veldwijk at Ermelo on the Veluwe in Gelderland; 3, Amsterdam, with Rotterdam to the south. Two lettered dashed lines leave westward for America: A from Broek op Langedijk in 1888, B from Rotterdam in 1905.</desc>
+<defs><style>.hp-sea,.hp-land{font:600 17px "Alegreya Sans","Gill Sans","Trebuchet MS",sans-serif;letter-spacing:.3em;fill:#5b6f95}.hp-land{fill:#7386a8;letter-spacing:.24em;font-size:15px}.hp-water{font:italic 400 20px Alegreya,Georgia,serif;fill:#3f5f9e}.hp-place{font:700 23px Alegreya,Georgia,serif;fill:#12244f;paint-order:stroke;stroke:#fbfcfa;stroke-width:5px;stroke-linejoin:round}.hp-town{font-weight:500;font-size:20px}.hp-num{font:700 21px "Alegreya Sans","Gill Sans","Trebuchet MS",sans-serif;fill:#fff}.hp-tagb{font:700 20px "Alegreya Sans","Gill Sans","Trebuchet MS",sans-serif;fill:#c4541a;letter-spacing:.04em}.hp-tags{font:italic 400 18px Alegreya,Georgia,serif;fill:#12244f}</style><clipPath id="hp-c"><rect x="6" y="6" width="888" height="628"/></clipPath>
+<marker id="hp-a" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L11 6 L1 11 z" fill="#c4541a"/></marker></defs>
+<rect width="900" height="640" fill="#e3ebf6"/>
+<g clip-path="url(#hp-c)">
+<g fill="none" stroke="#b4c6e2" stroke-width="1.2" stroke-linecap="round"><path d="M14 26.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M140 26.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M230 26.0 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M332 26.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M456 26.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M588 26.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M680 26.0 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M766 26.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M858 26.0 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M67 44.5 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M167 44.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M273 44.5 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M407 44.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M517 44.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M661 44.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M749 44.5 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M859 44.5 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M50 63.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M168 63.0 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M272 63.0 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M388 63.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M500 63.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M602 63.0 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M700 63.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M788 63.0 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M898 63.0 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M33 81.5 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M109 81.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M223 81.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M343 81.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M439 81.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M535 81.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M631 81.5 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M761 81.5 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M861 81.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M16 100.0 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M110 100.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M248 100.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M368 100.0 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M490 100.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M630 100.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M768 100.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M888 100.0 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M69 118.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M137 118.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M231 118.5 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M309 118.5 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M381 118.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M485 118.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M601 118.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M713 118.5 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M815 118.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M52 137.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M138 137.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M256 137.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M360 137.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M476 137.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M588 137.0 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M664 137.0 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M804 137.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M35 155.5 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M139 155.5 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M255 155.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M367 155.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M443 155.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M583 155.5 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M721 155.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M841 155.5 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M18 174.0 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M140 174.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M280 174.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M418 174.0 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M538 174.0 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M660 174.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M800 174.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M71 192.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M193 192.5 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M307 192.5 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M401 192.5 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M479 192.5 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M551 192.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M655 192.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M771 192.5 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M883 192.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M54 211.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M194 211.0 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M332 211.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M452 211.0 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M574 211.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M714 211.0 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M852 211.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M37 229.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M135 229.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M223 229.5 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M333 229.5 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M477 229.5 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M565 229.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M675 229.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M759 229.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M859 229.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M20 248.0 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M110 248.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M238 248.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M346 248.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M472 248.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M562 248.0 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M664 248.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M788 248.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M73 266.5 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M163 266.5 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M291 266.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M373 266.5 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M455 266.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M537 266.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M645 266.5 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M771 266.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M861 266.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M56 285.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M164 285.0 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M290 285.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M380 285.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M508 285.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M590 285.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M672 285.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M754 285.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M862 285.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M39 303.5 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M165 303.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M255 303.5 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M357 303.5 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M481 303.5 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M613 303.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M705 303.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M791 303.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M883 303.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M22 322.0 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M166 322.0 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M254 322.0 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M364 322.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M448 322.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M548 322.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M654 322.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M762 322.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M888 322.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M75 340.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M193 340.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M297 340.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M413 340.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M525 340.5 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M627 340.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M725 340.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M813 340.5 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M58 359.0 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M134 359.0 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M248 359.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M368 359.0 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M464 359.0 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M560 359.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M656 359.0 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M786 359.0 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M886 359.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M41 377.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M135 377.5 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M273 377.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M393 377.5 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M515 377.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M655 377.5 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M793 377.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M24 396.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M136 396.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M212 396.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M352 396.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M490 396.0 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M610 396.0 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M732 396.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M872 396.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M77 414.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M163 414.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M281 414.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M385 414.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M501 414.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M613 414.5 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M689 414.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M829 414.5 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M60 433.0 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M164 433.0 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M280 433.0 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M392 433.0 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M468 433.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M608 433.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M746 433.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M866 433.0 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M43 451.5 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M165 451.5 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M305 451.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M443 451.5 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M563 451.5 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M685 451.5 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M825 451.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M26 470.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M106 470.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M196 470.0 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M298 470.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M422 470.0 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M554 470.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M672 470.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M776 470.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M892 470.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M79 488.5 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M219 488.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M357 488.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M477 488.5 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M599 488.5 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M739 488.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M877 488.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M62 507.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M160 507.0 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M248 507.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M358 507.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M502 507.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M590 507.0 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M700 507.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M784 507.0 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M884 507.0 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M45 525.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M135 525.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M263 525.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M371 525.5 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M497 525.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M587 525.5 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M689 525.5 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M813 525.5 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M28 544.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M136 544.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M228 544.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M348 544.0 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M470 544.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M584 544.0 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M678 544.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M756 544.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M828 544.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M81 562.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M189 562.5 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M315 562.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M405 562.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M533 562.5 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M615 562.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M697 562.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M779 562.5 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M887 562.5 q9.5 -2.6 19.0 0 t19.0 0"/><path d="M64 581.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M190 581.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M280 581.0 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M382 581.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M506 581.0 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M638 581.0 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M730 581.0 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M816 581.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M47 599.5 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M191 599.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M279 599.5 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M389 599.5 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M473 599.5 q10.0 -2.6 20.0 0 t20.0 0"/><path d="M573 599.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M679 599.5 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M787 599.5 q6.0 -2.6 12.0 0 t12.0 0"/><path d="M30 618.0 q11.0 -2.6 22.0 0 t22.0 0"/><path d="M132 618.0 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M230 618.0 q7.5 -2.6 15.0 0 t15.0 0"/><path d="M318 618.0 q7.0 -2.6 14.0 0 t14.0 0"/><path d="M428 618.0 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M512 618.0 q9.0 -2.6 18.0 0 t18.0 0"/><path d="M612 618.0 q10.5 -2.6 21.0 0 t21.0 0"/><path d="M718 618.0 q6.5 -2.6 13.0 0 t13.0 0"/><path d="M826 618.0 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M83 636.5 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M159 636.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M273 636.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M393 636.5 q5.5 -2.6 11.0 0 t11.0 0"/><path d="M489 636.5 q8.5 -2.6 17.0 0 t17.0 0"/><path d="M585 636.5 q11.5 -2.6 23.0 0 t23.0 0"/><path d="M681 636.5 q8.0 -2.6 16.0 0 t16.0 0"/><path d="M811 636.5 q8.0 -2.6 16.0 0 t16.0 0"/></g>
+<path d="M-51.5 801.0 L49.6 759.0 L114.0 714.0 L200.4 675.0 L235.4 666.0 L288.7 684.0 L325.5 675.0 L356.7 678.0 L356.7 666.0 L307.1 654.0 L242.7 651.0 L213.3 627.0 L242.7 606.0 L297.9 621.0 L325.5 630.0 L294.2 588.0 L261.1 567.0 L290.5 558.0 L334.6 576.0 L301.6 540.0 L325.5 531.0 L380.6 558.0 L327.3 510.0 L338.3 492.0 L365.9 453.0 L388.0 426.0 L413.7 375.0 L419.2 348.0 L430.3 300.0 L435.8 255.0 L446.8 216.0 L452.3 198.0 L467.0 201.0 L485.4 228.0 L518.5 255.0 L553.5 270.0 L540.6 291.0 L513.0 297.0 L507.5 330.0 L514.8 354.0 L500.1 369.0 L481.7 370.5 L503.8 379.5 L522.2 387.0 L547.9 396.0 L570.0 408.0 L588.4 409.5 L614.1 378.0 L638.0 360.0 L654.6 348.0 L669.3 318.0 L656.4 297.0 L665.6 264.0 L632.5 234.0 L601.3 234.0 L566.3 222.0 L573.7 201.0 L575.5 168.0 L575.5 132.0 L601.3 96.0 L656.4 72.0 L720.8 63.0 L785.1 54.0 L840.3 51.0 L858.7 87.0 L880.7 96.0 L906.5 114.0 L877.1 78.0 L871.6 21.0 L923.0 -24.0 L978.2 -36.0 L978.2 966.0 L-134.2 966.0 L-125.0 876.0 Z" fill="none" stroke="#b9cbe6" stroke-width="18" stroke-linejoin="round"/>
+<path d="M-51.5 801.0 L49.6 759.0 L114.0 714.0 L200.4 675.0 L235.4 666.0 L288.7 684.0 L325.5 675.0 L356.7 678.0 L356.7 666.0 L307.1 654.0 L242.7 651.0 L213.3 627.0 L242.7 606.0 L297.9 621.0 L325.5 630.0 L294.2 588.0 L261.1 567.0 L290.5 558.0 L334.6 576.0 L301.6 540.0 L325.5 531.0 L380.6 558.0 L327.3 510.0 L338.3 492.0 L365.9 453.0 L388.0 426.0 L413.7 375.0 L419.2 348.0 L430.3 300.0 L435.8 255.0 L446.8 216.0 L452.3 198.0 L467.0 201.0 L485.4 228.0 L518.5 255.0 L553.5 270.0 L540.6 291.0 L513.0 297.0 L507.5 330.0 L514.8 354.0 L500.1 369.0 L481.7 370.5 L503.8 379.5 L522.2 387.0 L547.9 396.0 L570.0 408.0 L588.4 409.5 L614.1 378.0 L638.0 360.0 L654.6 348.0 L669.3 318.0 L656.4 297.0 L665.6 264.0 L632.5 234.0 L601.3 234.0 L566.3 222.0 L573.7 201.0 L575.5 168.0 L575.5 132.0 L601.3 96.0 L656.4 72.0 L720.8 63.0 L785.1 54.0 L840.3 51.0 L858.7 87.0 L880.7 96.0 L906.5 114.0 L877.1 78.0 L871.6 21.0 L923.0 -24.0 L978.2 -36.0 L978.2 966.0 L-134.2 966.0 L-125.0 876.0 Z" fill="#fbfcfa" stroke="#1b3f8b" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M448.6 186.0 L463.4 180.0 L481.7 150.0 L474.4 132.0 L452.3 162.0 Z" fill="#fbfcfa" stroke="#1b3f8b" stroke-width="1.8" stroke-linejoin="round"/><path d="M485.4 120.0 L518.5 96.0 L511.2 93.0 L481.7 114.0 Z" fill="#fbfcfa" stroke="#1b3f8b" stroke-width="1.8" stroke-linejoin="round"/><path d="M536.9 78.0 L601.3 57.0 L595.7 51.0 L533.2 69.0 Z" fill="#fbfcfa" stroke="#1b3f8b" stroke-width="1.8" stroke-linejoin="round"/><path d="M614.1 54.0 L674.8 48.0 L673.0 42.0 L614.1 45.0 Z" fill="#fbfcfa" stroke="#1b3f8b" stroke-width="1.8" stroke-linejoin="round"/><path d="M706.1 42.0 L748.4 36.0 L746.5 30.0 L706.1 33.0 Z" fill="#fbfcfa" stroke="#1b3f8b" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M906.5 114.0 L904.7 186.0 L880.7 234.0 L877.1 294.0 L816.4 297.0 L812.7 342.0 L877.1 366.0 L878.9 414.0 L821.9 456.0 L836.6 495.0 L757.6 534.0 L678.5 537.0 L720.8 636.0 L698.7 711.0 L715.3 741.0 L674.8 774.0 L687.7 858.0 L628.8 858.0 L625.2 822.0 L656.4 741.0 L592.1 702.0 L518.5 645.0 L454.2 660.0 L389.8 675.0 L356.7 678.0 L353.0 696.0 L297.9 723.0 L224.3 711.0 L200.4 675.0" fill="none" stroke="#4a6fb5" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+<path d="M338.3 492.0 L404.5 513.0 L481.7 528.0 L573.7 519.0 L660.1 525.0 L702.4 528.0" fill="none" stroke="#4a6fb5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M669.3 318.0 L702.4 366.0 L720.8 426.0 L693.2 486.0 L678.5 516.0" fill="none" stroke="#4a6fb5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="none" stroke="#4a6fb5" stroke-width="1.3" stroke-linecap="round"><path d="M643.6 414.0 l-3 -8 m3 8 l0 -10 m0 10 l3 -8"/><path d="M671.1 396.0 l-3 -8 m3 8 l0 -10 m0 10 l3 -8"/><path d="M654.6 441.0 l-3 -8 m3 8 l0 -10 m0 10 l3 -8"/><path d="M687.7 426.0 l-3 -8 m3 8 l0 -10 m0 10 l3 -8"/><path d="M632.5 447.0 l-3 -8 m3 8 l0 -10 m0 10 l3 -8"/><path d="M676.6 462.0 l-3 -8 m3 8 l0 -10 m0 10 l3 -8"/><path d="M647.2 474.0 l-3 -8 m3 8 l0 -10 m0 10 l3 -8"/><path d="M693.2 387.0 l-3 -8 m3 8 l0 -10 m0 10 l3 -8"/><path d="M658.3 375.0 l-3 -8 m3 8 l0 -10 m0 10 l3 -8"/><path d="M621.5 426.0 l-3 -8 m3 8 l0 -10 m0 10 l3 -8"/></g>
+<text x="270.3" y="126.0" class="hp-sea" text-anchor="middle">NORTH SEA</text>
+<text x="573.7" y="318.0" class="hp-water" text-anchor="middle">Zuiderzee</text>
+<text x="761.2" y="210.0" class="hp-land" text-anchor="middle">THE NETHERLANDS</text>
+<text x="669.3" y="500.0" class="hp-water" text-anchor="middle">the Veluwe</text>
+<text x="798.0" y="570.0" class="hp-land" text-anchor="middle">GERMANY</text>
+<path d="M463.4 282.0 L430.3 279.0 Q242.7 261.0 62.5 360.0" fill="none" stroke="#c4541a" stroke-width="3.4" stroke-dasharray="2 10" stroke-linecap="round" marker-end="url(#hp-a)"/>
+<path d="M404.5 510.0 L338.3 492.0 Q224.3 501.0 86.4 618.0" fill="none" stroke="#c4541a" stroke-width="3.4" stroke-dasharray="2 10" stroke-linecap="round" marker-end="url(#hp-a)"/>
+<g><rect x="26.5" y="382.0" width="196" height="58" rx="2" fill="#fbfcfa" stroke="#c4541a" stroke-width="2"/><text x="124.5" y="407.0" text-anchor="middle" class="hp-tagb">A · 14 Sep 1888</text><text x="124.5" y="429.0" text-anchor="middle" class="hp-tags">for America</text></g>
+<g><rect x="34.400000000000006" y="524.0" width="176" height="58" rx="2" fill="#fbfcfa" stroke="#c4541a" stroke-width="2"/><text x="122.4" y="549.0" text-anchor="middle" class="hp-tagb">B · May 1905</text><text x="122.4" y="571.0" text-anchor="middle" class="hp-tags">for New York</text></g>
+<circle cx="404.5" cy="510.0" r="7" fill="#fbfcfa" stroke="#c4541a" stroke-width="3.4"/>
+<circle cx="463.4" cy="282.0" r="17" fill="#c4541a" stroke="#fff" stroke-width="3"/><text x="463.4" y="289.5" text-anchor="middle" class="hp-num">1</text><circle cx="614.1" cy="394.5" r="17" fill="#c4541a" stroke="#fff" stroke-width="3"/><text x="614.1" y="402.0" text-anchor="middle" class="hp-num">2</text><circle cx="481.7" cy="373.5" r="17" fill="#c4541a" stroke="#fff" stroke-width="3"/><text x="481.7" y="381.0" text-anchor="middle" class="hp-num">3</text>
+<text x="437.4" y="260.0" class="hp-place" text-anchor="end">Broek op Langedijk</text>
+<text x="640.1" y="402.5" class="hp-place" text-anchor="start">Veldwijk, Ermelo</text>
+<text x="481.7" y="415.5" class="hp-place" text-anchor="middle">Amsterdam</text>
+<text x="420.5" y="536.0" class="hp-place hp-town" text-anchor="start">Rotterdam</text>
+<g transform="translate(96 100)"><circle r="36" fill="#fbfcfa" stroke="#1b3f8b" stroke-width="1.6"/><circle r="28" fill="none" stroke="#4a6fb5" stroke-width="1"/>
+<path d="M0 -46 L7 0 L0 46 L-7 0 Z" fill="#1b3f8b"/><path d="M-46 0 L0 -7 L46 0 L0 7 Z" fill="#fbfcfa" stroke="#1b3f8b" stroke-width="1.4"/><text y="-52" text-anchor="middle" class="hp-tagb" style="fill:#1b3f8b">N</text></g>
+</g>
+<rect x="6" y="6" width="888" height="628" fill="none" stroke="#1b3f8b" stroke-width="2.5"/><rect x="13" y="13" width="874" height="614" fill="none" stroke="#1b3f8b" stroke-width="1"/>
+</svg>
+<!--/HOME-PLACES-->
+<figcaption>Drawn for this archive as a sketch, not a period map. The coast is shown as it lay before the Zuiderzee was closed.</figcaption></figure>
+<ol class="legend">
+ <li><span class="tn">1</span><b>Broek op Langedijk</b>, Noord-Holland. Henry (Hendrik) Bakker was born here in 1872; his mother's family, the Glases, were market gardeners in the village.</li>
+ <li><span class="tn">2</span><b>Veldwijk, Ermelo</b>, on the Veluwe in Gelderland. Jan de Mots was born here in 1865 and orphaned here by 1878.</li>
+ <li><span class="tn">3</span><b>Amsterdam</b>, where Hein Vree and Gerharda van den Berg were born and married. The family moved to <b>Rotterdam</b> in December 1903.</li>
+ <li class="cross"><span class="tn">A</span><b>14 September 1888.</b> Pieter Bakker's household is struck from the Broek op Langedijk register with the note “Amerika”. The ship and the port have not been found yet.</li>
+ <li class="cross"><span class="tn">B</span><b>23 May 1905.</b> Gerharda Vree and eight children land at New York on the Noordam, nine months after Hein left Rotterdam for Chicago.</li>
+</ol>
+</section>
+
+<style>
+.caption .tch{display:none}
+@media (hover:none){.caption .hov{display:none}.caption .tch{display:inline}}
+.xwrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px}
+.xchart{height:clamp(520px,72vh,820px);background:var(--desk);border:1px solid var(--rule);border-radius:6px;color:var(--ink);overflow:hidden;font-family:"Alegreya Sans",system-ui,sans-serif;
+ --male-color:var(--male);--female-color:var(--female);--genderless-color:var(--line);--background-color:var(--desk);--text-color:var(--ink)}
+.xinfo{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;font-size:14.5px;line-height:1.5;max-height:clamp(520px,72vh,820px);overflow:auto}
+.xinfo h3{margin:0 0 2px;font-size:21px}.xinfo .rel{color:var(--soft);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+.xinfo .d{font-weight:600;margin:0 0 10px}
+.xinfo ul{margin:6px 0 0;padding-left:1.1em}.xinfo li{margin:3px 0}
+.xinfo summary{cursor:pointer;font-weight:700;min-height:32px}
+.xinfo .btnrow{margin:4px 0 12px}
+.xinfo .qh{margin-top:12px;border-top:1px solid var(--rule);padding-top:8px}
+.xinfo .qh h4{margin:4px 0 2px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.xinfo .qh li{margin:7px 0}
+.xinfo .qh a.chip{text-decoration:none;cursor:pointer}
+.xinfo .qh a.chip:hover,.xinfo .qh a.chip:focus-visible{text-decoration:underline}
+.story .fn{font:700 11px/1 "Alegreya Sans",system-ui,sans-serif;vertical-align:.55em;margin-left:2px;text-decoration:none;white-space:nowrap;color:var(--accent)}
+.story .fn .g{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;margin-left:2px}
+.story .fn:hover .n,.story .fn:focus-visible .n{text-decoration:underline}
+.tag{display:inline-block;font-weight:700;font-size:12px;color:var(--on-accent);background:var(--accent);border-radius:999px;padding:2px 9px;margin:0 6px 8px 0}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtn{font-weight:700;font-size:14.5px;border:1.5px solid var(--accent);border-radius:999px;padding:9px 16px;min-height:44px;background:var(--card);color:var(--ink);cursor:pointer}
+.pbtn:hover{background:var(--accent);color:var(--on-accent)}
+/* person cards: paper slips with ink text, a coloured top rule for sex, no avatar */
+#FamilyChart .person-icon{display:none!important}
+#FamilyChart div.card-inner{background:var(--card)!important;color:var(--ink)!important;height:124px;overflow:hidden;
+ border:1px solid var(--line);border-top:4px solid var(--line);border-radius:3px;box-shadow:0 1px 2px rgb(0 0 0/.08)}
+#FamilyChart div.card-male div.card-inner{border-top-color:var(--male)}
+#FamilyChart div.card-female div.card-inner{border-top-color:var(--female)}
+#FamilyChart .card-label{justify-content:flex-start!important;padding:7px 10px 6px!important;width:100%}
+#FamilyChart .card-label>div{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.22;font-size:14px}
+#FamilyChart .card-label>div:first-child{font:700 15px/1.2 Alegreya,Georgia,serif;margin-bottom:2px}
+#FamilyChart .card-label>div:nth-child(3){color:var(--soft);font-size:13px;margin-top:2px}
+#FamilyChart .card-main div.card-inner{box-shadow:0 0 0 2.5px var(--accent),0 2px 6px rgb(0 0 0/.15)}
+#FamilyChart div.card-inner.f3-path-to-main{outline:3px solid var(--accent);outline-offset:1px}
+#FamilyChart .card:focus{outline:none}
+#FamilyChart .card:focus-visible div.card-inner{outline:3px solid var(--ink);outline-offset:3px}
+#FamilyChart .card{cursor:pointer}
+#FamilyChart path.link{stroke:var(--line)!important;stroke-width:1.4}
+#FamilyChart path.link.f3-path-to-main{stroke:var(--accent)!important;stroke-width:3.5}
+/* search box: above the jump row */
+.xsearch{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px}
+.xsearch label{font-weight:700;font-size:15px}
+.xqbox{position:relative;flex:1 1 280px;max-width:520px}
+.xqbox input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:10px 14px;min-height:46px;border:1.5px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:8px;background:var(--card);color:var(--ink)}
+.xqbox input:focus{outline:3px solid var(--accent);outline-offset:1px}
+#xqres{position:absolute;z-index:30;left:0;right:0;top:calc(100% + 4px);margin:0;padding:4px;list-style:none;background:var(--card);border:1px solid var(--rule);border-radius:8px;box-shadow:0 6px 20px rgb(0 0 0/.18);max-height:min(60vh,420px);overflow:auto}
+#xqres li{padding:8px 10px;border-radius:6px;cursor:pointer;line-height:1.3}
+#xqres li[aria-selected=true],#xqres li:hover{background:color-mix(in srgb,var(--accent) 16%,var(--card))}
+#xqres li b{display:block;font-size:16px}
+#xqres li span{display:block;font-size:13.5px;color:var(--soft)}
+#xqres li.none{cursor:default;color:var(--soft)}
+/* jump row: grouped, above the canvas */
+.xjump{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
+.xjump>*{flex:none}
+.xjump .jlab{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-left:6px}
+.xjump .jlab:first-child{margin-left:0}
+.xjump button{font-size:14px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
+.xjump button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media(max-width:860px){
+ .xwrap{grid-template-columns:minmax(0,1fr)}
+ .xinfo{order:-1;max-height:none}
+ .xchart{height:62vh;min-height:420px}
+ .xjump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+}
+</style>
+<style>
+.evdrawer{position:fixed;top:0;right:0;height:100dvh;width:var(--drawer-w);background:var(--paper);color:var(--ink);box-shadow:-12px 0 40px rgb(0 0 0/.28);
+ transform:translateX(105%);visibility:hidden;transition:transform .32s ease,visibility 0s linear .32s;z-index:50;display:flex;flex-direction:column}
+.evdrawer.open{transform:none;visibility:visible;transition:transform .32s ease}
+.evhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:14px 20px 0;border-bottom:1px solid var(--rule)}
+.evwho{grid-column:1;margin:4px 0 2px;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--soft)}
+.evwho b{color:var(--ink)}
+.evhead h2{grid-column:1;font-size:clamp(19px,2vw,22px);line-height:1.2;margin:0}
+.evdates{grid-column:1;margin:4px 0 0;color:var(--soft);font-size:14px}
+.evlinks{grid-column:1;margin:6px 0 0;font-size:14px;color:var(--soft)}.evlinks a{margin-right:10px}
+.sitenav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 14px;font-size:15px;font-weight:600}.sitenav a{text-decoration:none}.sitenav a:hover{text-decoration:underline}
+.evx{grid-column:2;grid-row:1/span 3;align-self:start;font-size:22px;line-height:1;border:0;background:var(--card);color:var(--ink);border-radius:999px;width:44px;height:44px;cursor:pointer}
+.evtabs{grid-column:1/-1;display:flex;gap:4px;margin-top:8px}
+.evtabs button{font-weight:600;font-size:15px;border:0;background:none;color:var(--soft);padding:10px 12px;border-bottom:3px solid transparent;min-height:44px;cursor:pointer}
+.evtabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.evtabs button[hidden]{display:none}
+a.pbtn{display:inline-flex;align-items:center;text-decoration:none}
+.evbody{overflow:auto;padding:6px 20px 40px;flex:1}
+.evsub{color:var(--soft);font-size:14px;margin:14px 0 4px}
+.ev{border-bottom:1px solid var(--rule);padding:16px 0}
+.ev h3{font-size:17px;margin:4px 0 4px;line-height:1.25}
+.ev .meta{color:var(--soft);font-size:13.5px;margin:0 0 6px}
+.ev p{margin:6px 0;font-size:14.5px}
+.ev blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--accent);font-style:italic;font-size:14.5px;background:var(--card)}
+.cite{font:12.5px/1.45 ui-monospace,Menlo,monospace;color:var(--soft);overflow-wrap:anywhere}
+.ev .acc{font-size:13.5px;font-weight:600}
+.lock{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--soft);color:var(--soft);border-radius:3px;padding:0 4px;margin-right:6px}
+.ev img{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:4px;margin-top:8px;border:1px solid var(--rule);background:var(--desk)}
+.story p{font:17px/1.65 Alegreya,Georgia,serif;margin:14px 0}
+.srcs{border-top:1px solid var(--rule);margin-top:22px;padding-top:12px}
+.srcs h3{font:700 12.5px/1.3 "Alegreya Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:0 0 6px}
+.srcs ol{margin:0;padding-left:1.4em;font-size:13.5px;color:var(--soft)}.srcs li{margin:3px 0}
+.srcs p{font-size:13.5px;color:var(--soft)}
+.evscrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .3s;z-index:49}
+.evscrim.open{opacity:1;pointer-events:auto}
+@media (min-width:1100px){
+ :root{--drawer-w:min(560px,42vw)}
+ .evscrim{display:none}
+ .evdrawer{box-shadow:-1px 0 0 var(--rule),-8px 0 24px rgb(0 0 0/.08)}
+ body.drawer-open #page{margin-right:var(--drawer-w)}
+ body.drawer-open .xwrap{grid-template-columns:minmax(0,1fr)}
+ body.drawer-open .xinfo{display:none}
+}
+@media(max-width:600px){.evhead h2{font-size:19px}.evdates{display:none}.evwho{font-size:12px}}
+@media (prefers-reduced-motion:reduce){.evdrawer,.evscrim,#page{transition:none}}
+</style>
+<footer class="band" style="padding-top:0">
+<p class="lede" style="font-size:14px;color:var(--soft)"><b>How sure we are:</b> <b>Proven</b> means an original record that was read says it. <b>Likely</b> means the records point that way, or an index says it. <b>Tradition</b> means a family story that no record confirms. <b>Weak</b> means only a compiled tree or a guess. Open any person's <b>Evidence</b> to see the records.</p>
+<p class="caption">Bakker Family Heritage. Only people who have died are shown. <span id="nrec"></span>Updated 24 Dec 2026.</p>
+</footer>
+</div>
+<div class="evscrim" id="evscrim"></div>
+<aside class="evdrawer" id="evdrawer" role="dialog" aria-modal="true" aria-labelledby="evtitle" aria-hidden="true" inert>
+ <div class="evhead">
+  <p class="evwho" id="evwho"></p>
+  <h2 id="evtitle">Evidence</h2>
+  <p class="evdates" id="evdates"></p>
+  <p class="evlinks" id="evlinks"></p>
+  <button class="evx" id="evx" type="button" aria-label="Close">×</button>
+  <div class="evtabs" role="tablist" aria-label="Story or evidence">
+   <button type="button" role="tab" id="tabst" aria-controls="evbody">Story</button>
+   <button type="button" role="tab" id="tabev" aria-controls="evbody">Evidence</button>
+  </div>
+ </div>
+ <div class="evbody" id="evbody" role="tabpanel"></div>
+</aside>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/family-chart@0.9.0/dist/family-chart.min.js"></script>
+<script>
+{
+// id, first, last, gender, dates, status, records[], parents[], spouses[]
+const people=[
+["bk-peter-henry-1901", "Peter Henry", "Bakker", "M", "b. 17 Feb 1901, Roseland, Chicago · d. 25 Jun 1992, Scottsdale AZ", "Chicago-born son of Dutch immigrants; Phoenix and Scottsdale", ["Born 17 Feb 1901, Roseland, Chicago, son of Henry Bakker and Clezinga Kortenhoeven, both born in the Netherlands (Cook County delayed birth certificate no. 41360, filed 9 Jul 1959; index, image unavailable): Likely", "Both parents born in Holland (1950 census): Proven", "In Phoenix, Arizona, 1950, maintenance man for a butane gas company: Proven", "Married Christine Groot, Lake County, Indiana, c. 1923: Weak", "Electrician; died 25 Jun 1992, Scottsdale, Arizona: Likely", "Buried Green Acres Cemetery, Scottsdale: Weak", "Son of Henry and Clasina Bakker, aged 9, born Illinois, in their Munster, Indiana household, 1910: Proven"], ["bk-henry-1872", "bk-klazina-kortenhoeven-1868"], ["bk-christine-groot-1902"]],
+["bk-christine-groot-1902", "Christine", "Groot", "F", "b. c.1902, Illinois · d. 1983, Maricopa Co. AZ", "Wife of Peter H. Bakker", ["In Phoenix 1950, aged 47, born Illinois (enumerated as Christene): Proven", "Died 1983, Maricopa County, Arizona: Weak"], [], ["bk-peter-henry-1901"]],
+["bk-henry-1872", "Henry (Hendrik)", "Bakker", "M", "b. 13 May 1872, Broek op Langedijk · d. 2 May 1954, Munster IN", "The immigrant: born at Broek op Langedijk, Noord-Holland", ["Born 13 May 1872, Broek op Langedijk, Noord-Holland, son of Pieter Bakker and Maartje Glas: Proven", "Identity of the US Henry with this Hendrik (1900 census gives birth May 1872; father Pieter in the same Chicago district): Likely", "Married Clazina Kortenhoeven 19 Apr 1900, Chicago; he 27, she 29 (Illinois, Cook County Marriages index; image not viewable): Likely", "Left Broek op Langedijk for America with his father, stepmother and brother Gerrit, 14 Sep 1888, aged 16: Proven", "Arrived in the USA with his family in 1888 (Dutch departure 14 Sep 1888); his own census answers drift (1900: 1887; 1910: 1884; 1930: 1890); naturalised by 1900 (census 'Na'): Likely", "Died 2 May 1954, Munster, Lake County, Indiana; death notice in the Hammond Times, 5 May 1954, naming his wife Klazina and children Peter, Henry Jr., Nick and Cornelia (NewspaperArchive index on FamilySearch): Likely", "Moved with his father to Zaandam 25 Jul 1885 and back to Broek op Langedijk 30 Sep 1885: Proven", "In Chicago (34th Ward, Roseland), June 1900, farm labourer, born May 1872 in the Netherlands, naturalised: Proven", "Truck farmer on Ridge Road, Munster, Indiana, 1910: Proven", "Owned his home in Munster, Indiana, 1930; farm labourer: Proven", "Buried Hope Cemetery, Highland, Indiana (Find a Grave; a family-uploaded headstone photo for Henry and Klazina is on FamilySearch): Weak", "Naturalized 16 Oct 1894, Circuit Court of Cook County, as Henry Bakker of Riverdale, Illinois, born Holland; the court record is marked 'Minor', the rule for men who arrived under 18, which fits his arrival at 16 in 1888; witness Gabrit Gruenewag of Riverdale (Soundex index card, image read; identification with this Henry: Likely): Proven", "Great-great-grandson of Dirk de Geus (c.1749–1818), broodbakker of Broek op Langedijk, through his mother Maartje Glas and her mother Neeltje de Geus: Proven"], ["bk-pieter-1848", "bk-maartje-glas-1849"], ["bk-klazina-kortenhoeven-1868"]],
+["bk-klazina-kortenhoeven-1868", "Klazina", "Kortenhoeven", "F", "b. 14 Aug 1868, Haarlemmermeer · d. 17 Jul 1960, Munster IN", "Born in the Haarlemmermeer polder; wife of Henry Bakker", ["Born 14 Aug 1868, Haarlemmermeer, Noord-Holland, as Klaasje Kortenoeven, daughter of Pieter Kortenoeven and Filipina Cornelia Kok: Likely", "Married Henry Bakker 19 Apr 1900, Chicago, giving her age as 29 (Illinois, Cook County Marriages index): Likely", "Died 17 Jul 1960, Munster, Indiana; buried Hope Cemetery, Highland: Weak", "Listed with her parents and siblings in the Haarlemmermeer population register 1880-1899: Likely", "Her parents stayed in the Netherlands; her father died in the Haarlemmermeer in 1896: Likely", "Arrived in the USA in 1898 (1900, 1910 and 1930 censuses agree): Proven", "In Chicago, June 1900, wife of Hendrik Bakker; census gives birth Aug 1870: Proven", "Mother of four children, all living, in 1910: Proven"], ["bk-pieter-kortenoeven-1829", "bk-filipina-kok-1840"], ["bk-henry-1872"]],
+["bk-pieter-1848", "Pieter (Peter)", "Bakker", "M", "b. 31 Dec 1848, Koedijk · d. 29 Nov 1925, Highland IN", "Born at Koedijk; followed to Chicago in the late 1880s", ["Born 31 Dec 1848, Koedijk, Noord-Holland, son of Hendrik Bakker and Guurtje Kaas: Proven", "Married Maartje Glas, 18 May 1871, Broek op Langedijk; then a labourer aged 22: Proven", "Farmer (landbouwer) at Broek op Langedijk, 1872: Proven", "Married (2) Maartje Kruijver of Zaandam, 22 Nov 1883, Broek op Langedijk: Likely", "Left Broek op Langedijk for America with his wife and three sons, 14 Sep 1888: Proven", "Died 29 Nov 1925, Highland, Lake County, Indiana; buried Hope Cemetery: Weak", "Farmer (landbouwer) at house no. 21, Broek op Langedijk, 1880-1885; at Zaandam Jul-Sep 1885: Proven", "Children with Maartje Glas: Hendrik 1872, Neeltje 1873, Neeltje 1875, Gerrit 1876, Gerrit 1878, Pieter 1882; three died young: Proven", "Arrived in the USA in 1888: he, his wife and son Pieter all give 1888 in the 1900 census: Proven", "In Chicago (34th Ward, Roseland), June 1900, car-shop labourer, naturalised; half-brother Jacob Schoon next door: Proven", "Married Maartje Glas at Broek op Langedijk 18 May 1871, arbeider, aged 22, born Koedijk, minor son of the late Hendrik Bakker and Guurtje Kaas; witnesses Abram Schoon (landbouwer, 58), Abram Schoon jr (visscher, 24), Jan de Geus (schipper, 24) and Krijn Schoon (visscher, 27): Proven", "Married Maartje Kruijver at Broek op Langedijk 22 Nov 1883, landbouwer, 34, widower of Maartje Glas; witnesses Gerrit Glas (landbouwer, 58, father-in-law), Abraham Schoon (landbouwer, 70, 'aangehuwd vader', i.e. stepfather), Pieter Kruijver (koopman, 33, of Zaandam, bride's brother) and Harmen van Dijk (kantoorbediende, 60, of Koog aan de Zaan, bride's brother-in-law): Proven", "No baker among the witnesses at either marriage: Proven"], ["bk-hendrik-1817", "bk-guurtje-kaas-1820"], ["bk-maartje-glas-1849", "bk-maartje-kruijver-1853"]],
+["bk-maartje-glas-1849", "Maartje", "Glas", "F", "b. 3 Jun 1849, Broek op Langedijk · d. 8 Jun 1882, Broek op Langedijk", "Mother of Henry; died at Broek op Langedijk", ["Born 3 Jun 1849, Broek op Langedijk, daughter of Gerrit Glas, farmer, and Neeltje de Geus: Proven", "Married Pieter Bakker 18 May 1871: Proven", "Died 8 Jun 1882, Broek op Langedijk, a month after her son Pieter's birth: Proven", "At her marriage, 18 May 1871, aged 21, minor daughter of Gerrit Glas, landbouwer, and of Neeltje de Geus, deceased: Proven", "Great-granddaughter of Dirk de Geus, broodbakker: Proven"], ["bk-gerrit-glas-1825", "bk-neeltje-degeus-1825"], ["bk-pieter-1848"]],
+["bk-maartje-kruijver-1853", "Maartje (Mary)", "Kruijver", "F", "b. 25 May 1853, Zaandam · d. 1933, Lake Co. IN", "Born at Zaandam; Pieter's second wife; emigrated with him", ["Born 25 May 1853, Zaandam, daughter of Jacob Janszoon Kruijver and Anna Faber: Proven", "Married Pieter Bakker 22 Nov 1883, Broek op Langedijk: Likely", "Died 1933, Lake County, Indiana: Weak", "Came to Broek op Langedijk from Zaandijk 26 Nov 1883: Proven", "Left Broek op Langedijk for America with her husband and stepsons, 14 Sep 1888: Proven", "In Chicago, June 1900, wife of Peter Bakker, born May 1853, arrived 1888, no children: Proven", "Daughter of Jacob Kruijver Janszoon and Anna Faber, both dead by 1883; living at Zaandijk at her marriage, 22 Nov 1883: Proven", "Her father Jacob Kruijver was a timmerman (carpenter) at his marriage in 1834 and a turftonder (peat porter) in 1862–1874; his father Jan Kruijver was an olieslager (oil miller) and Anna Faber's father Dirk Faber a schoenmaker: Likely", "Her brother Pieter Kruijver (houtzaagmolenaar 1874, koopman 1883, houtzager 1889, los werkman 1902) had a daughter Anna who married Gerhardus Veltman, broodbakker, at Zaandam 5 Mar 1902: Likely"], [], ["bk-pieter-1848"]],
+["bk-hendrik-1817", "Hendrik", "Bakker", "M", "b. 1 Jul 1817, Krommenie · d. 15 Aug 1849, Koedijk", "Day labourer at Koedijk, born at Krommenie", ["Born c. 1817, Krommenie, son of Pieter Bakker and Haasje Steen: Likely", "Married Guurtje Kaas 7 May 1848, Koedijk; a farmhand: Likely", "Day labourer at Koedijk, aged 31, Dec 1848: Proven", "Died 15 Aug 1849, Koedijk: Likely", "Born Krommenie 1 Jul 1817 at 11 pm, son of Pieter Barendsz Bakker and Haasje Steen (birth act, 2 Jul 1817): Proven", "Father Pieter was a postbode (postman) at his death in 1825; no baker found in the family: Proven"], ["bk-pieter-bakker-elder", "bk-haasje-steen"], ["bk-guurtje-kaas-1820"]],
+["bk-guurtje-kaas-1820", "Guurtje", "Kaas", "F", "b. c.1820, Broek op Langedijk · d. 1895", "Born at Broek op Langedijk; widowed in 1849", ["Born c. 1820/21, Broek op Langedijk, daughter of Klaas Kaas and Hendrikje Schoenmaker: Likely", "Married Hendrik Bakker 7 May 1848, Koedijk: Likely", "Married (2) Abram Schoon, 3 Nov 1853, Broek op Langedijk: Weak", "Remarried Abraham Schoon, landbouwer of Broek op Langedijk (he is called Pieter Bakker's 'aangehuwd vader' in 1883); date of that marriage not yet found: Proven", "Brother Jacob Kaas, landbouwer, son of Klaas Kaas and Hendrikje Schoenmaker, married Maria Dekker at Broek op Langedijk 16 Jun 1861: Likely", "Jacob's daughter Guurtje Kaas, 18, married Pieter Slotemaker, broodbakker of Heerhugowaard, son of Jan Slotemaker, broodbakker, at Oudkarspel 1 May 1884: Likely"], [], ["bk-hendrik-1817"]],
+["bk-henrietta-demots", "Henrietta Louise", "DeMots", "F", "b. 3 Nov 1927, Lebanon, Potter Co., SD · d. 1 Jan 2017, Centennial CO", "Farm daughter of Avon Springs township, Potter County", ["Daughter of John and Marie H. DeMots: 1930 census, Avon Springs twp, Potter Co., SD (\"Henrietta\", daughter, 2, born South Dakota): Proven", "Born 3 Nov 1927 at Lebanon, SD (her obituary): Likely", "Grew up on her father's farm in Avon Springs township, near Lebanon and Gettysburg (1930 census; sister Janet's obituary): Proven", "Graduated from Gettysburg High School (her obituary): Likely", "Worked at Shwayder Brothers in Denver, then as a bookkeeper at Korric's in Phoenix (her obituary): Likely", "Died 1 Jan 2017, Centennial, Colorado (her obituary, Olinger Chapel Hill): Likely"], ["bk-john-demots-1897", "bk-vree-marie"], []],
+["bk-john-demots-1897", "John (Johannes)", "DeMots", "M", "b. 2 Mar 1897, Sioux Center, Iowa · d. 23 Jun 1983, Denver CO", "Iowa-born son of a Gelderland immigrant; farmed in Potter County from 1926", ["Born in Iowa to parents both born in Holland: 1930 census (age 33, born Iowa, father and mother born Holland) and 1950 census (age 53, born Iowa): Proven", "Born 2 Mar 1897, Iowa, son of John Demots and Annie Vande Busch (Iowa County Births index, register p. 102; image unavailable): Likely", "Born at Sioux Center, Sioux Co., Iowa, according to his obituary (Aberdeen Daily News, 27 Jun 1983, index); his parents had married in Wright Co. in 1895 and were back there by 1900, and his uncle Gerrit farmed in Sioux Co.: Likely", "Son of John (Jan) DeMots and his first wife, born in Michigan: 1910 census, Battle Plain twp, Rock Co., MN (\"John\", son, 13, born Iowa; father born Holland, mother born Michigan): Proven", "Married Marie Henriette Vree, 12 Jan 1922, Nobles Co., MN (Minnesota marriage index): Likely", "Moved the family by train from Edgerton MN to Lebanon SD in 1926 and bought land to farm in Potter County (daughter Janet's obituary): Likely", "Owned his farm in Avon Springs twp, Potter Co., general farming, 1930 (1930 census, owner, 'Farmer, general farm'): Proven", "Seriously injured in the car accident that killed his wife Marie (Janet's obituary): Likely", "Still farming in section 17, Avon Springs twp, in April 1950, remarried (1950 census, ED 54-7, sheet 3): Proven", "Buried Gettysburg Cemetery, Potter Co., SD (Find a Grave, stone photo): Proven", "Died 23 Jun 1983, Denver, Colorado; buried Gettysburg, SD (obituary, Aberdeen Daily News, 27 Jun 1983, index): Likely", "Listed as John, son, born Mar 1897, Iowa, in his parents' household, Norway twp, Wright Co., Iowa, 1900 (1900 census): Proven", "Single, 22, born Iowa, a labourer on his widowed father's farm, Battle Plain twp, Rock Co., MN, Jan 1920 (1920 census): Proven", "Owned his farm (valued $2,000) in Avon Springs twp (T117 R74), Potter Co., SD, April 1940, in the same house as in 1935, with wife Marie and their children; 8th grade schooling, working 60 hours a week (1940 census, ED 54-6): Proven", "Family's move from Minnesota to South Dakota fell between about 1926 and 1928: the daughters born about 1926 or earlier were born in Minnesota, Henriette about 1928 in South Dakota (1940 census): Proven", "Farmer owning his farm in Avon Springs twp, Potter Co., 1945; born Iowa, both parents born Holland, ancestry Dutch, 7th-grade schooling, served in World War I, church Church of God (South Dakota state census card, 1945, image read): Proven", "Year of marriage: his own 1935 census card says 1922 (wife's maiden name Vree) and Marie's 1935 card reads 1922 or 1923; the 1945 cards of both say 1919, which the 1920 census contradicts (he single in Rock Co., MN; she with her parents in Chicago). The Minnesota index date of 12 Jan 1922 stands: Likely", "Farmer owning his farm in Avon Springs twp, Potter Co., 1935, aged 38, 9 years in South Dakota; born Iowa, father born Netherlands, mother born Michigan; 8th-grade schooling; World War I service with a Minnesota unit (card reads 'Company 9, Regiment 338'); church Dutch Reformed (South Dakota state census card, 1935, image read): Proven"], ["bk-jan-demots-1865", "bk-anna-vandenbosch"], ["bk-vree-marie"]],
+["bk-vree-marie", "Marie Henriette (Maria Hendrika)", "Vree", "F", "b. 27 Feb 1902, Amsterdam · d. 1947, Edmunds Co., SD", "Born in Amsterdam, crossed to Chicago at three, killed in a road accident on the Potter County farm", ["Born 27 Feb 1902, Amsterdam, as Maria Hendrika Vree: Proven", "Moved with her family from Amsterdam to Rotterdam, Dec 1903: Proven", "Arrived at New York on the Holland America Line Noordam, 23 May 1905, aged 3, listed as 'Hendrika', with her mother and seven brothers and sisters; last residence Amsterdam, bound for her father in Chicago (ship's manifest, list 33, line 8): Proven", "Her line on the 1905 manifest carries a later immigration-service annotation dated 5/16/41, the kind added when an arrival was verified, usually for a citizenship paper: Likely", "Married Johannes (John) DeMots, 12 Jan 1922, Nobles County, Minnesota, aged 19: Likely", "Moved from Edgerton, Minnesota, to a farm near Lebanon, Potter County, South Dakota, 1926: Likely", "Naturalized; mother tongue Dutch (1930 census, age 28, immigrated 1905): Proven", "Wife of John DeMots, 38, born in the Netherlands, 8th grade schooling, same house as in 1935, Avon Springs twp, Potter Co., SD, 1940 (1940 census, ED 54-6): Proven", "Died 1947 in Edmunds County, South Dakota, next to Potter County (South Dakota state death index, as 'Marie H Demotts'; certificate not read): Likely", "Killed in a car accident in which her husband was seriously injured (a daughter's obituary, which places it in 1948, a year later than the stone and the death index): Likely", "Day of death 17 Mar 1947 given only by Find a Grave and a FamilySearch tree: Weak", "Gravestone reads 'Wife of John DeMots / Marie H. Vree / 1902-1947', Gettysburg Cemetery: Proven", "Living with her parents and brothers and sisters in Chicago, Ward 9, January 1920, aged 17 (1920 census index): Likely", "Housewife in Avon Springs twp, Potter Co., 1945, aged 43; born Holland, ancestry Dutch, 8th-grade schooling, naturalized, 40 years in the US, church Church of God (South Dakota state census card, 1945, image read): Proven", "Housewife in Avon Springs twp (post office Lebanon), Potter Co., 1935, aged 33, 9 years in South Dakota; born Holland, both parents born Holland; church Dutch Reformed (South Dakota state census card, 1935, image read): Proven", "No 1947 South Dakota death certificate is indexed on FamilySearch; the death index entry and the stone remain the sources: Likely"], ["bk-vree-hein", "bk-vandenberg-gerharda"], ["bk-john-demots-1897"]],
+["bk-jan-demots-1865", "Jan (John)", "de Mots", "M", "b. 24 Sep 1865, Veldwijk, Ermelo, Gelderland · d. 27 Jul 1953, Edgerton, Pipestone Co., Minnesota", "The immigrant: an orphan from the Veluwe who came to America in 1882", ["Jan de Mots born 24 Sep 1865 at Veldwijk, Ermelo, son of Hendrik de Mots, farmer, 32, and Elisabeth Doppenberg, 33 (Ermelo birth register 1865, act 111, Gelders Archief index): Likely", "Identified with John DeMots of Iowa and Minnesota: his 1903 Iowa marriage record names his parents as Hendrik De Mots and Elizabet Doppenberg and gives his age as 38, born Holland, which matches the Ermelo birth; the same birth date appears on his US memorial, and the 1910 census gives age 44, born Holland: Likely", "Lost his mother in 1872 and his father in 1878, at 6 and 12 (Ermelo death registers, Gelders Archief index): Likely", "Came to the United States in 1882 or 1883 and was naturalized: the 1900 census gives 1883 (17 years in the US), the 1910 and 1920 censuses give 1882; his brother Gerrit's 1900 entry also gives 1883: Proven", "Married Anna (Annie) Van den Bosch in 1895, Wright Co., Iowa (Iowa County Marriages index, marriage notice); the 1900 census has them married five years (Proven): Likely", "Farmer at Battle Plain twp, Rock Co., MN, 1910, with his second wife Hattie and the children of his first marriage (1910 census): Proven", "Buried Leota Cemetery, Nobles Co., MN; stone reads 'John DeMots 1865-1953' (Find a Grave photo): Proven", "Died 27 Jul 1953 at Edgerton, Pipestone Co., MN, aged 87, father named as Henry De Mots, certificate 012963 (Minnesota Deaths index on FamilySearch; MNHS death certificate index agrees); this replaces 24 Apr (Find a Grave) and 30 Jul (FamilySearch tree): Likely", "Renting a farm in Norway twp, Wright Co., Iowa, June 1900, with wife Annie and children Lizzie, John, Lyda and Henrietta, all born in Iowa; Dutch and Frisian neighbours and a Dutch-born preacher next door (1900 census): Proven", "Probably crossed in 1883 with his older brother Gerrit, newly married; Gerrit's first sons were born in Dakota Territory from Dec 1883 (1900 census, Sioux Co., Iowa): Likely", "Married second, 12 May 1903 at Sioux Center, Sioux Co., Iowa, Mrs. Heintje (Hattie) Hendriks, 33, born at Alto, Wisconsin, daughter of Hendrik Jan Schut and Aaltje Van den Berg; he 38, born Holland (Iowa County Marriages and Iowa Marriages indexes; image unavailable); she died in Rock Co., MN, Dec 1918: Likely", "Widowed farmer owning his farm free of debt, Battle Plain twp, Rock Co., MN, Jan 1920, with his children John, Hattie, Andrew and the five surviving children of his second marriage; immigrated 1882, naturalized (1920 census): Proven", "His daughter Lyda and her husband Joost Mesman farmed on the next place (1920 census, dwelling 7): Proven", "Married third Nannetje (Nan) Van Stryland, who died in Pipestone Co. in 1947 (Find a Grave; MNHS death index): Likely"], ["bk-hendrik-demots-1833", "bk-elisabeth-doppenberg"], ["bk-anna-vandenbosch", "bk-hattie-schut", "bk-nannetje-vanstryland"]],
+["bk-anna-vandenbosch", "Anna (Annie)", "Van den Bosch", "F", "b. 29 Jan 1873, Holland twp, Ottawa Co., Michigan · d. 16 Nov 1901, Wright Co., Iowa", "Michigan-born daughter of Dutch settlers; mother of John DeMots", ["Mother of John DeMots (b. 1897), born in Michigan: 1910 census gives the children's mother's birthplace as Michigan: Proven", "Born 29 Jan 1873, Holland township, Ottawa Co., Michigan, daughter of John and Lyda Van den Bosch (Ottawa County return of births, 1873, entry 147, image read): Proven", "Died 16 Nov 1901; buried Wright Christian Reformed Church Cemetery, Wright Co., Iowa; stone reads 'Annie wife of John DeMots born Jan. 29 1873 died Nov. 16 1901' (Find a Grave 106456944, stone photo): Proven", "Wife of John DeMots, 27, born in Michigan to Dutch-born parents, married five years, mother of four children all living, Norway twp, Wright Co., Iowa, June 1900 (1900 census): Proven", "Died a few months after the birth of her fifth child, Andrew (1901-1987) (Find a Grave family links): Weak", "Death of Annie De Mots, 28, recorded 16 Nov 1901 in the Wright County return of deaths, Norway twp (Iowa Death Records 1888-1904 index; register image located, row not legible at screen size): Likely", "Aged 7, daughter of Johannes and Lyda Vandenbosch, both born in the Netherlands, in a household of nine children, Zeeland, Ottawa Co., Michigan, 1880 (1880 census index): Likely"], [], ["bk-jan-demots-1865"]],
+["bk-hendrik-demots-1833", "Hendrik", "de Mots", "M", "b. 18 Jan 1833, Ermelo · d. 5 Feb 1878, Veldwijk, Ermelo", "Veluwe farmer", ["Farm hand (boerenknecht), 24, born Ermelo, married Elisabeth Doppenberg at Putten, 15 Jan 1858; son of Hendrik de Mots and Jannetje van Wilgenburg (Putten marriage register 1858, act 1, Gelders Archief index): Likely", "Farmer (landbouwer) at the birth of his son Jan, 1865 (Ermelo birth act 111): Likely", "Died at Veldwijk, Ermelo, 5 Feb 1878, aged 45, born 18 Jan 1833 (Ermelo death register 1878, act 14): Likely"], ["bk-hendrik-demots-elder", "bk-jannetje-vanwilgenburg"], ["bk-elisabeth-doppenberg"]],
+["bk-elisabeth-doppenberg", "Elisabeth", "Doppenberg", "F", "b. 8 Jan 1832, Putten, Gelderland · d. 23 Sep 1872, Veldwijk, Ermelo", "Farmer's daughter from Putten", ["Born at Putten, daughter of Gerrit Doppenberg, farmer; married Hendrik de Mots at Putten, 15 Jan 1858, aged 25 (Putten marriage act 1858/1): Likely", "Died at Veldwijk, Ermelo, 23 Sep 1872, aged 40, born 8 Jan 1832 at Putten (Ermelo death register 1872, act 65): Likely", "Her mother is Geertje Hendriksen in the marriage record and Geertje van Reems in the death record, probably the same woman: Weak"], ["bk-gerrit-doppenberg"], ["bk-hendrik-demots-1833"]],
+["bk-hendrik-demots-elder", "Hendrik", "de Mots", "M", "fl. 1830s, Ermelo", "Grandfather of the immigrant", ["Father of Hendrik de Mots (b. 1833), with Jannetje van Wilgenburg (Putten marriage 1858; Ermelo death 1878): Likely"], [], ["bk-jannetje-vanwilgenburg"]],
+["bk-jannetje-vanwilgenburg", "Jannetje", "van Wilgenburg", "F", "fl. 1830s, Ermelo", "Grandmother of the immigrant", ["Mother of Hendrik de Mots (b. 1833) (Putten marriage 1858; Ermelo death 1878): Likely"], [], ["bk-hendrik-demots-elder"]],
+["bk-gerrit-doppenberg", "Gerrit", "Doppenberg", "M", "fl. 1830s, Putten", "Farmer at Putten", ["Farmer (landbouwer), father of Elisabeth Doppenberg (Putten marriage 1858; Ermelo death 1872): Likely"], [], []],
+["bk-annie-demots", "Ann (Annie)", "DeMots", "F", "b. 28 Dec 1922, Minnesota · d. 2008", "Eldest daughter; later Mrs. Camping", ["Daughter of John and Marie DeMots, 7, born Minnesota (1930 census): Proven", "Married name Camping; died before June 2020 (sister Janet's obituary): Likely", "Born 28 Dec 1922; died 2008 (FamilySearch tree): Weak"], ["bk-john-demots-1897", "bk-vree-marie"], []],
+["bk-louise-demots", "Louise Henrietta", "DeMots", "F", "b. 4 Mar 1924, Minnesota · d. 14 Nov 2014", "Later Mrs. Skinner", ["Daughter 'Louise H.', 6, born Minnesota (1930 census): Proven", "Married name Skinner; died before June 2020 (sister Janet's obituary): Likely", "Born 4 Mar 1924; died 14 Nov 2014 (FamilySearch tree): Weak"], ["bk-john-demots-1897", "bk-vree-marie"], []],
+["bk-janet-demots", "Janet (Jeanette) Marie", "DeMots", "F", "b. 22 Nov 1925, Edgerton MN · d. 2 Jun 2020, Sioux Falls SD", "Teacher, wartime aircraft worker, Sioux Falls landlord; Mrs. Harry Mehlhaff", ["Daughter 'Jeanette M.', 4, born Minnesota (1930 census): Proven", "Born Edgerton MN 22 Nov 1925; came to the Lebanon farm at six months; Gettysburg High School 1942; taught in a one-room school; worked at Douglas Aircraft in WWII; married Harry Mehlhaff at Gettysburg 18 Jun 1948; died Sioux Falls 2 Jun 2020 (her obituary, Argus Leader): Likely", "Her obituary says her mother died three months before her June 1948 wedding; the gravestone and the state death index both put the death in 1947, about fifteen months before: Likely"], ["bk-john-demots-1897", "bk-vree-marie"], []],
+["bk-vree-hein", "Hein Willems (Henry)", "Vree", "M", "b. 30 Mar 1866, Amsterdam · d. 4 Nov 1942, Chicago", "Amsterdam coal dealer who became a Chicago teamster", ["Born 30 Mar 1866, Amsterdam: Proven", "Married Gerharda Louisa van den Berg, Amsterdam, 28 Apr 1887; he a merchant (koopman), aged 21: Proven", "Coal merchant, Gereformeerd, moved Amsterdam to Rotterdam 9 Dec 1903: Proven", "Left Rotterdam for Chicago 1 Aug 1904: Proven", "Teamster in Roseland (Chicago South End); member First Christian Reformed Church: Likely", "Died 4 Nov 1942 at 38 W. 104th St., Chicago; buried Oak Hill Cemetery, Blue Island: Likely", "Living at 174 Hastings Street, Chicago, in May 1905, when he paid his wife's and children's passage (their New York arrival manifest, 23 May 1905): Proven", "Head of household in Chicago, 1910, aged 44, immigrated 1904, with his wife Gerharda and nine children, the youngest, Evert, born in Illinois about 1908 (1910 census index): Likely", "His Cook County death record names his parents as William Vree and Clausina Klaasen and his occupation as teamster (Cook County Deaths index): Likely"], ["bk-vree-willem", "bk-clases-klaasje"], ["bk-vandenberg-gerharda"]],
+["bk-vandenberg-gerharda", "Gerharda Louisa", "van den Berg", "F", "b. 25 Mar 1863, Amsterdam · d. 1 Feb 1925, Nobles Co. MN", "Brought eight children from Rotterdam to America in 1905", ["Born 25 Mar 1863, Amsterdam: Proven", "Married Hein Vree, Amsterdam, 28 Apr 1887: Proven", "Naturalised in Nobles County, Minnesota: Weak", "Died 1 Feb 1925; buried Leota Cemetery, Nobles County, Minnesota: Likely", "Arrived at New York on the Noordam, 23 May 1905, aged 42, married, Dutch, last residence Amsterdam, with eight children (Willem 17, clerk; Gerharda 12; Pieter 11; Gerhard 9; Abraham 7; Hein 5; Hendrika 3; Gerharda 1 1/2); ticket paid by her husband; joining husband H. Vree, 174 Hastings Street, Chicago (ship's manifest, list 33, lines 1-9): Proven", "Living in Chicago, Ward 9, with her husband Henry in January 1920, recorded as 'Louise', 56, immigrated 1905, with children Henry, Marie, Dena and Edward (1920 census index on FamilySearch): Likely"], ["bk-vandenberg-evert", "bk-vanderrijst-gerharda"], ["bk-vree-hein"]],
+["bk-vree-willem", "Willem", "Vree", "M", "", "Amsterdam shopkeeper", ["Shopkeeper (winkelier), living in Amsterdam, 1887: Proven"], [], ["bk-clases-klaasje"]],
+["bk-clases-klaasje", "Klaasje", "Clases", "F", "", "", ["Living in Amsterdam, 1887: Proven"], [], ["bk-vree-willem"]],
+["bk-vandenberg-evert", "Evert", "van den Berg", "M", "", "Amsterdam bricklayer", ["Bricklayer (metselaar), Amsterdam, 1887: Proven"], [], ["bk-vanderrijst-gerharda"]],
+["bk-vanderrijst-gerharda", "Gerharda Louiza", "van der Rijst", "F", "", "", ["Named as mother of the bride, Amsterdam, 1887: Proven"], [], ["bk-vandenberg-evert"]],
+["bk-neeltje-bakker-1873", "Neeltje", "Bakker", "F", "b. 20 Apr 1873, Broek op Langedijk · d. 23 Nov 1873, Broek op Langedijk", "Henry's sister, died in infancy", ["Born 20 Apr 1873, Broek op Langedijk, daughter of Pieter Bakker and Maartje Glas: Proven", "Died 23 Nov 1873, Broek op Langedijk, aged seven months: Likely"], ["bk-pieter-1848", "bk-maartje-glas-1849"], []],
+["bk-neeltje-bakker-1875", "Neeltje", "Bakker", "F", "b. 14 Jan 1875, Broek op Langedijk · d. 19 Oct 1880, Broek op Langedijk", "Henry's sister, died aged five", ["Born 14 Jan 1875, Broek op Langedijk, daughter of Pieter Bakker and Maartje Glas: Proven", "Died 19 Oct 1880, Broek op Langedijk, aged five: Proven"], ["bk-pieter-1848", "bk-maartje-glas-1849"], []],
+["bk-gerrit-bakker-1876", "Gerrit", "Bakker", "M", "b. 4 Apr 1876, Broek op Langedijk · d. 3 Apr 1877, Broek op Langedijk", "Henry's brother, died aged one", ["Born 4 Apr 1876, Broek op Langedijk, son of Pieter Bakker and Maartje Glas: Proven", "Died 3 Apr 1877, Broek op Langedijk, aged one: Likely"], ["bk-pieter-1848", "bk-maartje-glas-1849"], []],
+["bk-gerrit-bakker-1878", "Gerrit", "Bakker", "M", "b. 13 Apr 1878, Broek op Langedijk", "Henry's brother; emigrated with him in 1888", ["Born 13 Apr 1878, Broek op Langedijk, son of Pieter Bakker and Maartje Glas: Proven", "Left Broek op Langedijk for America with his father, stepmother and brother Hendrik, 14 Sep 1888: Proven"], ["bk-pieter-1848", "bk-maartje-glas-1849"], []],
+["bk-pieter-bakker-1882", "Pieter", "Bakker", "M", "b. 7 May 1882, Broek op Langedijk", "Henry's youngest brother; raised by his Glas grandparents, emigrated 1888", ["Born 7 May 1882, Broek op Langedijk, son of Pieter Bakker and Maartje Glas: Proven", "Lived as grandson in the household of Gerrit Glas after his mother's death: Proven", "Left Broek op Langedijk for North America, 14 Sep 1888: Proven"], ["bk-pieter-1848", "bk-maartje-glas-1849"], []],
+["bk-gerrit-glas-1825", "Gerrit", "Glas", "M", "b. Feb 1825, Broek op Langedijk · d. 25 Aug 1885, Broek op Langedijk", "Market-garden farmer; Henry's maternal grandfather", ["Born Feb 1825, Broek op Langedijk, son of Jacob Glas and Bregje Balder: Likely", "Married Neeltje de Geus 19 Dec 1847, Broek op Langedijk: Likely", "Farmer (landbouwer) at Broek op Langedijk: Proven", "Married (2) Aagje Noordwest of Noord-Scharwoude: Proven", "Took in his grandson Pieter Bakker after 1882: Proven", "Died 25 Aug 1885, Broek op Langedijk: Proven", "At his marriage, 19 Dec 1847, landbouwer, aged 22, minor son of Jacob Glas, landbouwer, and Bregje Balder; witness Aarjen Cornelisz Balder, landbouwer, 49, his uncle (oom): Proven", "Landbouwer, 58, witness at his son-in-law Pieter Bakker's second marriage, 22 Nov 1883: Proven"], [], ["bk-neeltje-degeus-1825"]],
+["bk-neeltje-degeus-1825", "Neeltje", "de Geus", "F", "b. 7 Oct 1825, Broek op Langedijk · d. 9 Oct 1864, Broek op Langedijk", "Henry's maternal grandmother", ["Born c. Oct 1825, Broek op Langedijk, daughter of Jan de Geus and Maartje Bak: Likely", "Married Gerrit Glas 19 Dec 1847: Likely", "Died 9 Oct 1864, Broek op Langedijk, aged 40: Likely", "Born Broek op Langedijk 7 Oct 1825, 6 am, daughter of Jan de Geus, landbouwer, and Maartje Bak; registered 8 Oct (act 16): Proven", "At her marriage to Gerrit Glas, 19 Dec 1847, minor daughter of the late Jan de Geus and of Maartje Bak; her brothers Dirk de Geus (landbouwer, 35, of Zuid-Scharwoude) and Jan de Geus (schipper, 29, of Broek) were witnesses: Proven", "Granddaughter of Dirk de Geus, broodbakker of Broek op Langedijk: Proven"], ["bk-jan-degeus-1791", "bk-maartje-bak-1790"], ["bk-gerrit-glas-1825"]],
+["bk-pieter-kortenoeven-1829", "Pieter", "Kortenoeven", "M", "b. 18 Mar 1829, Lexmond · d. 25 Jan 1896, Haarlemmermeer", "Labourer from Lexmond who settled in the new Haarlemmermeer polder; Klazina's father", ["Born 18 or 19 Mar 1829, Lexmond, Zuid-Holland, son of Nicolaas (Klaas) Kortenoeven and Geertrui de Groot: Likely", "Labourer (arbeider) in the Haarlemmermeer by 1855: Likely", "Married Filipina Cornelia Kok 17 Sep 1863, Haarlemmermeer: Likely", "Died 25 Jan 1896, Haarlemmermeer, aged 66: Likely"], [], ["bk-filipina-kok-1840"]],
+["bk-filipina-kok-1840", "Filipina Cornelia", "Kok", "F", "b. 2 Nov 1840, Hardinxveld", "Klazina's mother; stayed in the Netherlands", ["Born 2 Nov 1840, Hardinxveld, Zuid-Holland, daughter of Dirk Kok and Maria Conjong: Likely", "Married Pieter Kortenoeven 17 Sep 1863, Haarlemmermeer: Likely", "Mother of at least twelve children in the Haarlemmermeer, 1863-1882: Likely"], [], ["bk-pieter-kortenoeven-1829"]],
+["bk-gerrit-demots-1863", "Gerrit", "de Mots", "M", "b. Nov 1862 or 1863, Ermelo, Gelderland", "Jan's older brother; crossed to America in 1883", ["Son of Hendrik de Mots and Elisabeth Doppenberg, born at Ermelo; married Evertje Schuurkamp at Harderwijk, 2 Mar 1883, aged 19, farmer (Harderwijk marriage register, Gelders Archief index via Open Archives): Likely", "Came to the United States in 1883 and was naturalized; first three sons born in Dakota Territory (1883-1888), later children in Iowa from about 1892 (1900 census): Proven", "Farm implement dealer, owning his home, West Branch twp, Sioux Co., Iowa, 1900, with wife Evertje and six children (1900 census): Proven"], ["bk-hendrik-demots-1833", "bk-elisabeth-doppenberg"], []],
+["bk-hattie-schut", "Hendrika (Heintje, Hattie)", "Schut", "F", "b. about 1870, Alto, Wisconsin · d. 22 Dec 1918, Rock Co., Minnesota", "Jan's second wife; died in the 1918 influenza winter", ["Married Jan (John) DeMots, 12 May 1903, Sioux Center, Iowa, as Mrs. Heintje Hendriks, a widow, aged 33, born at Alto, Wisconsin, daughter of Hendrik Jan Schut and Aaltje Van den Berg (Iowa County Marriages index): Likely", "Wife of John DeMots in the 1910 census at Battle Plain twp, Rock Co., MN, married six years: Proven", "Death of Hattie Demots indexed 22 Dec 1918, Rock Co., MN, certificate 1918-MN-015976; a Johanna De Mots died in the same county on 30 Nov 1918 (Minnesota death certificate index, MNHS): Likely", "Jan was a widower in January 1920 (1920 census, 'Wd'): Proven"], [], ["bk-jan-demots-1865"]],
+["bk-nannetje-vanstryland", "Nannetje (Nan)", "Van Stryland", "F", "b. 1883 · d. 23 Dec 1947, Pipestone Co., Minnesota", "Jan's third wife", ["Third wife of John DeMots, 1883-1947 (Find a Grave family links): Weak", "Death of Nan De Mots indexed 23 Dec 1947, Pipestone Co., MN, certificate 1947-MN-012740 (Minnesota death certificate index, MNHS): Likely"], [], ["bk-jan-demots-1865"]],
+["bk-pieter-bakker-elder", "Pieter", "Bakker", "M", "b. 23 Feb 1789, Krommenie · d. 21 Mar 1825, Krommenie", "Krommenie postbode (postman); father of Hendrik. No baker in the records.", ["Called Pieter Barendsz Bakker in 1817 birth act of son Hendrik: Proven", "Death act 1825: aged 36, postbode, born Krommenie 23 Feb 1789, son of Barend Bakker and Anna van der Poel: Proven", "Occupation in the 1817 birth act begins 'Brieven…', most likely brievenbesteller (letter carrier), which fits his trade of postbode at death; the 1820 act is unclear; neither says bakker (reading of the word: Weak; not bakker: Proven): Weak", "Wife Haasje Steen named in 1817 and 1820 birth acts: Proven", "Baptised Krommenie Hervormd 25 Feb 1789 (born 23 Feb), 'Pieter Zoon Van Barent Pietz Backer & Anna Van der Poel': Proven", "Already husband of Haasje Steen on 24 Aug 1811, living in his late mother's house at Krommenie (notarial inventory of Anna Maria van der Poel): Proven", "Marriage record not found: not in the Krommenie gerecht registers 1807 to Dec 1810, the Krommenie Mennonite register 1809-1813, the Krommenie civil marriages 1812, or the Uitgeest/Marken-Binnen marriage notices 1808 to Jun 1811; most likely married Jan-Aug 1811, when the Krommenie register is missing from FamilySearch and Open Archives: Likely", "Swore with Haasje Steen to the 1811 inventory of his mother's estate, in which three of his siblings were minors under the Krommenie Weeshuis: Proven"], ["bk-barend-bakker-elder", "bk-anna-vanderpoel"], ["bk-haasje-steen"]],
+["bk-haasje-steen", "Haasje", "Steen", "F", "b. c.1786, Marken-Binnen or De Woude · d. 11 Apr 1858, Krommenie", "Spinner; wife then widow of Pieter Bakker; mother of Hendrik.", ["Mother of Hendrik, named as Pieter's huisvrouw in his 1817 birth act: Proven", "Daughter of Wijbet (Wijbrand) Steen and Maartje Visser (Wisser), per 1858 death index: Likely", "Died Krommenie 11 Apr 1858 aged 71, partner Pieter Bakker: Likely", "Born Marken-Binnen (1829 register) or De Woude 1785 (later register): Likely", "Spinster (spinner) in 1848 marriage of son Hendrik: Likely", "Not the Haasje Steen (daughter of Jan Steen and Aaltje Molenaar) who married Cornelis Zwart in 1815: Likely", "Wife of Pieter Barendsz Bakker by 24 Aug 1811 ('deszelfs Huisvrouw Haasje Steen', notarial inventory, Krommenie): Proven", "Not baptised in the Krommenie Hervormd church 1786 to Sep 1787, nor in the Uitgeest Hervormd church May 1785 to Dec 1787; probably Mennonite or baptised in Marken-Binnen/De Woude: Likely", "A Klaas Steen, bachelor, married Aagje Ariens Femme of Marken-Binnen at Uitgeest, Jan 1810, and a Maartje Visser, spinster of Marken-Binnen, was registered to marry Arie Salomonsz Stam of Akersloot, banns Oct-Nov 1810 (wedding to be at Akersloot): possible kin, unproven: Weak"], [], ["bk-pieter-bakker-elder"]],
+["bk-barend-bakker-elder", "Barend Pietersz", "Bakker", "M", "d. before Aug 1811, Krommenie", "Father of Pieter Bakker; identity with Barend b. 1757 (son of Cornelis Barendsz Bakker) unproven.", ["Named father of Pieter in Pieter's 1825 death act: Proven", "Father of Hendrik (b. c.1791, m. 1815 Trijntje Visser) and Jacobus (b. c.1796, m. 1815 Maartje Zaal): Likely", "Death year 1806 comes from a compiled FamilySearch tree; no death record read: Weak", "Called Barend Pietersz Bakker, already dead in Aug 1811 when his widow Anna Maria van der Poel died (notarial sale, Assendelft 1811). This points to the FamilySearch tree's Barend Pietersz (d. 1806), not the Barend born 1757 who died in 1829: Likely", "Patronymic Pietersz: 'Barent Pietz Backer' at son Pieter's 1789 baptism and 'Barend Peetersz Bakker' in the 1811 inventory: Proven", "Died before Aug 1811: his wife Anna Maria van der Poel was his widow at her death in Aug 1811: Proven", "Therefore not the Barend Bakker who died at Krommenie in 1829 aged 72, son of Cornelis Barendsz Bakker; that link should be dropped: Proven"], [], ["bk-anna-vanderpoel"]],
+["bk-anna-vanderpoel", "Anna Maria", "van der Poel", "F", "d. Aug 1811, Krommenie", "Mother of Pieter Bakker.", ["Named mother of Pieter in his 1825 death act: Proven", "Mother of Hendrik and Jacobus Bakker per 1815 marriage indexes: Likely", "Died intestate at Krommenie 10 Aug 1811, widow of Barend Pietersz Bakker; her minor children Hendrik, Grietje, Jacobus, Geertruide and Dirk Bakker were under guardianship of the Krommenie orphanage regents (FamilySearch full-text transcript of a sale contract, notary Willem Smit, Assendelft, 1811): Likely", "Called Anna Maria van der Poel, widow of Barend Peetersz Bakker; died at Krommenie in Aug 1811 (day lost in the binding): Proven", "Left three minor children, represented by the Weesvaders of the Krommenie Weeshuis, Pieter Bering and Johannis Lubach; her estate was inventoried 24 Aug 1811 by notary Jacobus Alberti: Proven"], [], ["bk-barend-bakker-elder"]],
+["bk-barend-bakker-1813", "Barend", "Bakker", "M", "b. 11 Apr 1813, Krommenie · d. 20 Nov 1872, Krommenie", "Eldest son of Pieter and Haasje.", ["Son of Pieter Bakker and Haasje Steen, d. 1872 aged 59 (death index): Likely"], ["bk-pieter-bakker-elder", "bk-haasje-steen"], []],
+["bk-wijbrand-bakker-1814", "Wijbrand", "Bakker", "M", "b. 3 Sep 1814, Krommenie · d. 20 May 1888, Krommenie", "Son of Pieter and Haasje.", ["Son of Pieter Bakker and Haasje Steen, d. 1888 aged 73 (death index): Likely"], ["bk-pieter-bakker-elder", "bk-haasje-steen"], []],
+["bk-anna-bakker-1815", "Anna", "Bakker", "F", "b. Nov 1815, Krommenie · d. 2 Dec 1815, Krommenie", "Infant daughter of Pieter and Haasje.", ["Daughter of Pieter Bakker and Haasje Steen, d. aged 3 weeks (death index): Likely"], ["bk-pieter-bakker-elder", "bk-haasje-steen"], []],
+["bk-dirk-bakker-1820", "Dirk", "Bakker", "M", "b. 18 Feb 1820, Krommenie · d. 6 Nov 1868, Krommenie", "Labourer; son of Pieter and Haasje.", ["Birth act: son of Pieter Bakker and Haasje Steen; witness Jacobus Bakker: Proven", "Arbeider, married Guurtje Waagmeester 25 Jun 1843 Krommenie: Likely"], ["bk-pieter-bakker-elder", "bk-haasje-steen"], []],
+["bk-cornelis-bakker-1821", "Cornelis", "Bakker", "M", "b. 6 Dec 1821, Krommenie · d. 14 Sep 1849, Krommenie", "Son of Pieter and Haasje.", ["Son of Pieter Bakker and Haasje Steen, d. 1849 aged 27 (death index): Likely"], ["bk-pieter-bakker-elder", "bk-haasje-steen"], []],
+["bk-dirk-degeus-1749", "Dirk", "de Geus", "M", "b. c.1749 · d. 11 Nov 1818, Broek op Langedijk", "Bread baker (broodbakker) of Broek op Langedijk; Henry Bakker's great-great-grandfather through his mother Maartje Glas", ["Broodbakker (bread baker) at Broek op Langedijk in May 1811, named so in his son Jan's marriage act: Proven", "Called broodbakker again at the marriages of his children Hillegond (1813), Jacob (1814) and Cornelis (1815): Likely", "Married Guurtje (Dirks) Sijpheer; children baptised in the Mennonite (Doopsgezinde) congregation of Broek op Langedijk, e.g. Hillegond 14 Oct 1792 and Klaas 24 Jun 1798: Likely", "Died at Broek op Langedijk 11 Nov 1818, aged 69, son of Jacob de Geus and Hillegond Tol: Likely"], [], ["bk-guurtje-sijpheer"]],
+["bk-guurtje-sijpheer", "Guurtje", "Sijpheer", "F", "fl. 1790–1818, Broek op Langedijk", "Wife of the baker Dirk de Geus; also written Zijpheer", ["Wife of Dirk de Geus, broodbakker; both living at Broek op Langedijk in May 1811: Proven", "Widow of Dirk de Geus at his death, 1818: Likely"], [], ["bk-dirk-degeus-1749"]],
+["bk-jan-degeus-1791", "Jan", "de Geus", "M", "b. 13 Feb 1791, Broek op Langedijk (baptised) · d. 17 Oct 1847, Broek op Langedijk", "Baker's son, schoolmaster's assistant, then farmer; father of Neeltje de Geus", ["Baptised at Broek op Langedijk 13 Feb 1791, son of Dirk de Geus and Guurtje Zijpheer (cited from his baptism certificate in his marriage act): Proven", "In May 1811, aged 20 1/4, 'ondermeester bij een onderwijzer der jeugd' (assistant to a schoolmaster), minor son of Dirk de Geus, broodbakker: Proven", "Married Maartje Gerritsdr Bak at Broek op Langedijk 19 May 1811: Proven", "Landbouwer (farmer) at the birth of his daughter Neeltje, Oct 1825: Proven", "Died at Broek op Langedijk 17 Oct 1847, aged 56, son of Dirk de Geus and Guurtje Sijpheer, husband of Maartje Bak: Likely", "Already dead ('wijlen') at his daughter Neeltje's marriage, 19 Dec 1847: Proven"], ["bk-dirk-degeus-1749", "bk-guurtje-sijpheer"], ["bk-maartje-bak-1790"]],
+["bk-maartje-bak-1790", "Maartje", "Bak", "F", "b. 16 Feb 1790, Broek op Langedijk (baptised) · d. 22 May 1854, Broek op Langedijk", "Farmer's daughter; mother of Neeltje de Geus", ["Baptised at Broek op Langedijk 16 Feb 1790, daughter of Gerrit Bak, bouwman (farmer), and Neeltje Hillen: Proven", "Married Jan Dirksz de Geus at Broek op Langedijk 19 May 1811: Proven", "Signed her daughter Neeltje's marriage act as 'Maartje Bak', Dec 1847: Proven", "Died at Broek op Langedijk 22 May 1854, aged 64, widow of Jan de Geus: Likely"], [], ["bk-jan-degeus-1791"]],
+["bk-jacob-degeus-1783", "Jacob", "de Geus", "M", "b. c.1783, Broek op Langedijk", "Bread baker like his father; brother of Jan de Geus", ["Broodbakker, aged 31, son of Dirk de Geus (broodbakker) and Guurtje Sijpheer, married Pietertje Wagenaar at Broek op Langedijk 7 Aug 1814: Likely"], ["bk-dirk-degeus-1749", "bk-guurtje-sijpheer"], []]
+];
+let QH={}, NOTES={}; // Quick history (qh.json) and story footnote markers (story-notes.json), written by build-index.py
+const byId={}; const data=people.map(([id,f,l,g,dates,status,rec,parents,spouses])=>{
+ const o={id,data:{"first name":f,"last name":l,gender:g,dates,status,rec},rels:{parents:[...parents],spouses:[...spouses],children:[]}}; byId[id]=o; return o;});
+for(const o of data){for(const p of o.rels.parents){if(byId[p]&&!byId[p].rels.children.includes(o.id))byId[p].rels.children.push(o.id)}
+ for(const s of o.rels.spouses){if(byId[s]&&!byId[s].rels.spouses.includes(o.id))byId[s].rels.spouses.push(o.id)}}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nm=id=>byId[id].data["first name"]+' '+byId[id].data["last name"];
+// Two entry points, one for each family line. The lines share no one on this page, so every person belongs to exactly one.
+// A label is always worded from that person's own line ("Peter Henry Bakker's grandfather"), whichever entry the reader chose.
+const ENTRIES=[{id:'bk-peter-henry-1901',line:'Bakker line'},{id:'bk-henrietta-demots',line:'DeMots–Vree line'}];
+const sibsOf=id=>{ const s=new Set(); for(const p of byId[id].rels.parents) if(byId[p]) for(const c of byId[p].rels.children) if(c!==id) s.add(c); return [...s]; };
+function relMap(root){ const R={}, seen={[root]:0}, q=[[root,0]], who=nm(root).trim()+'’s ';
+ while(q.length){ const [id,n]=q.shift(); for(const p of byId[id].rels.parents) if(byId[p]&&!(p in seen)){ seen[p]=n+1; q.push([p,n+1]); } }
+ const great=n=>n<=0?'':n===1?'great-':n===2?'great-great-':n+(['th','st','nd','rd'][n%10>3||[11,12,13].includes(n)?0:n%10]||'th')+' great-';
+ for(const [id,n] of Object.entries(seen)){ if(!n) continue; const f=byId[id].data.gender==='F';
+  R[id]=who+(n===1?(f?'mother':'father'):great(n-2)+(f?'grandmother':'grandfather')); }
+ for(const s of byId[root].rels.spouses) if(byId[s]) R[s]=who+(byId[s].data.gender==='F'?'wife':'husband');
+ for(const s of sibsOf(root)) R[s]=who+(byId[s].data.gender==='F'?'sister':'brother');
+ for(const [id,n] of Object.entries(seen)){ if(!n) continue;
+  for(const s of sibsOf(id)) if(!(s in seen)&&!R[s]) R[s]=who+great(n-1)+(byId[s].data.gender==='F'?'aunt':'uncle'); }
+ for(const [id,n] of Object.entries(seen)){ if(!n) continue;   // a later husband or wife of an ancestor, not an ancestor themselves
+  for(const s of byId[id].rels.spouses) if(byId[s]&&!(s in seen)&&!R[s]) R[s]=(byId[s].data.gender==='F'?'Wife':'Husband')+' of '+nm(id).trim(); }
+ return R; }
+const RELS=ENTRIES.map(e=>relMap(e.id));
+const LINE={}; ENTRIES.forEach((e,k)=>{ LINE[e.id]=k; for(const id in RELS[k]) if(!(id in LINE)) LINE[id]=k; });
+const REL={}; for(const id in LINE){ const k=LINE[id]; REL[id]=id===ENTRIES[k].id?'Start of the '+ENTRIES[k].line:RELS[k][id]; }
+let entry=0; const ROOT=ENTRIES[0].id;
+const relOf=id=>REL[id]||'';
+function setEntry(k){ entry=k; document.querySelectorAll('.xstart button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.entry===k)));
+ document.querySelectorAll('.entry').forEach(b=>b.classList.toggle('on',b.dataset.go===ENTRIES[k].id)); }
+const info=document.getElementById('xinfo');
+const wide=()=>matchMedia('(min-width:1100px)').matches;
+// people the records call broodbakker (bread baker): a krakeling, the old baker's sign, marks them in the tree and the panel
+const BAKERS={'bk-dirk-degeus-1749':1,'bk-jacob-degeus-1783':1};
+function show(id,opts={}){const o=byId[id]; if(!o)return; const d=o.data;
+ const ps=o.rels.parents.filter(p=>byId[p]).map(nm).join(' and ');
+ const rel=REL[id];
+ if(id in LINE&&LINE[id]!==entry) setEntry(LINE[id]);
+ info.innerHTML=`${id in LINE?`<span class="tag">${esc(ENTRIES[LINE[id]].line)}</span>`:''}<h3>${esc(nm(id))}</h3>`+(BAKERS[id]?`<p class="trade"><span class="krk" aria-hidden="true"></span>Broodbakker · bread baker</p>`:'')+(rel?`<p class="rel">${esc(rel)}</p>`:'')+
+  `<p class="d">${esc(d.dates||'Dates unknown')}</p>`+
+  `<div class="btnrow">${ST[id]?`<button class="pbtn" type="button" id="stopen">Story →</button>`:''}<button class="pbtn" type="button" id="evopen">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div>`+
+  `${d.status?`<p>${esc(d.status)}</p>`:''}`+(ps?`<p><b>Parents:</b> ${esc(ps)}</p>`:'')+
+  ((QH[id]||[]).length?`<section class="qh" aria-label="Quick history"><h4>Quick history</h4><ul>${QH[id].map(([t,g,n])=>`<li>${esc(t)}${g?` <a class="chip ${esc(g)}" href="${recUrl(id,n)||''}${n?'':'#evidence'}" title="${n?`See record ${n}, the one behind this line`:'See all the records'}">${esc(g)}</a>`:''}</li>`).join('')}</ul></section>`:'');
+ current=id; document.getElementById('evopen').addEventListener('click',()=>openDrawer(id,'ev')); if(ST[id]) document.getElementById('stopen').addEventListener('click',()=>openDrawer(id,'story'));
+ jump.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
+ if(drawer.classList.contains('open')) render(id,mode==='story'&&ST[id]?'story':'ev');
+ if(!opts.noHash) setHash();
+ if(opts.reveal&&matchMedia('(max-width:860px)').matches&&info.getBoundingClientRect().top<0) info.scrollIntoView({block:'start',behavior:'smooth'});}
+let EV={}, ST={}, AP={}, mode='ev', current=ROOT;
+const drawer=document.getElementById('evdrawer'), scrim=document.getElementById('evscrim'), evbody=document.getElementById('evbody'), page=document.getElementById('page');
+const tabst=document.getElementById('tabst'), tabev=document.getElementById('tabev');
+function head(id,title){const o=byId[id];
+ document.getElementById('evwho').innerHTML=`<b>${esc(nm(id))}</b>${relOf(id)?' · '+esc(relOf(id)):''}`;
+ document.getElementById('evtitle').textContent=title;
+ document.getElementById('evdates').textContent=o.data.dates||'';
+ const ap=AP[id]||[]; document.getElementById('evlinks').innerHTML=`<a href="people/${encodeURIComponent(id)}.html">Full page</a>`+(ap.length?` Appears in: `+ap.map(c=>`<a href="stories/${c.slug}.html">${esc(c.title)}</a>`).join(''):'');
+ tabst.hidden=!ST[id]; tabev.textContent='Evidence'+(EV[id]?` (${EV[id].length})`:'');
+ tabst.setAttribute('aria-selected',String(mode==='story')); tabev.setAttribute('aria-selected',String(mode==='ev'));
+ tabst.tabIndex=mode==='story'?0:-1; tabev.tabIndex=mode==='ev'?0:-1;}
+// The full Name Index record; #ev-<n> opens it at record n (the numbers follow the page's oldest-first list).
+function recUrl(id,n){ return 'people/'+encodeURIComponent(id)+'.html'+(n?'#ev-'+n:''); }
+function render(id,m){ if(m==='story'&&ST[id]) renderStory(id); else renderEv(id); evbody.scrollTop=0; setHash(); }
+// A footnote marker at the end of each annotated sentence; it opens the Name Index page at the record behind it.
+function notedPara(id,pi,x){ const ns=(NOTES[id]||[]).filter(m=>m[0]===pi).sort((a,b)=>a[1]-b[1]||a[2]-b[2]); let out='',at=0;
+ for(const [,off,n,rec,g] of ns){ out+=esc(x.slice(at,off))+`<a class="fn${g?' g-'+esc(g):''}" href="${recUrl(id,rec)}" title="Record ${rec}${g?', rated '+esc(g):''}: open it on the full record page"><span class="n">${n}</span>${g?`<span class="g">${esc(g)}</span>`:''}</a>`; at=off; }
+ return out+esc(x.slice(at)); }
+function renderStory(id){const t=ST[id]; mode='story'; head(id,t.title||('The story of '+nm(id)));
+ evbody.innerHTML=`<div class="story">${t.paras.map((x,pi)=>`<p>${notedPara(id,pi,x)}</p>`).join('')}</div>`+
+  `<div class="srcs"><p>Told from the records. Every sentence traces to a source. A small number opens the record behind that sentence on the person's full page.</p>`+
+  (t.sources&&t.sources.length?`<h3>Sources</h3><ol>${t.sources.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`:'')+
+  `<div class="btnrow"><button class="pbtn" type="button" id="st2ev">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div></div>`;
+ document.getElementById('st2ev').addEventListener('click',()=>{render(id,'ev'); tabev.focus();});}
+const ACC={free:'Open to anyone.',login:'Needs a free FamilySearch (or archive) account to view online. A saved copy is shown below.',offline:'Not online. Held at the archive named above.','tree-only':'Comes from family trees only. No record found yet.'};
+function renderEv(id){mode='ev'; const yr=e=>(String(e.date||'').match(/1[5-9]\d\d|20\d\d/)||['9999'])[0]; const cmp=(x,y)=>x<y?-1:x>y?1:0;
+ const list=(EV[id]||[]).slice().sort((a,b)=>cmp(yr(a),yr(b))||cmp(String(a.date||''),String(b.date||'')));  // same order as build-index.py evkey
+ head(id,'Evidence');
+ evbody.innerHTML=(list.length?`<p class="evsub">${list.length} record${list.length>1?'s':''}, oldest first. <span class="chip Proven">Proven</span><span class="chip Likely">Likely</span><span class="chip Tradition">Tradition</span><span class="chip Weak">Weak</span> say how sure we are.</p>`:'')+
+  (list.length?list.map(e=>`<article class="ev">${e.confidence?`<span class="chip ${esc(e.confidence)}">${esc(e.confidence)}</span>`:''}<h3>${esc(e.title)}</h3>`+
+  `<p class="meta">${esc([e.date,e.repository].filter(Boolean).join(' · '))}</p>${e.claim?`<p>${esc(e.claim)}</p>`:''}`+
+  (e.transcript?`<blockquote>${esc(e.transcript)}</blockquote>`:'')+
+  (e.citation?`<p class="cite">${esc(e.citation)}</p>`:'')+
+  `<p class="acc">${e.access==='login'?'<span class="lock">Login</span>':''}${esc(e.access==='offline'&&e.image?'Not online. A photo of the original is shown below.':e.access==='login'&&!e.image?'Needs a free FamilySearch (or archive) account to view online. No saved copy yet.':(ACC[e.access]||''))}${e.url?` <a href="${esc(e.url)}" target="_blank" rel="noopener">Open the source ↗</a>`:''}</p>`+
+  (e.image?`<a href="${esc(e.image)}" target="_blank" rel="noopener" title="Open the saved copy full size"><img loading="lazy" src="${esc(e.image)}" alt="Saved image: ${esc(e.title)}"></a>`:'')+
+  `</article>`).join(''):'<p class="evsub">No records are attached to this person yet.</p>');}
+let lastFocus=null;
+function openDrawer(id,m){ if(!drawer.classList.contains('open')) lastFocus=document.activeElement;
+ render(id,m); drawer.inert=false; drawer.classList.add('open'); drawer.setAttribute('aria-hidden','false');
+ if(wide()){ drawer.setAttribute('aria-modal','false'); document.body.classList.add('drawer-open'); refitSoon(); }
+ else { drawer.setAttribute('aria-modal','true'); scrim.classList.add('open'); page.inert=true; }
+ document.getElementById('evx').focus(); setHash();}
+function closeEv(){ drawer.classList.remove('open'); scrim.classList.remove('open'); drawer.setAttribute('aria-hidden','true'); drawer.inert=true; page.inert=false;
+ if(document.body.classList.contains('drawer-open')){ document.body.classList.remove('drawer-open'); refitSoon(); }
+ setHash(); if(lastFocus&&lastFocus.isConnected&&lastFocus.focus) lastFocus.focus(); else focusCard(current);}
+document.getElementById('evx').addEventListener('click',closeEv); scrim.addEventListener('click',closeEv);
+tabst.addEventListener('click',()=>render(current,'story')); tabev.addEventListener('click',()=>render(current,'ev'));
+document.querySelector('.evtabs').addEventListener('keydown',e=>{ if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight') return; if(tabst.hidden) return;
+ const to=mode==='story'?'ev':'story'; render(current,to); (to==='story'?tabst:tabev).focus(); });
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.classList.contains('open'))closeEv();});
+// Links: #p=<id>, or #p=<id>/story, #p=<id>/evidence when the drawer is open.
+let hashLock=false;
+function setHash(){ if(hashLock) return; const h='#p='+current+(drawer.classList.contains('open')?'/'+(mode==='story'?'story':'evidence'):'');
+ if(location.hash!==h){ const samePerson=(location.hash.match(/^#p=([^/]+)/)||[])[1]===current; history[samePerson||!location.hash?'replaceState':'pushState'](null,'',h);} }
+function readHash(){ const m=location.hash.match(/^#p=([^/]+)(?:\/(story|evidence))?$/); return m&&byId[m[1]]?{id:m[1],m:m[2]}:null; }
+function applyHash(){ const h=readHash(); if(!h) return; hashLock=true;
+ if(h.id!==current) focus(h.id,{noHash:true});
+ if(h.m) openDrawer(h.id,h.m==='story'?'story':'ev'); else if(drawer.classList.contains('open')) closeEv();
+ hashLock=false; }
+addEventListener('popstate',applyHash);
+let loaded=0;
+const afterLoad=()=>{ if(++loaded<4) return; show(current,{noHash:true}); const h=readHash(); if(h) applyHash();
+ const n=Object.values(EV).reduce((a,l)=>a+l.length,0); if(n) document.getElementById('nrec').textContent=n+' records · '; };
+fetch('evidence.json').then(r=>r.ok?r.json():{}).then(j=>{EV=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('appears.json').then(r=>r.ok?r.json():{}).then(j=>{AP=j||{}; if(document.getElementById('evdrawer').classList.contains('open')) head(current,document.getElementById('evtitle').textContent);}).catch(()=>{});
+fetch('qh.json').then(r=>r.ok?r.json():{}).then(j=>{QH=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('story-notes.json').then(r=>r.ok?r.json():{}).then(j=>{NOTES=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('stories.json').then(r=>r.ok?r.json():{}).then(j=>{ST=j||{};}).catch(()=>{}).finally(afterLoad);
+const jump=document.getElementById('xjump');
+let chart=null;
+function focus(id,opts={}){ if(!chart)return; chart.updateMainId(id); chart.updateTree({}); show(id,opts); }
+[['Bakker line'],['bk-peter-henry-1901','Peter Henry'],['bk-henry-1872','Henry (Hendrik)'],['bk-klazina-kortenhoeven-1868','Klazina Kortenhoeven'],['bk-pieter-1848','Pieter'],['bk-maartje-glas-1849','Maartje Glas'],['bk-hendrik-1817','Hendrik'],
+ ['DeMots–Vree line'],['bk-henrietta-demots','Henrietta'],['bk-john-demots-1897','John DeMots'],['bk-vree-marie','Marie Vree'],['bk-jan-demots-1865','Jan de Mots'],['bk-vree-hein','Hein Vree'],['bk-vandenberg-gerharda','Gerharda van den Berg']].forEach(([id,label])=>{
+ if(!label){ const s=document.createElement('span'); s.className='jlab'; s.textContent=id; jump.appendChild(s); return; }
+ if(!byId[id]) return;
+ const b=document.createElement('button'); b.type='button'; b.textContent=label; b.dataset.id=id; b.setAttribute('aria-pressed','false'); b.addEventListener('click',()=>focus(id)); jump.appendChild(b);});
+// Search: every word typed must appear in the person's name, dates, role or records; name matches rank first.
+(()=>{ const q=document.getElementById('xq'), res=document.getElementById('xqres');
+ const norm=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+ const IDX=data.map(o=>{const d=o.data; const name=norm(nm(o.id));
+  const alt=norm(o.rels.spouses.filter(x=>byId[x]).map(x=>byId[x].data["last name"]).join(' ')); // married surnames
+  return {id:o.id,name,alt,toks:(name+' '+alt).split(/[^a-z0-9]+/).filter(Boolean),rest:norm([d.dates,d.status,(d.rec||[]).join(' ')].join(' '))};});
+ // close spellings: one letter off for words of 4+ letters, two off for 7+
+ const near=(a,b)=>{const k=a.length>=7?2:a.length>=4?1:0; if(!k||Math.abs(a.length-b.length)>k) return false;
+  let prev=[...Array(b.length+1).keys()]; for(let i=1;i<=a.length;i++){const cur=[i]; let lo=i;
+   for(let j=1;j<=b.length;j++){cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1)); lo=Math.min(lo,cur[j]);}
+   if(lo>k) return false; prev=cur;} return prev[b.length]<=k;};
+ let hits=[], sel=-1;
+ const close=()=>{res.hidden=true; q.setAttribute('aria-expanded','false'); q.removeAttribute('aria-activedescendant'); sel=-1;};
+ const mark=i=>{sel=i; [...res.children].forEach((li,k)=>li.setAttribute('aria-selected',String(k===i)));
+  if(i>=0){q.setAttribute('aria-activedescendant','xq'+i); res.children[i].scrollIntoView({block:'nearest'});} else q.removeAttribute('aria-activedescendant');};
+ const pick=id=>{ close(); q.value=''; focus(id,{reveal:true}); };
+ function run(){ const words=norm(q.value).split(/[\s,]+/).filter(Boolean); if(!words.length){close(); return;}
+  hits=IDX.map(x=>{ let sc=0; for(const w of words){ if(x.name.includes(w)) sc+=x.toks.some(p=>p.startsWith(w))?3:2; else if(x.alt.includes(w)) sc+=1.5; else if(x.rest.includes(w)) sc+=1; else if(x.name.split(/[^a-z0-9]+/).some(t=>near(w,t))) sc+=1.4; else if(x.alt.split(' ').some(t=>near(w,t))) sc+=1; else return null; } return {id:x.id,sc}; })
+   .filter(Boolean).sort((a,b)=>b.sc-a.sc||nm(a.id).localeCompare(nm(b.id))).slice(0,15);
+  res.innerHTML=hits.length?hits.map((h,i)=>{const d=byId[h.id].data; const sub=[d.dates,REL[h.id]||d.status].filter(Boolean).join(' · ');
+   return `<li id="xq${i}" role="option" aria-selected="false" data-id="${esc(h.id)}"><b>${esc(nm(h.id))}</b>${sub?`<span>${esc(sub)}</span>`:''}</li>`;}).join('')
+   :'<li class="none" role="option" aria-disabled="true">No one on the tree matches that yet.</li>';
+  res.hidden=false; q.setAttribute('aria-expanded','true'); mark(hits.length?0:-1); }
+ q.addEventListener('input',run); q.addEventListener('focus',()=>{ if(q.value.trim()) run(); });
+ q.addEventListener('keydown',e=>{ if(res.hidden&&e.key!=='Escape') { if(e.key==='ArrowDown') run(); else return; }
+  if(e.key==='ArrowDown'){e.preventDefault(); if(hits.length) mark((sel+1)%hits.length);}
+  else if(e.key==='ArrowUp'){e.preventDefault(); if(hits.length) mark((sel-1+hits.length)%hits.length);}
+  else if(e.key==='Enter'){e.preventDefault(); if(sel>=0&&hits[sel]) pick(hits[sel].id);}
+  else if(e.key==='Escape'){ if(!res.hidden){e.preventDefault(); e.stopPropagation(); close();} else q.value=''; } });
+ res.addEventListener('mousedown',e=>e.preventDefault());
+ res.addEventListener('click',e=>{const li=e.target.closest('li[data-id]'); if(li) pick(li.dataset.id);});
+ q.addEventListener('blur',()=>setTimeout(close,120));
+})();
+document.querySelectorAll('.xstart button').forEach(b=>b.addEventListener('click',()=>{ setEntry(+b.dataset.entry); focus(ENTRIES[entry].id); }));
+document.querySelectorAll('.linebtn,.tilebtn[data-go]').forEach(b=>b.addEventListener('click',()=>{ focus(b.dataset.go); document.getElementById('explore').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); }));
+// Cards as keyboard buttons: Tab reaches each person, Enter or Space centres the tree on them.
+function focusCard(id){ const c=document.querySelector(`#FamilyChart .card[data-id="${CSS.escape(id)}"]`); if(c) c.focus({preventScroll:true}); }
+function wireCards(){ document.querySelectorAll('#FamilyChart .card').forEach(c=>{ c.classList.toggle('is-baker',!!BAKERS[c.dataset.id]); if(c.dataset.kb) { c.setAttribute('aria-label',label(c)); return; }
+ c.dataset.kb='1'; c.tabIndex=0; c.setAttribute('role','button'); c.setAttribute('aria-label',label(c));
+ c.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); const id=c.dataset.id; c.click(); [60,400,1000].forEach(ms=>setTimeout(()=>{ if(!document.activeElement||!document.activeElement.closest('#FamilyChart')) focusCard(id); },ms)); } }); }); }
+const label=c=>{ const id=c.dataset.id; const o=byId[id]; return o?nm(id)+(o.data.dates?', '+o.data.dates:'')+(REL[id]?', '+REL[id]:''):c.textContent.replace(/\s+/g,' ').trim(); };
+let refitSoon=()=>{};
+try{
+ if(!window.f3||!window.d3) throw new Error('libraries not loaded');
+ const small=matchMedia('(max-width:600px)').matches;
+ chart=f3.createChart('#FamilyChart',data).setTransitionTime(900).setCardXSpacing(260).setCardYSpacing(150).setShowSiblingsOfMain(true).setAncestryDepth(small?1:3).setProgenyDepth(small?1:2).setSingleParentEmptyCard(false);
+ const card=chart.setCardHtml().setCardDisplay([["first name","last name"],["dates"],["status"]]).setMiniTree(true).setOnHoverPathToMain();
+ card.setOnCardClick((e,d)=>{ show(d.data.id,{reveal:true}); card.onCardClickDefault(e,d); if(window.__refit) window.__refit(); });
+ chart.updateMainId(ROOT); chart.updateTree({initial:true}); show(ROOT,{noHash:true}); setEntry(0);
+ let wt=0; new MutationObserver(()=>{ clearTimeout(wt); wt=setTimeout(wireCards,60); }).observe(document.querySelector('#FamilyChart'),{childList:true,subtree:true});
+ wireCards();
+ refitSoon=()=>setTimeout(()=>chart.updateTree({tree_position:'fit'}),360);
+ // Lock the frame: the tree re-fits itself on every click. Zoom only by pinch / Ctrl+scroll; drag only while zoomed in.
+ const canvas=document.querySelector('#FamilyChart #f3Canvas'); const zoom=canvas&&canvas.__zoomObj;
+ if(zoom){
+  let fit=d3.zoomTransform(canvas);
+  const zoomedIn=()=>d3.zoomTransform(canvas).k>fit.k*1.03;
+  const setTouch=()=>{canvas.style.touchAction=zoomedIn()?'none':'pan-y';};
+  const MINK=small?0.78:0.52; let prog=false;
+  const closeIn=()=>{ if(!(fit.k<MINK)) return; const m=document.querySelector('#FamilyChart .card-main'); const cc=m&&m.closest('.card_cont'); if(!cc) return;
+   const g=(cc.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px\)/)||[]); const x=+g[1]||0, y=+g[2]||0; const r=canvas.getBoundingClientRect();
+   prog=true; d3.select(canvas).transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(r.width/2-x*MINK,r.height/2-y*MINK).scale(MINK)); };
+  const refit=()=>setTimeout(()=>{fit=d3.zoomTransform(canvas); setTouch(); closeIn();},1200);
+  let user=false;
+  zoom.filter(e=>{ const ok=(()=>{
+   if(e.type==='dblclick') return false;
+   if(e.type==='wheel') return e.ctrlKey;
+   if(e.type==='touchstart'||e.type==='touchmove') return (e.touches&&e.touches.length>=2)||zoomedIn();
+   if(e.type==='mousedown') return zoomedIn()&&!e.button;
+   return true; })(); if(ok) user=true; return ok; });
+  zoom.scaleExtent([0.05,3]);
+  zoom.on('end.lock',(e)=>{ if(prog){ prog=false; setTouch(); return; } if(!user){ fit=d3.zoomTransform(canvas); setTouch(); return; } user=false; if(d3.zoomTransform(canvas).k<=fit.k*1.03){ d3.select(canvas).transition().duration(250).call(zoom.transform,fit); } setTouch(); });
+  const _up=chart.updateTree.bind(chart); chart.updateTree=(o)=>{const r=_up(o); refit(); return r;};
+  refit(); window.__refit=refit;
+  addEventListener('resize',()=>{ chart.updateTree({tree_position:'fit'}); });
+ }
+}catch(err){ document.getElementById('FamilyChart').innerHTML='<p style="padding:20px">The interactive tree could not load here ('+esc(err.message)+').</p>'; show(ROOT,{noHash:true}); }
+}
+</script>
+</body>
+</html>
