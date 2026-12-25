@@ -154,12 +154,12 @@ html #xqres li b{font:700 18px/1.15 var(--serif);color:var(--ink)}
 html #xqres li.grp{cursor:default;padding:10px 10px 4px;background:none}
 html #xqres li.grp+li{border-top:1px solid var(--grout)}
 html .xwrap{grid-template-columns:minmax(0,1fr) 340px;gap:16px}
-html .xchart{height:clamp(520px,68vh,720px);background:var(--wash) url(art/flour.svg);border:1px solid var(--edge);border-radius:0;font-family:var(--sans);
+html .xchart{height:clamp(520px,68vh,720px);background:linear-gradient(rgba(238,243,250,.80),rgba(238,243,250,.80)),url(art/blaeu-noorderkwartier-1662.webp) 38% 46%/cover no-repeat,#eef3fa;border:1px solid var(--edge);border-radius:0;font-family:var(--sans);
  --background-color:var(--wash);--male-color:var(--sepia);--female-color:var(--sepia);--genderless-color:var(--sepia)}
 html .xinfo{max-height:clamp(520px,68vh,720px)}
 html #FamilyChart .card{background:none;border:0}
 html #FamilyChart div.card-image-rect{width:214px}
-html #FamilyChart div.card-inner{height:104px;background:var(--tile)!important;color:var(--ink)!important;border:1px solid #cbbd9f;border-top:4px solid var(--blue);border-radius:0;box-shadow:0 2px 5px rgba(var(--shade),.13)}
+html #FamilyChart div.card-inner{height:104px;background:var(--tile)!important;color:var(--ink)!important;border:1px solid #b9c6de;border-top:4px solid var(--blue);border-radius:0;box-shadow:0 2px 5px rgba(var(--shade),.13)}
 html #FamilyChart .card-label{padding:9px 13px 8px!important}
 html #FamilyChart .card-label>div:first-child{font:700 19px/1.12 var(--serif);color:var(--ink);margin-bottom:4px}
 html #FamilyChart .card-label>div{font-size:14.5px;line-height:1.24;color:var(--soft)}
@@ -169,7 +169,7 @@ html #FamilyChart .card-main .card-label>div:first-child{color:#fff}
 html #FamilyChart .card-main .card-label>div{color:#e6ecf8}
 html #FamilyChart div.card-inner.f3-path-to-main{outline:3px solid var(--orange-2);outline-offset:1px}
 html #FamilyChart .card:focus-visible div.card-inner{outline:3px solid var(--ink);outline-offset:3px}
-html #FamilyChart path.link{stroke:var(--sepia)!important;stroke-width:1.6}
+html #FamilyChart path.link{stroke:#6f87b8!important;stroke-width:1.6}
 html #FamilyChart path.link.f3-path-to-main{stroke:var(--orange-2)!important;stroke-width:3.2}
 @media (max-width:860px){ html .xwrap{grid-template-columns:minmax(0,1fr)} html .xchart{height:64vh;min-height:440px} html .xinfo{max-height:none} }
 @media (max-width:600px){
