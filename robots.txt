@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://0xrancho.github.io/bakker-heritage/sitemap.xml
+Sitemap: https://bakker.kinlore.family/sitemap.xml
